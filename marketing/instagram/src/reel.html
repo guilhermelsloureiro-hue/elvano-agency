@@ -1,0 +1,69 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Manrope,sans-serif;color:#F7F5F2;
+background:radial-gradient(1200px 900px at 85% -5%,rgba(227,200,178,.18),transparent 60%),radial-gradient(900px 800px at -10% 105%,rgba(168,135,105,.16),transparent 60%),#141311;position:relative}
+.top{position:absolute;top:96px;left:84px;right:84px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:"Cormorant Garamond",serif;font-size:46px;font-weight:600;letter-spacing:.03em}
+.logo span{font-family:Manrope;font-size:22px;letter-spacing:.36em;color:#C7BEB5;margin-left:12px;font-weight:500}
+.reg{font-size:22px;letter-spacing:.28em;text-transform:uppercase;color:#E3C8B2;font-weight:600}
+.scene{position:absolute;inset:0;opacity:0}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;line-height:1.05;letter-spacing:-.01em}
+.hook{position:absolute;left:84px;right:84px;top:520px}
+.hook h1{font-size:118px}
+.hook .w{display:inline-block;opacity:0;transform:translateY(30px)}
+.eyebrow{font-size:26px;letter-spacing:.28em;text-transform:uppercase;color:#E3C8B2;font-weight:700;display:flex;align-items:center;gap:18px}
+.eyebrow:before{content:"";width:60px;height:2px;background:linear-gradient(90deg,transparent,#E3C8B2)}
+#lab{position:absolute;left:0;right:0;top:250px;text-align:center}
+#lab .n{font-family:"Cormorant Garamond",serif;font-size:76px;margin-top:14px}
+.phone{position:absolute;left:50%;top:470px;width:632px;height:1290px;margin-left:-316px;border-radius:84px;background:#0D0C0B;padding:20px;box-shadow:0 60px 140px rgba(0,0,0,.7),0 0 0 2px rgba(227,200,178,.25)}
+.screen{width:592px;height:1250px;border-radius:66px;overflow:hidden;position:relative;background:#0D0C0B}
+.screen iframe{position:absolute;left:0;top:64px;width:390px;height:781px;border:0;transform:scale(1.518);transform-origin:0 0;opacity:0}
+.notch{position:absolute;top:16px;left:50%;width:160px;height:36px;margin-left:-80px;border-radius:24px;background:#000;z-index:5}
+.cta{position:absolute;left:84px;right:84px;top:560px}
+.cta h1{font-size:108px;margin-top:34px}
+.cta p{font-size:40px;color:#DDD4CB;line-height:1.4;margin-top:40px}
+.pill{display:inline-flex;align-items:center;gap:18px;margin-top:70px;background:linear-gradient(90deg,#E3C8B2,#F4E2D2);color:#141311;font-weight:800;border-radius:999px;font-size:44px;padding:34px 58px}
+.foot{position:absolute;left:84px;right:84px;bottom:110px;display:flex;justify-content:space-between;font-size:28px;color:#C7BEB5;border-top:1px solid rgba(227,200,178,.22);padding-top:30px}
+</style></head><body>
+<div class="top"><div class="logo">ELVANO<span>AGENCY</span></div><div class="reg">Região Oeste de SP</div></div>
+<div class="scene" id="s1"><div class="hook"><div class="eyebrow">Para negócios locais</div><h1 style="margin-top:40px" id="hk"></h1></div></div>
+<div class="scene" id="s2">
+ <div id="lab"><div class="eyebrow" style="justify-content:center">Modelo de site</div><div class="n" id="labn">Pizzaria</div></div>
+ <div class="phone"><div class="screen"><div class="notch"></div>
+  <iframe id="f0" src="exemplos/pizzaria/index.html"></iframe>
+  <iframe id="f1" src="exemplos/unhas/index.html"></iframe>
+  <iframe id="f2" src="exemplos/odontologia/index.html"></iframe>
+  <iframe id="f3" src="exemplos/empresa/index.html"></iframe>
+ </div></div>
+</div>
+<div class="scene" id="s3"><div class="cta"><div class="eyebrow">Prévia sem custo</div>
+<h1>Eu monto a prévia do <i style="color:#E3C8B2">seu site</i> e te mando no WhatsApp.</h1>
+<p>Você só decide depois de ver.</p>
+<div class="pill"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#141311" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Peça a sua prévia</div></div></div>
+<div class="foot"><span>elvano-agency.com.br</span><span>WhatsApp (11) 91202-2007</span></div>
+<script>
+const words="Quer ver como o site do seu negócio pode ficar?".split(' ');
+document.getElementById('hk').innerHTML=words.map((w,i)=>`<span class="w" id="w${i}">${(w==='pode'||w==='ficar?')?'<i style="color:#E3C8B2">'+w+'</i>':w}</span> `).join('');
+const NAMES=['Pizzaria','Estúdio de unhas','Clínica odontológica','Empresa de serviços'];
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const fade=(t,a,b,d=.35)=>clamp(Math.min((t-a)/d,(b-t)/d));
+const SEG0=3.2, SEGL=3.6, CTA=SEG0+4*SEGL, END=CTA+3.6;
+window.setT=function(t){
+  document.getElementById('s1').style.opacity=fade(t,-1,SEG0,.4);
+  words.forEach((w,i)=>{const k=clamp((t-.15-i*.17)/.35);const e=document.getElementById('w'+i);e.style.opacity=k;e.style.transform=`translateY(${(1-ease(k))*30}px)`});
+  document.getElementById('s2').style.opacity=fade(t,SEG0-.3,CTA+.1,.4);
+  const idx=clamp(Math.floor((t-SEG0+0.15)/SEGL),0,3);
+  for(let i=0;i<4;i++){const f=document.getElementById('f'+i);const a=SEG0+i*SEGL;
+    f.style.opacity=(i===0?clamp((t-a+.3)/.3):clamp((t-a+.15)/.3))*(i===3?1:clamp((a+SEGL+.15-t)/.3));
+    const local=clamp((t-a-1.0)/(SEGL-1.35));const doc=f.contentDocument;
+    if(doc&&doc.scrollingElement){const max=Math.min(doc.scrollingElement.scrollHeight-781,1900);f.contentWindow.scrollTo({top:ease(local)*max,behavior:'instant'});}}
+  document.getElementById('labn').textContent=NAMES[idx];
+  const k=clamp((t-SEG0+.3)/.6);document.querySelector('.phone').style.transform=`translateY(${(1-ease(k))*120}px)`;
+  document.getElementById('s3').style.opacity=fade(t,CTA,END+1,.45);
+  const kc=clamp((t-CTA)/.6);document.querySelector('.cta').style.transform=`translateY(${(1-ease(kc))*40}px)`;
+};
+window.END=END;
+</script></body></html>
