@@ -21,22 +21,22 @@ const faqData: FAQItem[] = [
   {
     question: 'Posso solicitar um projeto personalizado?',
     answer:
-      'Sim. Se a sua empresa precisa de uma combinação específica de serviços — por exemplo, uma landing page rápida acompanhada de anúncios no Google ou uma reformulação visual com suporte mensal —, estruturamos uma proposta sob medida com escopo fechado atendendo exatamente à sua necessidade.',
+      'Sim. Se a sua empresa precisa de uma combinação específica de serviços — por exemplo, um site novo com uma landing page para uma promoção, ou uma reformulação visual com suporte mensal —, estruturamos uma proposta sob medida com escopo fechado atendendo exatamente à sua necessidade.',
   },
   {
     question: 'Como funciona o prazo de entrega?',
     answer:
-      'O cronograma é definido previamente e formalizado na proposta comercial antes do início do desenvolvimento. Os prazos variam conforme a complexidade de cada projeto (como quantidade de páginas, revisão de criativos ou integração de canais) e passam a contar a partir do envio das informações e materiais necessários pelo cliente.',
+      'O cronograma é definido previamente e formalizado na proposta comercial antes do início do desenvolvimento. Os prazos variam conforme a complexidade de cada projeto (como quantidade de páginas, revisão de criativos ou integrações) e passam a contar a partir do envio das informações e materiais necessários pelo cliente.',
   },
   {
     question: 'O que está incluído na proposta?',
     answer:
-      'A proposta detalha claramente todas as entregas previstas, rodadas de revisão permitidas, suporte técnico pós-entrega e condições de pagamento. Nos serviços de anúncios, contempla a gestão estratégica contínua das contas (a verba de mídia paga é contratada pelo cliente diretamente com as plataformas Meta ou Google).',
+      'A proposta detalha claramente todas as entregas previstas, rodadas de revisão permitidas, suporte técnico pós-entrega e condições de pagamento.',
   },
   {
     question: 'Como funciona o acompanhamento do projeto?',
     answer:
-      'Durante o desenvolvimento, mantemos comunicação direta via WhatsApp para validações de etapas e alinhamentos. Para serviços contínuos de gestão de anúncios ou suporte mensal, realizamos acompanhamentos periódicos de métricas, testes de otimização e alinhamentos de direcionamento estratégico.',
+      'Durante o desenvolvimento, mantemos comunicação direta via WhatsApp para validações de etapas e alinhamentos. No suporte mensal, o canal continua aberto para ajustes, atualizações e correções no site.',
   },
 ];
 

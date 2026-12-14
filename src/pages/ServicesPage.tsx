@@ -30,7 +30,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onOpenDetails }) => 
             Serviços especializados e escopos claros
           </h1>
           <p className="mt-4 text-base sm:text-lg text-[#DDD4CB] leading-relaxed">
-            Conheça todas as soluções de gestão de tráfego pago, design digital e desenvolvimento web da ELVANO Agency.
+            Sites, landing pages, manutenção e design para negócios locais, com escopo combinado antes de começar.
           </p>
         </div>
 
@@ -39,8 +39,8 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onOpenDetails }) => 
           <div className="p-4 rounded-xl bg-[#201C18]/85 border border-[#E3C8B2]/20 text-xs sm:text-sm text-[#DDD4CB] leading-relaxed flex items-start gap-3 shadow-md">
             <AlertCircle className="w-4 h-4 text-[#E3C8B2] shrink-0 mt-0.5" />
             <div>
-              <strong className="text-[#F7F5F2] font-medium block mb-0.5">Gestão Estratégica de Anúncios:</strong>
-              Nos serviços de tráfego pago, a proposta contempla a gestão técnica contínua. A verba de mídia é definida em conjunto e paga pelo cliente diretamente às plataformas.
+              <strong className="text-[#F7F5F2] font-medium block mb-0.5">Foco em sites:</strong>
+              A ELVANO não faz gestão de anúncios. Se você anuncia ou pretende anunciar, o site e as landing pages ficam prontos para receber essas visitas.
             </div>
           </div>
 
@@ -89,7 +89,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onOpenDetails }) => 
           <span className="font-sans">Propostas comerciais sob medida</span>
         </div>
 
-        {/* 12 Services Grid (3 columns on desktop, 2 on tablet, 1 on mobile) */}
+        {/* Services Grid (3 columns on desktop, 2 on tablet, 1 on mobile) */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 items-stretch">
           {filteredServices.map((service) => (
             <ServiceCard

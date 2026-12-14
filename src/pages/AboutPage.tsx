@@ -22,7 +22,7 @@ export const AboutPage: React.FC = () => {
         {/* Core Presentation */}
         <div className="elvano-card rounded-2xl p-7 sm:p-10 mb-12 space-y-6 text-[#DDD4CB] leading-relaxed shadow-xl">
           <p className="text-lg sm:text-xl text-[#F7F5F2] font-serif leading-relaxed">
-            “A ELVANO reúne design, desenvolvimento de sites e gestão de anúncios para pequenos e médios negócios. Cada projeto começa com uma conversa para entender a empresa, definir prioridades e alinhar entregas compatíveis com seus objetivos.”
+            “A ELVANO cria e cuida de sites, landing pages e design para pequenos e médios negócios. Cada projeto começa com uma conversa para entender a empresa, definir prioridades e alinhar entregas compatíveis com seus objetivos.”
           </p>
 
           <p className="text-sm sm:text-base">
@@ -50,7 +50,7 @@ export const AboutPage: React.FC = () => {
                 {siteConfig.founder}
               </h2>
               <p className="text-xs text-[#DDD4CB] mt-1 font-mono">
-                Gestão de Anúncios · Design de Interfaces · Desenvolvimento Web
+                Desenvolvimento Web · Design de Interfaces · Manutenção de Sites
               </p>
             </div>
           </div>

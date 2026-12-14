@@ -34,7 +34,7 @@ interface HomePageProps {
 export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenDetails }) => {
   // 6 representative services from different categories for the home showcase
   const featuredServices = servicesData.filter((s) =>
-    ['site-completo', 'landing-page', 'meta-ads', 'google-ads', 'gestao-completa', 'criativos-campanhas'].includes(s.id)
+    ['landing-page', 'reformulacao-sites', 'manutencao-suporte', 'design-instagram', 'design-loja-virtual', 'criativos-campanhas'].includes(s.id)
   );
 
   return (
@@ -216,7 +216,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenDetails })
               Outros serviços da ELVANO
             </h2>
             <p className="mt-2 text-sm sm:text-base text-[#DDD4CB] max-w-xl">
-              Depois do site no ar, também posso cuidar de landing pages, criativos e anúncios no Instagram e no Google.
+              Depois do site no ar, também posso cuidar de landing pages, manutenção mensal e do visual do seu Instagram.
             </p>
           </div>
 
@@ -225,7 +225,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenDetails })
             onClick={() => onNavigate('/servicos')}
             className="inline-flex items-center gap-2 text-sm font-semibold text-[#E3C8B2] hover:text-[#F0D8C4] transition-colors group shrink-0"
           >
-            <span>Ver catálogo com 12 serviços</span>
+            <span>Ver todos os serviços</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </button>
         </div>
@@ -247,7 +247,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenDetails })
             onClick={() => onNavigate('/servicos')}
             className="inline-flex items-center gap-2.5 px-7 py-4 rounded-xl bg-[#201C18] hover:bg-[#282420] text-[#F7F5F2] hover:text-[#E3C8B2] border border-[#E3C8B2]/25 text-sm font-semibold transition-all shadow-xl hover:border-[#E3C8B2]/50"
           >
-            <span>Explorar os 12 serviços com filtros por categoria</span>
+            <span>Ver todos os serviços</span>
             <ArrowRight className="w-4 h-4 text-[#E3C8B2]" />
           </button>
         </div>
@@ -302,11 +302,11 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenDetails })
                 </div>
 
                 <p className="text-base sm:text-lg text-[#F7F5F2] leading-relaxed font-serif">
-                  “Sou Guilherme Lousada. Trabalho com design, desenvolvimento e campanhas, com experiência prática como integrante de equipe multidisciplinar em operações do nicho automotivo no Mercado Livre. Na ELVANO, o primeiro passo é entender o seu negócio e organizar uma presença digital clara e funcional, alinhando entregas, prazos e investimentos antes de começar qualquer trabalho.”
+                  “Sou Guilherme Lousada. Trabalho com design e desenvolvimento de sites, com experiência prática como integrante de equipe multidisciplinar em operações do nicho automotivo no Mercado Livre. Na ELVANO, o primeiro passo é entender o seu negócio e organizar uma presença digital clara e funcional, alinhando entregas, prazos e investimentos antes de começar qualquer trabalho.”
                 </p>
 
                 <p className="text-sm text-[#DDD4CB] leading-relaxed">
-                  Se você chegou até aqui pelo meu Instagram ou por indicação, saiba que o contato é sempre direto comigo. Cada empresa tem seu próprio momento — seja para colocar sua primeira landing page no ar, reformular um site lento ou estruturar campanhas com tráfego pago.
+                  Se você chegou até aqui pelo meu Instagram ou por indicação, saiba que o contato é sempre direto comigo. Cada empresa tem seu próprio momento — seja para colocar sua primeira landing page no ar, reformular um site lento ou ter alguém cuidando do site todo mês.
                 </p>
 
                 <div className="pt-3 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-[#DDD4CB]">

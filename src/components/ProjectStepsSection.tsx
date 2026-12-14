@@ -25,13 +25,13 @@ const steps = [
     num: '04',
     title: 'Execução conforme o escopo aprovado',
     icon: Cpu,
-    desc: 'Desenvolvimento do design, programação do site ou configuração estratégica das campanhas de tráfego, respeitando estritamente o combinado.',
+    desc: 'Desenvolvimento do design, programação do site ou criação das peças, respeitando estritamente o combinado.',
   },
   {
     num: '05',
     title: 'Entrega e orientações de utilização',
     icon: CheckCircle2,
-    desc: 'Apresentação final do projeto, orientações práticas de uso e acompanhamento contínuo no caso de serviços de gestão mensal de anúncios.',
+    desc: 'Apresentação final do projeto, orientações práticas de uso e suporte contínuo para quem contrata a manutenção mensal.',
   },
 ];
 

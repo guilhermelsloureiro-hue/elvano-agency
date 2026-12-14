@@ -24,7 +24,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               </span>
             </div>
             <p className="text-sm sm:text-base text-[#DDD4CB] max-w-md leading-relaxed">
-              Sites, design e gestão de anúncios para pequenos e médios negócios que querem apresentar melhor sua marca e criar oportunidades de venda.
+              Sites, landing pages e design para pequenos e médios negócios que querem apresentar melhor sua marca e criar oportunidades de venda.
             </p>
             <div className="text-xs text-[#DDD4CB]/90 pt-1">
               Responsável: <span className="text-[#F7F5F2] font-semibold">{siteConfig.founder}</span>
