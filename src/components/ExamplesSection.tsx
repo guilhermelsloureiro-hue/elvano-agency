@@ -24,13 +24,6 @@ const examples: ExampleSite[] = [
     highlights: ['Cardápio por categoria', 'Pedido pelo WhatsApp', 'Horários e mapa'],
   },
   {
-    slug: 'milkshake',
-    niche: 'Milkshakeria',
-    brand: 'Malhada Milkshakes',
-    description: 'Visual divertido com a cara da marca, cardápio com preços, pedidos pelo WhatsApp e orçamento de festas.',
-    highlights: ['Cardápio por categoria', 'Pedido pelo WhatsApp', 'Festas e eventos'],
-  },
-  {
     slug: 'unhas',
     niche: 'Estúdio de unhas',
     brand: 'Atelier Rosé',

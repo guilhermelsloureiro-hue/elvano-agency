@@ -41,8 +41,6 @@ ICONS = {
     'tooth': '<path d="M7 3c-2.2 0-4 1.8-4 4.2 0 2 .9 3.3 1.5 5 .6 1.8.7 4.3 1.3 6.3.4 1.4 1 2.5 2 2.5 1.4 0 1.6-2.4 2-4.2.3-1.3.9-2.3 2.2-2.3s1.9 1 2.2 2.3c.4 1.8.6 4.2 2 4.2 1 0 1.6-1.1 2-2.5.6-2 .7-4.5 1.3-6.3.6-1.7 1.5-3 1.5-5C21 4.8 19.2 3 17 3c-1.9 0-3 1-5 1S8.9 3 7 3z"/>',
     'pizza': '<path d="M15 11h.01"/><path d="M11 15h.01"/><path d="M16 16h.01"/><path d="m2 16 20 6-6-20A20 20 0 0 0 2 16"/><path d="M5.71 17.11a17.04 17.04 0 0 1 11.4-11.4"/>',
     'hand': '<path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/><path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/>',
-    'cup': '<path d="m6 8 1.75 12.28a2 2 0 0 0 2 1.72h4.54a2 2 0 0 0 2-1.72L18 8"/><path d="M5 8h14"/><path d="M7 15a6.47 6.47 0 0 1 5 0 6.47 6.47 0 0 0 5 0"/><path d="m12 8 1-6h2"/>',
-    'gift': '<rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/>',
 }
 
 
@@ -518,100 +516,6 @@ SITES.append(dict(
     hours=[('Segunda a sexta', '8h30 às 18h'), ('Sábado e domingo', 'Fechado')],
     band_title='Vamos organizar a sua empresa?', band_text='Agende uma conversa sem compromisso com um dos nossos consultores.',
     footer_text='Consultoria em gestão para pequenas e médias empresas em Alphaville e região.',
-))
-
-# ---------------------------------------------------------------- MILKSHAKE
-shake_menu = {
-    'Clássicos': [('Morango', 'Sorvete de baunilha, morango batido e chantilly.', 'R$ 22'),
-                  ('Chocolate belga', 'Chocolate cremoso com calda quente e granulado.', 'R$ 22'),
-                  ('Ninho com Nutella', 'Leite em pó, creme de avelã e chantilly.', 'R$ 26'),
-                  ('Baunilha', 'O tradicional, bem cremoso, com cereja.', 'R$ 19')],
-    'Especiais da Malhada': [('Malhadinho', 'Baunilha com cookies, calda de chocolate e borda decorada.', 'R$ 28'),
-                             ('Rosa', 'Morango com marshmallow, confeitos coloridos e calda rosa.', 'R$ 28'),
-                             ('Doce de leite', 'Doce de leite, paçoca e chantilly.', 'R$ 27'),
-                             ('Azul', 'Sorvete de algodão-doce, confeitos e chantilly.', 'R$ 27')],
-    'Sundaes e adicionais': [('Sundae 3 bolas', 'Três sabores, calda, wafer e cereja.', 'R$ 24'),
-                             ('Copo 500 ml', 'Acréscimo para qualquer milkshake.', '+ R$ 6'),
-                             ('Cobertura extra', 'Nutella, doce de leite ou calda de frutas.', '+ R$ 4'),
-                             ('Versão zero lactose', 'Base sem lactose em qualquer sabor.', '+ R$ 3')],
-}
-shake_menu_html = ''
-for cat, items in shake_menu.items():
-    rows = ''.join(
-        f'<div class="mi"><div><b>{n}</b><p>{d}</p></div><span>{p}</span></div>' for n, d, p in items)
-    shake_menu_html += f'<div class="mcat"><h3>{cat}</h3>{rows}</div>'
-
-SITES.append(dict(
-    slug='milkshake', niche='milkshakeria', brand='Malhada Milkshakes', logo='Malhada', logo_icon='cup',
-    fonts='family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;800',
-    vars='--display:"Baloo 2",sans-serif;--display-w:800;--body:"Nunito",sans-serif;--bg:#FFF9F3;--alt-bg:#FFEFF5;--text:#1B1B1F;--muted:#5E5660;'
-         '--accent:#FF3D8B;--on-accent:#fff;--card:#FFFFFF;--soft:#FFE1EE;--line:#F3DDE6;--header-bg:rgba(255,249,243,.9);'
-         '--r-sm:14px;--r-md:24px;--r-lg:32px;--r-btn:999px;--btn2-border:#1B1B1F;'
-         '--map-bg:#E6F8FE;--map-line:rgba(46,197,240,.18);--map-road:#fff;'
-         '--band-bg:#2EC5F0;--band-text:#1B1B1F;--band-btn:#1B1B1F;--band-btn-text:#fff;--hero-ratio:4/4.4',
-    css='.logo .mk{border:3px solid #1B1B1F}'
-        '.hero{background:radial-gradient(ellipse 60px 46px at 8% 18%,#E6F8FE 98%,transparent),radial-gradient(ellipse 90px 70px at 92% 12%,#FFE1EE 98%,transparent),radial-gradient(ellipse 70px 56px at 85% 88%,#E6F8FE 98%,transparent),radial-gradient(ellipse 50px 40px at 3% 82%,#FFE1EE 98%,transparent)}'
-        '.hero-img .ph{border:4px solid #1B1B1F;box-shadow:12px 12px 0 #1B1B1F}'
-        '.btn-p{border-color:#1B1B1F;box-shadow:4px 4px 0 #1B1B1F}.btn-p:hover{box-shadow:6px 6px 0 #1B1B1F}'
-        '.card,.mcat,.step,.faq details,.reviews{border:3px solid #1B1B1F;box-shadow:6px 6px 0 #1B1B1F}'
-        '.card .ci{background:#E6F8FE;color:#1B1B1F;border:3px solid #1B1B1F}'
-        '.card:nth-child(even) .ci{background:var(--soft)}'
-        '.float{border:3px solid #1B1B1F;box-shadow:5px 5px 0 #1B1B1F}'
-        '.img-r,.gal div{border:3px solid #1B1B1F}'
-        '.cta-band{border:4px solid #1B1B1F;box-shadow:10px 10px 0 #1B1B1F}'
-        '.menu{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.mcat{background:var(--card);border-radius:24px;padding:30px}'
-        '.mcat:nth-child(2){background:#FFE1EE}.mcat:nth-child(3){background:#E6F8FE}'
-        '.mcat h3{font-size:26px;margin-bottom:6px}.mi{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:2px dashed rgba(27,27,31,.15)}'
-        '.mi:last-child{border:0}.mi b{font-size:17px}.mi p{color:var(--muted);font-size:14px;margin-top:3px}.mi span{font-weight:800;white-space:nowrap;background:#1B1B1F;color:#fff;border-radius:99px;padding:3px 12px;height:fit-content;font-size:14px}'
-        '.party{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;background:#1B1B1F;color:#fff;border-radius:32px;padding:56px}'
-        '.party p{color:#E9E3EA}.party .eyebrow{color:#FF8FC0}.party .list svg{color:#FF8FC0}.party img{border-radius:24px;border:3px solid #fff}'
-        '@media(max-width:900px){.menu{grid-template-columns:1fr}.party{grid-template-columns:1fr;padding:32px 24px}}',
-    nav=[('Cardápio', 'cardapio'), ('Festas', 'festas'), ('Como pedir', 'como'), ('Onde estamos', 'contato')],
-    header_cta='Pedir agora',
-    eyebrow='Milkshakeria · Barueri', h1='O milkshake mais cremoso do shopping',
-    lead='Sorvete batido na hora, coberturas caprichadas e sabores que mudam toda estação. Peça pelo WhatsApp para retirar sem fila ou receber em casa.',
-    cta1='Pedir pelo WhatsApp', cta2='Ver cardápio', cta2_anchor='cardapio',
-    facts=[('cup', 'Batido na hora'), ('truck', 'Delivery na região'), ('clock', 'Todos os dias, das 10h às 22h')],
-    hero_alt='Ilustração de milkshake rosa com estampa de vaca, chantilly e cereja',
-    floats=[('left:-30px;bottom:56px', 'heart', 'Sabor do mês', 'Milkshake Rosa'),
-            ('right:-20px;top:40px', 'truck', 'Sem fila', 'Peça e retire no balcão')],
-    services_id='destaques', services_eyebrow='Por que todo mundo volta', services_title='Feito para ser dividido (mas ninguém divide)',
-    services_sub='Do primeiro gole ao último pedaço de cookie, tudo pensado para virar o passeio favorito da família.',
-    services=[('cup', 'Batido na hora', 'Nada pronto na geladeira: cada milkshake é batido quando você pede.', ''),
-              ('sparkle', 'Sabores do mês', 'Todo mês um sabor novo e por tempo limitado. Fique de olho no Instagram.', ''),
-              ('heart', 'Opções zero lactose', 'Base sem lactose em qualquer sabor do cardápio.', ''),
-              ('truck', 'Delivery e retirada', 'Peça pelo WhatsApp e retire sem fila ou receba em casa.', ''),
-              ('gift', 'Kits para festas', 'Milkshakes e sundaes para aniversários, escolas e eventos.', ''),
-              ('star', 'Clube de pontos', 'A cada 10 milkshakes, o próximo é por nossa conta.', '')],
-    extra_section=f'<section id="cardapio"><div class="c"><div class="head center"><span class="eyebrow">Cardápio</span><h2>Escolha o seu sabor</h2><p>Copo de 400 ml. Valores ilustrativos.</p></div><div class="menu">{shake_menu_html}</div></div></section>'
-        '<section id="festas" style="padding-top:0"><div class="c"><div class="party">'
-        '<div><span class="eyebrow">Festas e eventos</span><h2 style="margin-top:14px">Leve a Malhada para a sua festa</h2>'
-        '<p class="lead" style="margin-top:18px;color:#E9E3EA">Aniversários, chás, eventos de empresa e festas na escola. A gente monta o balcão, leva os sabores e serve os convidados.</p>'
-        f'<ul class="list"><li>{ic("check", 20)}<span>Pacotes a partir de 30 convidados</span></li><li>{ic("check", 20)}<span>Balcão decorado com a estampa da Malhada</span></li><li>{ic("check", 20)}<span>Sabores escolhidos por você</span></li></ul>'
-        f'<div class="ctas"><a class="btn btn-p" href="{wa("milkshakeria")}" target="_blank" rel="noopener">{ic("msg", 18)}Pedir orçamento da festa</a></div></div>'
-        '<div><img src="img/g4.webp" alt="Ilustração de vários milkshakes coloridos com bandeirinhas de festa" loading="lazy"></div>'
-        '</div></div></section>',
-    about=dict(img='g2.webp', alt='Ilustração do balcão da Malhada com estampa de vaca', eyebrow='Nossa história',
-               title='Um balcão malhado e muita vontade de fazer milkshake bom',
-               text='A Malhada começou com um quiosque pequeno e uma ideia simples: milkshake de verdade, batido na hora, com cobertura de sobra. Hoje é parada obrigatória de quem passa pelo shopping.',
-               list=['Sorvete cremoso de produção própria', 'Coberturas e confeitos à vontade', 'Atendimento rápido, mesmo no fim de semana']),
-    gal_eyebrow='Galeria', gal_title='Difícil escolher um só',
-    gallery=[('hero.webp', 'Milkshake rosa malhado'), ('g1.webp', 'Trio de milkshakes'), ('g3.webp', 'Sundae com três bolas'),
-             ('g4.webp', 'Milkshakes para festa'), ('g2.webp', 'Balcão da Malhada')],
-    steps_eyebrow='Como pedir', steps_title='Seu milkshake em 3 passos',
-    steps=[('Escolha o sabor', 'Veja o cardápio e escolha o tamanho e os adicionais.'),
-           ('Chame no WhatsApp', 'Mande o pedido e diga se vai retirar ou receber em casa.'),
-           ('Retire sem fila', 'Seu milkshake fica pronto no horário combinado, ou chega até você.')],
-    reviews_cta='Ver no Google',
-    faq_title='Antes de pedir',
-    faq=[('Vocês entregam?', 'Sim, em Barueri, Alphaville e região. Mande o seu endereço no WhatsApp para confirmar a taxa.'),
-         ('Tem opção sem lactose?', 'Tem. Qualquer sabor pode ser feito com a nossa base zero lactose.'),
-         ('Como funciona a festa?', 'Você escolhe a quantidade de convidados e os sabores, e a gente monta o balcão no local. Peça o orçamento pelo WhatsApp.'),
-         ('Quais formas de pagamento?', 'Pix, cartão de crédito e débito, e vale-refeição.')],
-    loc_title='Passa aqui no quiosque', address='Shopping da Vila · Piso 1, quiosque 12 · Barueri',
-    hours=[('Segunda a sábado', '10h às 22h'), ('Domingo e feriados', '14h às 20h')],
-    band_title='Deu vontade, né?', band_text='Chame no WhatsApp e peça o seu milkshake agora mesmo.',
-    footer_text='Milkshakes batidos na hora, sundaes e kits para festas em Barueri e região.',
 ))
 
 
