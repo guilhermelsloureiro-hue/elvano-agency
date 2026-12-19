@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { servicesData, serviceCategories, type ServiceCategory, type ServiceItem } from '../data/servicesData';
+import React from 'react';
+import { servicesData, type ServiceItem } from '../data/servicesData';
 import { ServiceCard } from '../components/ServiceCard';
 import { Layers, AlertCircle, Sparkles } from 'lucide-react';
 import { FinalCtaSection } from '../components/FinalCtaSection';
@@ -9,14 +9,6 @@ interface ServicesPageProps {
 }
 
 export const ServicesPage: React.FC<ServicesPageProps> = ({ onOpenDetails }) => {
-  const [selectedCategory, setSelectedCategory] = useState<ServiceCategory>('todos');
-
-  // Filter services dynamically
-  const filteredServices = servicesData.filter((service) => {
-    if (selectedCategory === 'todos') return true;
-    return service.categories.includes(selectedCategory);
-  });
-
   return (
     <div className="relative z-10 pt-24 sm:pt-32 pb-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -24,13 +16,13 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onOpenDetails }) => 
         <div className="text-center max-w-3xl mx-auto mb-12">
           <div className="inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-[#E3C8B2] mb-3">
             <Layers className="w-3.5 h-3.5" />
-            <span>Catálogo Completo</span>
+            <span>Serviços</span>
           </div>
           <h1 className="text-4xl sm:text-5xl font-serif text-[#F7F5F2] font-normal tracking-tight">
-            Serviços especializados e escopos claros
+            O que a ELVANO faz pelo seu negócio
           </h1>
           <p className="mt-4 text-base sm:text-lg text-[#DDD4CB] leading-relaxed">
-            Sites, landing pages, manutenção, marketplace e design, com escopo combinado antes de começar.
+            Cinco serviços, cada um para um momento diferente do seu negócio. Tudo combinado por escrito antes de começar.
           </p>
         </div>
 
@@ -53,50 +45,16 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onOpenDetails }) => 
           </div>
         </div>
 
-        {/* Interactive Filter Tabs (functional segmented buttons) */}
-        <div className="mb-12 flex items-center justify-center">
-          <div
-            role="tablist"
-            aria-label="Filtrar serviços por categoria"
-            className="inline-flex flex-wrap items-center justify-center gap-1.5 p-1.5 bg-[#1C1814]/95 border border-[#E3C8B2]/20 rounded-2xl backdrop-blur-md shadow-xl"
-          >
-            {serviceCategories.map((cat) => {
-              const isSelected = selectedCategory === cat.id;
-              return (
-                <button
-                  key={cat.id}
-                  role="tab"
-                  aria-selected={isSelected}
-                  onClick={() => setSelectedCategory(cat.id)}
-                  className={`px-4 py-2.5 text-xs sm:text-sm font-medium rounded-xl whitespace-nowrap transition-all duration-200 focus:outline-none focus:ring-1 focus:ring-[#E3C8B2] ${
-                    isSelected
-                      ? 'bg-gradient-to-r from-[#E3C8B2] to-[#F4E2D2] text-[#141311] font-semibold shadow-md'
-                      : 'text-[#DDD4CB] hover:text-[#F7F5F2] hover:bg-[#24201C]'
-                  }`}
-                >
-                  {cat.label}
-                </button>
-              );
-            })}
-          </div>
-        </div>
-
-        {/* Category count indicator */}
-        <div className="mb-6 flex items-center justify-between text-xs text-[#DDD4CB]/80 px-2 font-mono">
-          <span>
-            Exibindo <strong className="text-[#F7F5F2] font-sans font-semibold">{filteredServices.length}</strong> {filteredServices.length === 1 ? 'serviço' : 'serviços'}
-          </span>
-          <span className="font-sans">Propostas comerciais sob medida</span>
-        </div>
-
         {/* Services Grid (3 columns on desktop, 2 on tablet, 1 on mobile) */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 items-stretch">
-          {filteredServices.map((service) => (
+        <div className="flex flex-wrap justify-center gap-6 sm:gap-8">
+          {servicesData.map((service) => (
+            <div key={service.id} className="flex w-full md:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.34rem)]">
             <ServiceCard
               key={service.id}
               service={service}
               onOpenDetails={onOpenDetails}
             />
+            </div>
           ))}
         </div>
       </div>

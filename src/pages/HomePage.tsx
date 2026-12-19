@@ -34,7 +34,7 @@ interface HomePageProps {
 export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenDetails }) => {
   // 6 representative services from different categories for the home showcase
   const featuredServices = servicesData.filter((s) =>
-    ['landing-page', 'reformulacao-sites', 'manutencao-suporte', 'marketplace-performance', 'design-loja-virtual', 'design-instagram'].includes(s.id)
+    ['reformulacao-sites', 'manutencao-suporte', 'marketplace-performance', 'design-instagram'].includes(s.id)
   );
 
   return (
@@ -216,7 +216,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenDetails })
               Outros serviços da ELVANO
             </h2>
             <p className="mt-2 text-sm sm:text-base text-[#DDD4CB] max-w-xl">
-              Depois do site no ar, também posso cuidar de landing pages, manutenção mensal, da sua loja no marketplace e do visual do seu Instagram.
+              Depois do site no ar, também cuido da manutenção, da sua loja no marketplace e do visual do seu Instagram. Já tem site? Eu reformulo.
             </p>
           </div>
 
@@ -231,7 +231,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenDetails })
         </div>
 
         {/* 6 Featured Service Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 items-stretch max-w-5xl mx-auto">
           {featuredServices.map((service) => (
             <ServiceCard
               key={service.id}
