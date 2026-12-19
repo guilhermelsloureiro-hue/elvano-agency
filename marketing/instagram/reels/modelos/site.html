@@ -1,0 +1,48 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Reels "site rolando": gancho, um site de exemplo rolando no celular, chamada final.
+     DADOS: segmento, nome_segmento, gancho, cta_titulo?, cta_sub?, cta_botao? -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+.gancho{position:absolute;left:84px;right:84px;top:540px}
+.gancho h1{font-size:112px;margin-top:40px}
+#lab{position:absolute;left:0;right:0;top:250px;text-align:center}
+#lab .n{font-family:"Cormorant Garamond",serif;font-size:76px;margin-top:14px}
+.phone{position:absolute;left:50%;top:470px;width:632px;height:1290px;margin-left:-316px;border-radius:84px;background:#0D0C0B;padding:20px;box-shadow:0 60px 140px rgba(0,0,0,.7),0 0 0 2px rgba(227,200,178,.25)}
+.screen{width:592px;height:1250px;border-radius:66px;overflow:hidden;position:relative;background:#0D0C0B}
+.screen iframe{position:absolute;left:0;top:64px;width:390px;height:781px;border:0;transform:scale(1.518);transform-origin:0 0}
+.notch{position:absolute;top:16px;left:50%;width:160px;height:36px;margin-left:-80px;border-radius:24px;background:#000;z-index:5}
+</style></head><body>
+<div class="top"><div class="logo">ELVANO<span>AGENCY</span></div><div class="reg">Região Oeste de SP</div></div>
+<div class="cena" id="c1"><div class="gancho"><div class="eyebrow" id="eb"></div><h1 id="gancho"></h1></div></div>
+<div class="cena" id="c2">
+ <div id="lab"><div class="eyebrow" style="justify-content:center">Modelo de site</div><div class="n" id="nome"></div></div>
+ <div class="phone"><div class="screen"><div class="notch"></div><iframe id="f"></iframe></div></div>
+</div>
+<div class="cena" id="c3"><div class="cta" id="cta"></div></div>
+<div class="foot"><span>elvano-agency.com.br</span><span>WhatsApp (11) 91202-2007</span></div>
+<script src="comum.js"></script>
+<script>
+const D = window.DADOS;
+document.getElementById('eb').textContent = D.eyebrow || 'Para negócios locais';
+U.palavras(document.getElementById('gancho'), D.gancho);
+document.getElementById('nome').textContent = D.nome_segmento;
+document.getElementById('f').src = '/exemplos/' + D.segmento + '/index.html';
+document.getElementById('cta').innerHTML = CTA_HTML(D);
+const G = 3.4, S = 9.6, END = G + S + 3.8;
+window.END = END;
+window.setT = function (t) {
+  document.getElementById('c1').style.opacity = U.fade(t, -1, G, .4);
+  U.animaPalavras(document.getElementById('gancho'), t, .15);
+  document.getElementById('c2').style.opacity = U.fade(t, G - .3, G + S + .1, .4);
+  const f = document.getElementById('f'), doc = f.contentDocument;
+  if (doc && doc.scrollingElement) {
+    const max = Math.min(doc.scrollingElement.scrollHeight - 781, 3600);
+    const k = U.clamp((t - G - 1.2) / (S - 2.2));
+    f.contentWindow.scrollTo({ top: U.ease(k) * max, behavior: 'instant' });
+  }
+  U.sobe(document.querySelector('.phone'), t, G - .3, 120);
+  document.getElementById('c3').style.opacity = U.fade(t, G + S, END + 1, .45);
+  U.sobe(document.getElementById('cta'), t, G + S);
+};
+</script></body></html>

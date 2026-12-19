@@ -1,0 +1,156 @@
+{
+  "periodo": "21/12/2026 a 03/01/2027",
+  "regra": "Reels na segunda, quarta e sexta. Posts na terça, quinta, sábado e domingo.",
+  "hashtags_base": "#jandira #barueri #itapevi #cotia #carapicuiba #osasco #negociolocal",
+  "itens": [
+    {
+      "data": "2026-12-21", "tipo": "reel", "modelo": "site", "id": "reel-site-pizzaria",
+      "dados": {"segmento": "pizzaria", "nome_segmento": "Pizzaria", "eyebrow": "Pizzarias e restaurantes",
+                "gancho": "Como seria o site da *sua pizzaria?*"},
+      "legenda": "Como seria o site da sua pizzaria? 🍕\n\nCardápio com preços, pedido direto pelo WhatsApp, área de delivery, horários e mapa. Tudo em uma página que abre rápido no celular.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/pizzaria\n\nQuer ver como ficaria o da sua? Eu monto a prévia da página inicial e te mando no WhatsApp, sem custo. Link na bio.",
+      "hashtags": "#pizzaria #delivery #restaurante"
+    },
+    {
+      "data": "2026-12-22", "tipo": "post", "modelo": "carrossel", "id": "carrossel-o-que-o-cliente-procura",
+      "dados": {"etiqueta": "Dica",
+        "capa": {"eyebrow": "Antes de te chamar", "titulo": "4 coisas que o cliente procura <i>no seu site</i>", "sub": "Se ele não encontra rápido, ele chama o próximo da lista."},
+        "slides": [
+          {"icone": "pin", "titulo": "Endereço, horário e como chegar", "texto": "Parece básico, mas é a primeira coisa que muita gente procura. Com mapa, de preferência."},
+          {"icone": "layers", "titulo": "O que você faz", "texto": "Seus serviços ou produtos explicados de um jeito simples, com fotos. Se fizer sentido no seu ramo, com preços ou faixas de valor."},
+          {"icone": "msg", "titulo": "Um botão para chamar no WhatsApp", "texto": "Em todas as páginas, visível no celular. Quanto menos passos, mais gente chama."},
+          {"icone": "image", "titulo": "Fotos reais", "texto": "Do espaço, da equipe e do trabalho pronto. Foto real passa mais confiança do que qualquer imagem de banco."}
+        ],
+        "final": {"titulo": "O seu site tem as quatro?", "sub": "Se não tem site ainda, eu monto a prévia da sua página inicial e te mando no WhatsApp."}
+      },
+      "legenda": "Antes de te chamar, o cliente quer saber 4 coisas. Se o seu site (ou o seu Instagram) não mostra isso rápido, ele vai para o próximo da lista. 👉 Arraste para ver.\n\nSalve este post para conferir depois e me chame se quiser ver como ficaria o site do seu negócio.",
+      "hashtags": "#dicasparanegocios #sitesprofissionais #pequenosnegocios"
+    },
+    {
+      "data": "2026-12-23", "tipo": "reel", "modelo": "dica", "id": "reel-dica-sinais-precisa-de-site",
+      "dados": {"eyebrow": "Dica para o seu negócio", "gancho": "3 sinais de que o seu negócio *precisa de um site*",
+        "dicas": [
+          {"titulo": "Você responde as mesmas perguntas todo dia", "texto": "Endereço, horário, serviços, valores. Um site responde por você, a qualquer hora."},
+          {"titulo": "Quem procura no Google não te acha", "texto": "Sem site, quem aparece primeiro na busca costuma ser o concorrente."},
+          {"titulo": "O link da sua bio não leva a nada", "texto": "Um site junta tudo em um endereço só: serviços, fotos, localização e WhatsApp."}
+        ]},
+      "legenda": "Se você se identificou com pelo menos um desses, está na hora de ter um site. 👀\n\nEu monto a prévia da página inicial do seu negócio e te mando no WhatsApp, sem custo. Você só decide depois de ver. Link na bio.",
+      "hashtags": "#sitesprofissionais #empreendedorismo #pequenosnegocios"
+    },
+    {
+      "data": "2026-12-24", "tipo": "post", "modelo": "data", "id": "post-natal",
+      "dados": {"etiqueta": "Boas festas", "icone": "gift", "eyebrow": "24 de dezembro", "titulo": "Feliz <i>Natal</i>",
+                "sub": "Obrigado por acompanhar a ELVANO. Que o seu negócio feche o ano com a casa cheia."},
+      "legenda": "Feliz Natal! 🎄\n\nObrigado a cada pessoa e a cada negócio que acompanhou a ELVANO até aqui. Que o fim de ano seja de casa cheia e muito descanso.\n\nGuilherme, ELVANO",
+      "hashtags": ""
+    },
+    {
+      "data": "2026-12-25", "tipo": "reel", "modelo": "site", "id": "reel-site-unhas",
+      "dados": {"segmento": "unhas", "nome_segmento": "Estúdio de unhas", "eyebrow": "Estúdios de beleza",
+                "gancho": "Como seria o site do *seu estúdio?*"},
+      "legenda": "Como seria o site do seu estúdio? 💅\n\nServiços com valores, galeria de trabalhos e botão para agendar direto pelo WhatsApp.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/unhas\n\nQuer ver o do seu negócio? Peça a prévia sem custo pelo link na bio.",
+      "hashtags": "#nailsdesigner #manicure #esteticacotia #granjaviana"
+    },
+    {
+      "data": "2026-12-26", "tipo": "post", "modelo": "carrossel", "id": "carrossel-instagram-e-site",
+      "dados": {"etiqueta": "Dica",
+        "capa": {"eyebrow": "Já tenho Instagram", "titulo": "Por que ter <i>site e Instagram</i>", "sub": "Os dois não competem. Cada um faz uma parte do trabalho."},
+        "slides": [
+          {"icone": "smartphone", "titulo": "O Instagram mostra o dia a dia", "texto": "Posts e stories aproximam você de quem já te segue e mostram o seu trabalho acontecendo."},
+          {"icone": "search", "titulo": "O site aparece no Google", "texto": "Quem ainda não te conhece procura no Google. É lá que o site trabalha por você."},
+          {"icone": "check", "titulo": "O site é seu", "texto": "Algoritmo muda e conta pode ser bloqueada. O site e o endereço continuam sendo do seu negócio."},
+          {"icone": "layers", "titulo": "Um leva ao outro", "texto": "Link do site na bio, botão do Instagram no site. Os dois juntos passam mais confiança."}
+        ],
+        "final": {"titulo": "Quer ver como ficaria o seu site?", "sub": "Eu monto a prévia da página inicial com as cores e o jeito do seu Instagram."}
+      },
+      "legenda": "\"Já tenho Instagram, preciso de site?\" É a pergunta que eu mais escuto. Arraste para ver por que os dois funcionam melhor juntos. 👉\n\nSe quiser ver como ficaria o site do seu negócio, me chame no WhatsApp. A prévia não tem custo.",
+      "hashtags": "#instagramparanegocios #sitesprofissionais #marketinglocal"
+    },
+    {
+      "data": "2026-12-27", "tipo": "post", "modelo": "unico", "id": "post-reformulacao",
+      "dados": {"etiqueta": "Reformulação", "eyebrow": "Já tem site?", "titulo": "Site lento ou antigo também <i>afasta cliente.</i>",
+                "sub": "Se o seu site demora para abrir no celular ou está com cara de antigo, eu reformulo mantendo o endereço e o que já funciona.",
+                "cta": "Peça a prévia do novo visual", "tam_titulo": 96},
+      "legenda": "Ter site é ótimo. Mas se ele demora para abrir no celular, está desatualizado ou difícil de navegar, muita gente desiste antes de te chamar.\n\nNa reformulação, o site ganha visual novo e fica mais rápido, mantendo o mesmo endereço. Me mande o link do seu site que eu te mostro como ele poderia ficar.",
+      "hashtags": "#reformulacaodesite #sitesprofissionais"
+    },
+    {
+      "data": "2026-12-28", "tipo": "reel", "modelo": "antes_depois", "id": "reel-antes-depois-negocio-site",
+      "dados": {"gancho": "O site grátis do Google *saiu do ar.* E o seu?",
+                "antes_titulo": "Link antigo do <i>Google</i>",
+                "antes_texto": "Desde 2024, os endereços .negocio.site e .business.site mostram erro. Muita gente ainda tem esse link na bio e no cartão.",
+                "antes_url": "seunegocio.negocio.site",
+                "depois_titulo": "Site próprio, <i>com o seu endereço</i>",
+                "segmento": "odontologia"},
+      "legenda": "Seu link ainda funciona? 👀\n\nEm 2024 o Google desativou os sites gratuitos do Perfil da Empresa (.negocio.site e .business.site). Quem clica nesses links hoje encontra uma página de erro.\n\nSe o seu Instagram, cartão ou perfil no Google ainda usa esse endereço, me chama. Eu monto a prévia de um site próprio para o seu negócio, sem custo.",
+      "hashtags": "#googlemeunegocio #perfildaempresa #sitesprofissionais"
+    },
+    {
+      "data": "2026-12-29", "tipo": "post", "modelo": "carrossel", "id": "carrossel-checklist-2027",
+      "dados": {"etiqueta": "Checklist",
+        "capa": {"eyebrow": "Fim de ano", "titulo": "Seu site está pronto <i>para 2027?</i>", "sub": "Cinco pontos para conferir em 2 minutos."},
+        "slides": [
+          {"icone": "smartphone", "titulo": "Abre rápido no celular", "texto": "A maioria das visitas vem do celular. Se demora, a pessoa volta para o Google."},
+          {"icone": "msg", "titulo": "Tem botão de WhatsApp em todas as páginas", "texto": "Quem quer falar com você não deveria precisar procurar o número."},
+          {"icone": "pin", "titulo": "Mostra endereço, horário e mapa", "texto": "Atualizados, incluindo os horários de feriado."},
+          {"icone": "image", "titulo": "Tem fotos reais e recentes", "texto": "Do espaço, da equipe e do trabalho. Foto antiga passa a impressão de negócio parado."},
+          {"icone": "search", "titulo": "Aparece quando buscam o seu nome", "texto": "Pesquise o nome do seu negócio no Google e veja o que aparece primeiro."}
+        ],
+        "final": {"titulo": "Faltou algum item?", "sub": "Eu te ajudo a resolver. Se ainda não tem site, peça a prévia da sua página inicial."}
+      },
+      "legenda": "Checklist de fim de ano: o seu site está pronto para 2027? ✅\n\nSalve para conferir com calma. Se faltou algum item, ou se você ainda não tem site, me chame no WhatsApp.",
+      "hashtags": "#checklist #sitesprofissionais #planejamento2027"
+    },
+    {
+      "data": "2026-12-30", "tipo": "reel", "modelo": "site", "id": "reel-site-dentista",
+      "dados": {"segmento": "odontologia", "nome_segmento": "Clínica odontológica", "eyebrow": "Clínicas e consultórios",
+                "gancho": "Como seria o site da *sua clínica?*"},
+      "legenda": "Como seria o site da sua clínica? 🦷\n\nTratamentos, equipe, convênios e agendamento de avaliação a um toque, com um visual claro que transmite cuidado.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/odontologia\n\nPeça a prévia do site da sua clínica, sem custo. Link na bio.",
+      "hashtags": "#odontologia #clinicaodontologica #dentista"
+    },
+    {
+      "data": "2026-12-31", "tipo": "post", "modelo": "data", "id": "post-ano-novo",
+      "dados": {"etiqueta": "Boas festas", "icone": "sparkle", "eyebrow": "31 de dezembro", "titulo": "Feliz <i>2027</i>",
+                "sub": "Que o novo ano traga mais clientes, mais projetos e um site à altura do seu negócio."},
+      "legenda": "Feliz 2027! ✨\n\nQue o novo ano venha com mais clientes, mais projetos e muitas conquistas para o seu negócio. A ELVANO segue por aqui para ajudar.\n\nGuilherme, ELVANO",
+      "hashtags": ""
+    },
+    {
+      "data": "2027-01-01", "tipo": "reel", "modelo": "dica", "id": "reel-dica-marketplace",
+      "dados": {"eyebrow": "Loja no marketplace", "gancho": "3 detalhes que deixam sua loja no *marketplace* mais profissional",
+        "dicas": [
+          {"titulo": "Fotos com fundo limpo", "texto": "Produto bem iluminado, sem bagunça atrás. É a primeira coisa que o comprador compara."},
+          {"titulo": "Capas e banners no mesmo padrão", "texto": "Mesmas cores e fontes em toda a vitrine. A loja passa a ter cara de marca."},
+          {"titulo": "Títulos com o que o cliente digita", "texto": "Nome do produto, modelo e medida. É assim que ele aparece na busca."}
+        ],
+        "cta_eyebrow": "Loja no Mercado Livre e na Shopee",
+        "cta_titulo": "Quer uma loja com <i>cara profissional?</i>",
+        "cta_sub": "Vitrine, anúncios e gestão das campanhas dentro do marketplace.",
+        "cta_botao": "Fale com a ELVANO"},
+      "legenda": "Vende no Mercado Livre ou na Shopee? Esses 3 detalhes mudam a cara da sua loja. 🛍️\n\nNa ELVANO o trabalho no marketplace é completo: padrão visual da vitrine, anúncios e gestão das campanhas patrocinadas. Me chame no WhatsApp para conversar.",
+      "hashtags": "#mercadolivre #shopee #lojavirtual #ecommerce"
+    },
+    {
+      "data": "2027-01-02", "tipo": "post", "modelo": "carrossel", "id": "carrossel-como-funciona",
+      "dados": {"etiqueta": "Como funciona",
+        "capa": {"eyebrow": "Do primeiro contato ao site no ar", "titulo": "Como é fazer um site <i>com a ELVANO</i>", "sub": "Tudo direto comigo, pelo WhatsApp."},
+        "slides": [
+          {"icone": "msg", "titulo": "Conversa pelo WhatsApp", "texto": "Você me conta o que faz, onde atende e o que quer destacar."},
+          {"icone": "eye", "titulo": "Prévia da página inicial", "texto": "Eu monto a prévia com as cores e o jeito do seu negócio. Sem custo e sem compromisso."},
+          {"icone": "calendar", "titulo": "Proposta por escrito", "texto": "Se gostar, combinamos escopo, prazo e revisões por escrito antes de começar."},
+          {"icone": "check", "titulo": "Site no ar", "texto": "Você aprova, o site vai ao ar e eu te explico como usar. Se quiser, sigo cuidando dele todo mês."}
+        ],
+        "final": {"titulo": "Começamos pela prévia?", "sub": "Me mande o nome e o segmento do seu negócio."}
+      },
+      "legenda": "Como é fazer um site com a ELVANO, do primeiro contato ao site no ar. 👉 Arraste.\n\nO primeiro passo é a prévia da página inicial, que não tem custo. Me chame no WhatsApp pelo link da bio.",
+      "hashtags": "#sitesprofissionais #empreendedorismo"
+    },
+    {
+      "data": "2027-01-03", "tipo": "post", "modelo": "unico", "id": "post-design-instagram",
+      "dados": {"etiqueta": "Design", "eyebrow": "Design para Instagram e anúncios", "titulo": "Seu Instagram também pode ter <i>cara de marca.</i>",
+                "sub": "Organizo o visual do feed, crio modelos de posts e stories e as artes para os seus anúncios no Meta e no Google.",
+                "cta": "Fale comigo", "tam_titulo": 96},
+      "legenda": "Um feed organizado, com cores e fontes da sua marca, passa mais confiança antes mesmo de a pessoa ler qualquer coisa.\n\nNo design para Instagram eu cuido da direção visual do perfil, crio modelos de posts e stories para você usar no dia a dia e as artes nos formatos certos para anúncios no Meta e no Google. Me chame no WhatsApp.",
+      "hashtags": "#designparainstagram #identidadevisual #socialmedia"
+    }
+  ]
+}

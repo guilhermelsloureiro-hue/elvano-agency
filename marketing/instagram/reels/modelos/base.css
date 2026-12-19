@@ -1,0 +1,20 @@
+/* Estilo comum a todos os Reels (1080x1920). */
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Manrope,sans-serif;color:#F7F5F2;
+background:radial-gradient(1200px 900px at 85% -5%,rgba(227,200,178,.18),transparent 60%),radial-gradient(900px 800px at -10% 105%,rgba(168,135,105,.16),transparent 60%),#141311;position:relative}
+.top{position:absolute;top:96px;left:84px;right:84px;display:flex;justify-content:space-between;align-items:center;z-index:10}
+.logo{font-family:"Cormorant Garamond",serif;font-size:46px;font-weight:600;letter-spacing:.03em}
+.logo span{font-family:Manrope;font-size:22px;letter-spacing:.36em;color:#C7BEB5;margin-left:12px;font-weight:500}
+.reg{font-size:22px;letter-spacing:.28em;text-transform:uppercase;color:#E3C8B2;font-weight:600}
+.cena{position:absolute;inset:0;opacity:0}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;line-height:1.05;letter-spacing:-.01em}
+h1 i,.ouro{color:#E3C8B2}
+.eyebrow{font-size:26px;letter-spacing:.28em;text-transform:uppercase;color:#E3C8B2;font-weight:700;display:flex;align-items:center;gap:18px}
+.eyebrow:before{content:"";width:60px;height:2px;background:linear-gradient(90deg,transparent,#E3C8B2)}
+.w{display:inline-block;opacity:0;transform:translateY(30px)}
+.pill{display:inline-flex;align-items:center;gap:18px;background:linear-gradient(90deg,#E3C8B2,#F4E2D2);color:#141311;font-weight:800;border-radius:999px;font-size:44px;padding:34px 58px}
+.foot{position:absolute;left:84px;right:84px;bottom:110px;display:flex;justify-content:space-between;font-size:28px;color:#C7BEB5;border-top:1px solid rgba(227,200,178,.22);padding-top:30px;z-index:10}
+.cta{position:absolute;left:84px;right:84px;top:560px}
+.cta h1{font-size:108px;margin-top:34px}
+.cta p{font-size:40px;color:#DDD4CB;line-height:1.4;margin-top:40px}
+.card{background:rgba(32,28,24,.88);border:1.5px solid rgba(227,200,178,.25);border-radius:40px}
