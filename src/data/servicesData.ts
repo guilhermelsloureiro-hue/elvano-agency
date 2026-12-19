@@ -130,7 +130,7 @@ export const servicesData: ServiceItem[] = [
     billingType: 'mensal',
     badge: 'Mercado Livre',
     description:
-      'Vitrine profissional e anúncios patrocinados para vender mais no Mercado Livre, na Shopee e em outros marketplaces.',
+      'Trabalho completo no Mercado Livre, na Shopee e em outros marketplaces: vitrine profissional, anúncios e gestão das campanhas patrocinadas.',
     deliveries: [
       'Padrão visual da loja: banners, vitrine, fotos e capas dos anúncios',
       'Gestão dos anúncios patrocinados dentro do marketplace',
@@ -159,12 +159,12 @@ export const servicesData: ServiceItem[] = [
     deliveries: [
       'Direção visual do perfil: cores, fontes e organização do feed',
       'Modelos editáveis de posts e stories',
-      'Artes nos formatos certos para anúncios, quando você precisar',
+      'Artes nos formatos certos para anúncios no Meta Ads e no Google Ads',
     ],
     baseScope:
       'Briefing do negócio, definição do visual, organização do feed e criação dos modelos e peças combinados em proposta.',
     scopeConditions:
-      'Quantidade de peças, formatos, prazos e revisões constam na proposta. Não inclui gestão diária do perfil nem gestão de anúncios.',
+      'Quantidade de peças, formatos, prazos e revisões constam na proposta. Para Meta Ads e Google Ads, a entrega são as artes: a gestão das campanhas não está inclusa. Não inclui gestão diária do perfil.',
     idealFor:
       'Negócios que querem passar mais confiança para quem chega ao perfil e ter artes prontas para divulgar.',
     imageSrc: designInstagramWebp,

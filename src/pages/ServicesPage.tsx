@@ -31,8 +31,8 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onOpenDetails }) => 
           <div className="p-4 rounded-xl bg-[#201C18]/85 border border-[#E3C8B2]/20 text-xs sm:text-sm text-[#DDD4CB] leading-relaxed flex items-start gap-3 shadow-md">
             <AlertCircle className="w-4 h-4 text-[#E3C8B2] shrink-0 mt-0.5" />
             <div>
-              <strong className="text-[#F7F5F2] font-medium block mb-0.5">Anúncios só no marketplace:</strong>
-              A ELVANO não faz gestão de anúncios no Instagram (Meta) nem no Google. No marketplace, sim: a verba dos anúncios é paga pelo cliente direto à plataforma.
+              <strong className="text-[#F7F5F2] font-medium block mb-0.5">Como funcionam os anúncios:</strong>
+              No marketplace, o trabalho é completo: vitrine, anúncios e gestão das campanhas. No Meta Ads e no Google Ads, a ELVANO cria as artes; a gestão das campanhas fica com você ou com quem já cuida delas.
             </div>
           </div>
 
