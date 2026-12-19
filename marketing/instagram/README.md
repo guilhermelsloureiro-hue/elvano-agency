@@ -29,6 +29,11 @@ python3 gerar.py calendario/... --dia 2026-12-23     # um dia só
 
 Cada Reels leva uns 2 minutos para gerar, e cada post leva alguns segundos.
 
+## Regras de publicação (definidas pelo Guilherme)
+- **No máximo 1 publicação por dia** no Instagram, para não parecer spam.
+- **Tudo é publicado só depois do "aprovado" do Guilherme**, às 12h.
+- **A mídia da ELVANO é só o Instagram orgânico e o site.** A ELVANO não usa Google Ads. Nunca criar, aprovar ou impulsionar anúncios (Meta, Instagram ou Google) sem o Guilherme saber e pedir.
+
 ## Regras de conteúdo
 - **Nunca colocar preço dos serviços da ELVANO.** A chamada é sempre para a prévia ou para o WhatsApp.
 - **Sem números inventados**, sem depoimentos falsos e sem promessa de resultado.
