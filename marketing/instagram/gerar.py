@@ -49,7 +49,12 @@ def subir_servidor():
 
 
 def legenda_completa(item, cal):
-    tags = ' '.join(t for t in [item.get('hashtags', ''), cal.get('hashtags_base', '')] if t).strip()
+    vistos, tags = set(), []
+    for t in ' '.join([item.get('hashtags', ''), cal.get('hashtags_base', '')]).split():
+        if t not in vistos:
+            vistos.add(t)
+            tags.append(t)
+    tags = ' '.join(tags)
     return item['legenda'] + (('\n\n' + tags) if tags and item.get('hashtags', None) != '' else '')
 
 

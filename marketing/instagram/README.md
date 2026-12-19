@@ -13,6 +13,20 @@ em partes. Cada parte tem uma pasta e um responsável, e uma não precisa mexer 
 
 `perfil-inicial/` guarda o kit de abertura do perfil: os 9 primeiros posts, os destaques e o anúncio.
 
+## Controle na planilha
+Tudo é acompanhado na planilha **ELVANO – Prospecção**:
+- **Painel:** o resumo de tudo.
+- **Instagram – calendário:** uma linha por dia, com a prévia, a legenda, a situação e o link do post. O Guilherme aprova mudando a Situação para Aprovado.
+- **Clientes – funil:** todos os possíveis clientes e a etapa de cada um.
+- **Melhorias:** o que melhorar e a prioridade.
+- **Acessos e permissões:** o que o Claude pode e não pode fazer.
+
+Rotina automática:
+- **10h47:** o post do dia vai para aprovação.
+- **12h03 e 17h03:** publica o post do dia, se a Situação estiver como Aprovado.
+
+Quando um calendário novo for criado, as linhas dele também entram na aba Instagram – calendário.
+
 ## Ritmo
 - **Reels:** segunda, quarta e sexta.
 - **Posts:** terça, quinta, sábado e domingo. Pode ser post único ou carrossel.
