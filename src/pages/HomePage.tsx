@@ -34,7 +34,7 @@ interface HomePageProps {
 export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenDetails }) => {
   // 6 representative services from different categories for the home showcase
   const featuredServices = servicesData.filter((s) =>
-    ['landing-page', 'reformulacao-sites', 'manutencao-suporte', 'design-instagram', 'design-loja-virtual', 'criativos-campanhas'].includes(s.id)
+    ['landing-page', 'reformulacao-sites', 'manutencao-suporte', 'marketplace-performance', 'design-loja-virtual', 'design-instagram'].includes(s.id)
   );
 
   return (
@@ -216,7 +216,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenDetails })
               Outros serviços da ELVANO
             </h2>
             <p className="mt-2 text-sm sm:text-base text-[#DDD4CB] max-w-xl">
-              Depois do site no ar, também posso cuidar de landing pages, manutenção mensal e do visual do seu Instagram.
+              Depois do site no ar, também posso cuidar de landing pages, manutenção mensal, da sua loja no marketplace e do visual do seu Instagram.
             </p>
           </div>
 

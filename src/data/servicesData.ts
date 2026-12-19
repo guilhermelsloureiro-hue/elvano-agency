@@ -4,6 +4,7 @@ import siteCompletoWebp from '../assets/images/site_completo_custom_179198497734
 import landingPageWebp from '../assets/images/landing_page_service_1793015364654.webp';
 import reformulacaoWebp from '../assets/images/reformulacao_service_1793015377831.webp';
 import manutencaoWebp from '../assets/images/manutencao_service_1793015392722.webp';
+import marketplacePerfWebp from '../assets/images/marketplace_perf_custom_1791984972341.webp';
 import criativosWebp from '../assets/images/criativos_service_1793015410131.webp';
 
 import designInstagramJpg from '../assets/images/design_instagram_custom_1791984971502.jpg';
@@ -12,6 +13,7 @@ import siteCompletoJpg from '../assets/images/site_completo_custom_1791984977344
 import landingPageJpg from '../assets/images/landing_page_service_1793015364654.jpg';
 import reformulacaoJpg from '../assets/images/reformulacao_service_1793015377831.jpg';
 import manutencaoJpg from '../assets/images/manutencao_service_1793015392722.jpg';
+import marketplacePerfJpg from '../assets/images/marketplace_perf_custom_1791984972341.jpg';
 import criativosJpg from '../assets/images/criativos_service_1793015410131.jpg';
 
 export type ServiceCategory = 'todos' | 'anuncios' | 'marketplace' | 'design' | 'sites' | 'integradas';
@@ -49,6 +51,7 @@ export interface ServiceItem {
 export const serviceCategories: { id: ServiceCategory; label: string }[] = [
   { id: 'todos', label: 'Todos' },
   { id: 'sites', label: 'Sites' },
+  { id: 'marketplace', label: 'Marketplace' },
   { id: 'design', label: 'Design' },
 ];
 
@@ -148,6 +151,52 @@ export const servicesData: ServiceItem[] = [
     mockupType: 'manutencao',
   },
   {
+    id: 'marketplace-performance',
+    name: 'Marketplace Performance',
+    slug: 'marketplace-performance',
+    categories: ['marketplace'],
+    billingType: 'mensal',
+    badge: 'Anúncios no marketplace',
+    description: 'Gestão de anúncios patrocinados e análise de oportunidades para seus produtos no marketplace.',
+    deliveries: [
+      'Planejamento de mídia patrocinada em 1 marketplace de atuação',
+      'Acompanhamento de campanhas, lances e indicadores de conversão',
+      'Análise de curva de produtos com recomendações práticas de otimização',
+    ],
+    baseScope:
+      'Planejamento de mídia patrocinada na plataforma de marketplace escolhida, acompanhamento das campanhas ativas, leitura analítica de indicadores e recomendações táticas.',
+    scopeConditions:
+      'Gestão focada em mídia de desempenho no canal. Controle de estoque físico, empacotamento, logística de envio, atendimento ao comprador (SAC) e operação integral da conta não estão inclusos. A verba dos anúncios é paga pelo cliente diretamente ao marketplace.',
+    idealFor:
+      'Lojistas que já vendem em marketplaces e querem acelerar o giro dos produtos através de tráfego patrocinado inteligente.',
+    imageSrc: marketplacePerfWebp,
+    imageFallback: marketplacePerfJpg,
+    mockupType: 'marketplace',
+  },
+  {
+    id: 'design-loja-virtual',
+    name: 'Design de Loja Virtual e Marketplace',
+    shortName: 'Design de Loja e Marketplace',
+    slug: 'design-loja-virtual',
+    categories: ['design', 'marketplace'],
+    billingType: 'projeto',
+    description: 'Uma vitrine mais organizada e profissional na sua loja virtual ou na sua loja no marketplace.',
+    deliveries: [
+      'Direção visual personalizada e coerente com o público-alvo',
+      'Banners, vitrine e página inicial da loja virtual ou da loja no marketplace',
+      'Padronização visual das fotos e capas dos anúncios de produtos',
+    ],
+    baseScope:
+      'Direção visual da loja, criação de banners principais e secundários, organização da vitrine e padrão visual para as fotos e capas dos anúncios, conforme a plataforma utilizada (loja virtual própria ou marketplace como Mercado Livre e Shopee).',
+    scopeConditions:
+      'Serviço focado na criação e design visual. Custos da plataforma, cadastramento em massa de centenas de produtos, configuração de meios de pagamento, integrações de ERP e programação avançada são alinhados em proposta à parte caso necessários.',
+    idealFor:
+      'Lojas que vendem pela internet, no próprio site ou em marketplaces, e sentem que a vitrine atual não transmite o valor dos seus produtos.',
+    imageSrc: designLojaWebp,
+    imageFallback: designLojaJpg,
+    mockupType: 'loja',
+  },
+  {
     id: 'design-instagram',
     name: 'Design para Instagram',
     slug: 'design-instagram',
@@ -168,28 +217,6 @@ export const servicesData: ServiceItem[] = [
     imageSrc: designInstagramWebp,
     imageFallback: designInstagramJpg,
     mockupType: 'instagram',
-  },
-  {
-    id: 'design-loja-virtual',
-    name: 'Design de Loja Virtual',
-    slug: 'design-loja-virtual',
-    categories: ['design'],
-    billingType: 'projeto',
-    description: 'Uma vitrine digital mais organizada, clara e alinhada à identidade do seu negócio.',
-    deliveries: [
-      'Direção visual personalizada e layout coerente com o público-alvo',
-      'Estruturação visual de home page, banners conceituais e vitrines',
-      'Apresentação clara de produtos para facilitar a experiência de compra',
-    ],
-    baseScope:
-      'Direção visual de e-commerce, planejamento da disposição da página inicial, criação de banners principais e secundários, e guia de apresentação de produtos conforme a plataforma utilizada.',
-    scopeConditions:
-      'Serviço focado na criação e design visual. Custos da plataforma de e-commerce, cadastramento em massa de centenas de SKUs, configuração de meios de pagamento bancários, integrações de ERP e programação avançada de código são alinhados em proposta à parte caso necessários.',
-    idealFor:
-      'Marcas com e-commerce que sentem que a loja atual não transmite o devido valor e precisam de um visual atraente e profissional.',
-    imageSrc: designLojaWebp,
-    imageFallback: designLojaJpg,
-    mockupType: 'loja',
   },
   {
     id: 'criativos-campanhas',

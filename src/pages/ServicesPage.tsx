@@ -30,7 +30,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onOpenDetails }) => 
             Serviços especializados e escopos claros
           </h1>
           <p className="mt-4 text-base sm:text-lg text-[#DDD4CB] leading-relaxed">
-            Sites, landing pages, manutenção e design para negócios locais, com escopo combinado antes de começar.
+            Sites, landing pages, manutenção, marketplace e design, com escopo combinado antes de começar.
           </p>
         </div>
 
@@ -39,8 +39,8 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onOpenDetails }) => 
           <div className="p-4 rounded-xl bg-[#201C18]/85 border border-[#E3C8B2]/20 text-xs sm:text-sm text-[#DDD4CB] leading-relaxed flex items-start gap-3 shadow-md">
             <AlertCircle className="w-4 h-4 text-[#E3C8B2] shrink-0 mt-0.5" />
             <div>
-              <strong className="text-[#F7F5F2] font-medium block mb-0.5">Foco em sites:</strong>
-              A ELVANO não faz gestão de anúncios. Se você anuncia ou pretende anunciar, o site e as landing pages ficam prontos para receber essas visitas.
+              <strong className="text-[#F7F5F2] font-medium block mb-0.5">Anúncios só no marketplace:</strong>
+              A ELVANO não faz gestão de anúncios no Instagram (Meta) nem no Google. No marketplace, sim: a verba dos anúncios é paga pelo cliente direto à plataforma.
             </div>
           </div>
 
