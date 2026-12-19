@@ -1,6 +1,6 @@
 import React from 'react';
-import fotoWebp from '../assets/images/guilherme_lousada_2026.webp';
-import fotoJpg from '../assets/images/guilherme_lousada_2026.jpg';
+import fotoWebp from '../assets/images/guilherme_lousada_2026_256.webp';
+import fotoJpg from '../assets/images/guilherme_lousada_2026_256.jpg';
 
 interface GuilhermePhotoProps {
   className?: string;
@@ -26,8 +26,8 @@ export const GuilhermePhoto: React.FC<GuilhermePhotoProps> = ({
       <img
         src={fotoJpg}
         alt={alt}
-        width={900}
-        height={900}
+        width={256}
+        height={256}
         className={`${className} ${roundedClass} ${imgClassName}`}
         style={{ objectFit: 'cover', objectPosition: 'center top' }}
         loading={loading}
