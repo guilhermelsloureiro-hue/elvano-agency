@@ -38,7 +38,7 @@ window.setT = function (t) {
   document.getElementById('c2').style.opacity = U.fade(t, G - .2, FIM_DICAS + .1, .35);
   D.dicas.forEach((_, i) => {
     const a = G + i * P, el = document.getElementById('d' + i);
-    el.style.opacity = U.fade(t, a, a + P, .3);
+    el.style.opacity = U.fade(t, a, a + P, .14);
     U.sobe(el, t, a, 50, .5);
     document.querySelectorAll('#barra b')[i].style.transform = `scaleX(${U.clamp((t - a) / P)})`;
   });
