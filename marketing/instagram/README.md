@@ -33,6 +33,8 @@ Cada Reels leva uns 2 minutos para gerar, e cada post leva alguns segundos.
 - **No máximo 1 publicação por dia** no Instagram, para não parecer spam.
 - **Tudo é publicado só depois do "aprovado" do Guilherme**, às 12h.
 - **A mídia da ELVANO é só o Instagram orgânico e o site.** A ELVANO não usa Google Ads. Nunca criar, aprovar ou impulsionar anúncios (Meta, Instagram ou Google) sem o Guilherme saber e pedir.
+- **O Meta Ads é cuidado pelo Guilherme.** O Claude dá suporte: ajuda a montar campanhas, artes e textos e a ler os resultados, mas só quando ele pede.
+- **3 dias antes de o calendário acabar**, avisar o Guilherme e trazer ideias para as próximas 2 semanas. O calendário novo só é montado depois que ele aprovar as ideias.
 
 ## Regras de conteúdo
 - **Nunca colocar preço dos serviços da ELVANO.** A chamada é sempre para a prévia ou para o WhatsApp.
