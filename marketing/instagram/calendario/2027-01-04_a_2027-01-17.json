@@ -66,7 +66,7 @@
    "modelo": "historia",
    "id": "historia-ep4-oficina",
    "tema": "O site da oficina sumiu… e ninguém percebeu",
-   "narracao": "O site da oficina do seu Jorge sumiu. E ninguém percebeu. Quem tentava entrar via uma página de erro. O domínio venceu, e ninguém renovou. Agora tem alguém cuidando do site todo mês. E o seu Jorge só cuida dos carros. Quem cuida do seu site?",
+   "narracao": "Vozes geradas na ElevenLabs (narrador e personagens), já mixadas no vídeo. Roteiro: ver dados.cenas[].linhas.",
    "dados": {
     "episodio": "Histórias ELVANO · Ep. 4",
     "personagens": {
@@ -76,14 +76,22 @@
       "calca": "#2b5876",
       "cabelo": "#9e9e9e",
       "tipo": "careca",
-      "bigode": true
+      "bigode": true,
+      "cor": "#FFC56B",
+      "nome": "SEU JORGE"
      },
-     "CLIENTE": {
+     "MARCOS": {
       "pele": "#f1c27d",
       "camisa": "#e91e63",
       "calca": "#24324a",
       "cabelo": "#3a2a1a",
-      "tipo": "curto"
+      "tipo": "curto",
+      "cor": "#7CF0A0",
+      "nome": "MARCOS"
+     },
+     "NARRADOR": {
+      "nome": "",
+      "cor": "#FFFFFF"
      }
     },
     "cenas": [
@@ -102,10 +110,15 @@
         "segura": "chave"
        }
       ],
-      "falas": [
-       "O SITE DA OFICINA",
-       "DO SEU JORGE",
-       "SUMIU"
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "[suspenseful] Segunda-feira. A oficina do seu Jorge abriu cedo, como sempre."
+       },
+       {
+        "quem": "JORGE",
+        "texto": "[cheerful] Bom dia! Hoje a semana promete!"
+       }
       ]
      },
      {
@@ -123,6 +136,12 @@
         "bracos": "segura",
         "segura": "chave"
        }
+      ],
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "[whispering] Mas naquela manhã, o site da oficina sumiu. E ninguém percebeu."
+       }
       ]
      },
      {
@@ -130,7 +149,7 @@
       "fundo": "sala",
       "pessoas": [
        {
-        "ref": "CLIENTE",
+        "ref": "MARCOS",
         "x": 330,
         "y": 1560,
         "esc": 0.95,
@@ -150,10 +169,15 @@
        "texto": "O endereço deste site não está mais ativo.",
        "atraso": 0.6
       },
-      "falas": [
-       "QUEM TENTAVA ENTRAR",
-       "VIA UMA",
-       "PÁGINA DE ERRO"
+      "linhas": [
+       {
+        "quem": "MARCOS",
+        "texto": "[confused] Ué... oficina do Jorge... domínio expirado?"
+       },
+       {
+        "quem": "MARCOS",
+        "texto": "[sighs] Será que fechou? Vou procurar outra."
+       }
       ]
      },
      {
@@ -170,9 +194,15 @@
         "bracos": "baixo"
        }
       ],
-      "falas": [
-       "O DOMÍNIO VENCEU",
-       "E NINGUÉM RENOVOU"
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "O domínio tinha vencido. E ninguém renovou."
+       },
+       {
+        "quem": "JORGE",
+        "texto": "[worried] Como assim, o meu site saiu do ar? Desde quando?!"
+       }
       ]
      },
      {
@@ -210,10 +240,15 @@
         "Fotos novas"
        ]
       },
-      "falas": [
-       "AGORA TEM ALGUÉM",
-       "CUIDANDO DO SITE",
-       "TODO MÊS"
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "Então o seu Jorge passou a ter alguém cuidando do site todo mês."
+       },
+       {
+        "quem": "JORGE",
+        "texto": "[relieved] Domínio em dia, horário atualizado... e eu nem preciso lembrar."
+       }
       ]
      },
      {
@@ -228,17 +263,37 @@
         "esc": 0.95,
         "humor": "feliz",
         "bracos": "cima"
+       },
+       {
+        "ref": "MARCOS",
+        "x": 640,
+        "y": 1460,
+        "esc": 0.9,
+        "humor": "feliz",
+        "bracos": "segura",
+        "celular": true
        }
       ],
-      "falas": [
-       "E O SEU JORGE",
-       "SÓ CUIDA",
-       "DOS CARROS"
+      "linhas": [
+       {
+        "quem": "MARCOS",
+        "texto": "[friendly] Seu Jorge, achei vocês pelo site! Dá pra olhar meu carro hoje?"
+       },
+       {
+        "quem": "JORGE",
+        "texto": "[laughs] Traz que a gente olha agora!"
+       }
       ]
      },
      {
       "dur": 4.6,
-      "fim": true
+      "fim": true,
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "E o seu site... tem alguém cuidando dele?"
+       }
+      ]
      }
     ],
     "fim": {
@@ -246,6 +301,12 @@
      "sub": "Na Manutenção Mensal eu acompanho, atualizo e corrijo o seu site todo mês.",
      "botao": "Fale com a ELVANO",
      "obs": "História ilustrativa, criada pela ELVANO."
+    },
+    "vozes": {
+     "NARRADOR": "Brian – Warm & Emotional Storyteller (vQCPlzZ469uqVHAX36TF)",
+     "JORGE": "Milton Berger (tgNw6tiDA4uX31lHaLu8)",
+     "MARCOS": "Jonas – Narração para as Redes Sociais (FNFHdaVbi7wJOAURQRbZ)",
+     "modelo": "eleven_v4"
     }
    },
    "legenda": "O site da oficina sumiu numa segunda-feira… e ninguém percebeu. 🔧\n\nHistórias ELVANO · Ep. 4\n\nDomínio vencido, informação desatualizada, site fora do ar: na Manutenção Mensal eu cuido disso por você, todo mês. Me chame no WhatsApp.\n\n(História ilustrativa.)",
@@ -364,7 +425,7 @@
    "modelo": "historia",
    "id": "historia-ep5-instagram",
    "tema": "Ela postava todo dia… e ninguém entendia o perfil",
-   "narracao": "A Júlia postava todo dia no Instagram. Mas o perfil não convencia. Cada post de um jeito, sem padrão nenhum. Quem entrava não entendia o que ela fazia. Então ela organizou o visual. Agora o perfil passa confiança. Seu Instagram tem cara de marca?",
+   "narracao": "Vozes geradas na ElevenLabs (narrador e personagens), já mixadas no vídeo. Roteiro: ver dados.cenas[].linhas.",
    "dados": {
     "episodio": "Histórias ELVANO · Ep. 5",
     "personagens": {
@@ -373,7 +434,22 @@
       "camisa": "#B76E79",
       "calca": "#3b2230",
       "cabelo": "#a0522d",
-      "tipo": "longo"
+      "tipo": "longo",
+      "cor": "#FF9FC8",
+      "nome": "JÚLIA"
+     },
+     "NANDA": {
+      "pele": "#8d5524",
+      "camisa": "#3b82f6",
+      "calca": "#26324a",
+      "cabelo": "#111",
+      "tipo": "longo",
+      "cor": "#7FB2FF",
+      "nome": "NANDA"
+     },
+     "NARRADOR": {
+      "nome": "",
+      "cor": "#FFFFFF"
      }
     },
     "cenas": [
@@ -393,10 +469,15 @@
         "celular": true
        }
       ],
-      "falas": [
-       "A JÚLIA POSTAVA",
-       "TODO DIA",
-       "NO INSTAGRAM"
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "[suspenseful] A Júlia postava no Instagram todo santo dia."
+       },
+       {
+        "quem": "JULIA",
+        "texto": "[determined] Foto de unha, frase motivacional, meme... posta tudo!"
+       }
       ]
      },
      {
@@ -414,6 +495,12 @@
         "humor": "neutro",
         "bracos": "baixo"
        }
+      ],
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "[whispering] Mas tinha alguma coisa errada. E ela não sabia o quê."
+       }
       ]
      },
      {
@@ -429,10 +516,15 @@
        "estilo": "bagunçado",
        "perfil": "@julia.nails"
       },
-      "falas": [
-       "CADA POST",
-       "DE UM JEITO",
-       "SEM PADRÃO NENHUM"
+      "linhas": [
+       {
+        "quem": "NANDA",
+        "texto": "[curious] Deixa eu ver o perfil dessa manicure..."
+       },
+       {
+        "quem": "NANDA",
+        "texto": "[confused] Hmm... cada post de um jeito. Ela faz unha ou vende outra coisa?"
+       }
       ]
      },
      {
@@ -449,9 +541,15 @@
         "bracos": "baixo"
        }
       ],
-      "falas": [
-       "QUEM ENTRAVA",
-       "NÃO ENTENDIA O QUE ELA FAZIA"
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "Quem entrava no perfil... não entendia o que ela fazia."
+       },
+       {
+        "quem": "JULIA",
+        "texto": "[sad] Eu posto tanto... por que ninguém me chama?"
+       }
       ]
      },
      {
@@ -483,10 +581,15 @@
        "perfil": "@julia.nails",
        "atraso": 0.9
       },
-      "falas": [
-       "ENTÃO ELA",
-       "ORGANIZOU",
-       "O VISUAL"
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "Então a Júlia organizou o visual: cores, fontes e posts no mesmo padrão."
+       },
+       {
+        "quem": "JULIA",
+        "texto": "[excited] Agora sim! Olha que perfil lindo, tem cara de marca!"
+       }
       ]
      },
      {
@@ -498,21 +601,42 @@
       "pessoas": [
        {
         "ref": "JULIA",
-        "x": 540,
+        "x": 380,
         "y": 1280,
         "esc": 1.0,
         "humor": "feliz",
         "bracos": "cima"
+       },
+       {
+        "ref": "NANDA",
+        "x": 780,
+        "y": 1280,
+        "esc": 0.95,
+        "humor": "feliz",
+        "bracos": "segura",
+        "celular": true
        }
       ],
-      "falas": [
-       "AGORA O PERFIL",
-       "PASSA CONFIANÇA"
+      "linhas": [
+       {
+        "quem": "NANDA",
+        "texto": "[happy] Oi, Júlia! Amei seu perfil. Tem horário sábado?"
+       },
+       {
+        "quem": "JULIA",
+        "texto": "[laughs] Tenho sim! Já te chamo no WhatsApp!"
+       }
       ]
      },
      {
       "dur": 4.6,
-      "fim": true
+      "fim": true,
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "E o seu Instagram... tem cara de marca?"
+       }
+      ]
      }
     ],
     "fim": {
@@ -520,6 +644,12 @@
      "sub": "Direção visual do perfil, modelos de posts e stories e artes para anúncios.",
      "botao": "Fale com a ELVANO",
      "obs": "História ilustrativa, criada pela ELVANO."
+    },
+    "vozes": {
+     "NARRADOR": "Brian – Warm & Emotional Storyteller (vQCPlzZ469uqVHAX36TF)",
+     "JULIA": "Bianca – Quirky and Animated (HReOQZPV9tH5iTEnSbGo)",
+     "NANDA": "Larissa Vasconcelos (E8coQI8QJIMu5Hxt4hIx)",
+     "modelo": "eleven_v4"
     }
    },
    "legenda": "Ela postava todo dia… mas o perfil não convencia. 💅\n\nHistórias ELVANO · Ep. 5\n\nCores, fontes e posts no mesmo padrão fazem o perfil passar confiança antes mesmo de a pessoa ler qualquer coisa. No Design para Instagram eu cuido disso por você. Me chame no WhatsApp.\n\n(História ilustrativa.)",
@@ -606,7 +736,7 @@
    "modelo": "historia",
    "id": "historia-ep6-qrcode",
    "tema": "O QR code do cartão levava para um erro",
-   "narracao": "A Célia entregou cartões com QR code. Só tinha um problema. Quem escaneava caía numa página de erro. O site grátis do Google tinha saído do ar. Então ela fez um site próprio. Agora o QR code abre o cardápio, e a encomenda vem no WhatsApp. Quer ver como o site do seu negócio pode ficar?",
+   "narracao": "Vozes geradas na ElevenLabs (narrador e personagens), já mixadas no vídeo. Roteiro: ver dados.cenas[].linhas.",
    "dados": {
     "episodio": "Histórias ELVANO · Ep. 6",
     "personagens": {
@@ -616,14 +746,22 @@
       "calca": "#4a2a3a",
       "cabelo": "#111111",
       "tipo": "coque",
-      "avental": "#c2577e"
+      "avental": "#c2577e",
+      "cor": "#FFC56B",
+      "nome": "DONA CÉLIA"
      },
-     "CLIENTE": {
+     "RAFAEL": {
       "pele": "#f1c27d",
       "camisa": "#3b82f6",
       "calca": "#24324a",
       "cabelo": "#3a2a1a",
-      "tipo": "curto"
+      "tipo": "curto",
+      "cor": "#7FB2FF",
+      "nome": "RAFAEL"
+     },
+     "NARRADOR": {
+      "nome": "",
+      "cor": "#FFFFFF"
      }
     },
     "cenas": [
@@ -642,10 +780,15 @@
         "segura": "cartao"
        }
       ],
-      "falas": [
-       "A CÉLIA ENTREGOU",
-       "CARTÕES",
-       "COM QR CODE"
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "[suspenseful] Na feira do bairro, a Célia distribuiu cartões com QR code."
+       },
+       {
+        "quem": "CELIA",
+        "texto": "[cheerful] É só apontar a câmera e fazer a encomenda, viu?"
+       }
       ]
      },
      {
@@ -663,6 +806,12 @@
         "bracos": "segura",
         "segura": "cartao"
        }
+      ],
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "[whispering] Só tinha um problema..."
+       }
       ]
      },
      {
@@ -676,7 +825,7 @@
       },
       "pessoas": [
        {
-        "ref": "CLIENTE",
+        "ref": "RAFAEL",
         "x": 330,
         "y": 1560,
         "esc": 0.95,
@@ -694,10 +843,15 @@
        "url": "docesdacelia.negocio.site",
        "atraso": 0.8
       },
-      "falas": [
-       "QUEM ESCANEAVA",
-       "CAÍA NUMA",
-       "PÁGINA DE ERRO"
+      "linhas": [
+       {
+        "quem": "RAFAEL",
+        "texto": "[curious] Vou pedir aquele bolo de pote... aponta a câmera..."
+       },
+       {
+        "quem": "RAFAEL",
+        "texto": "[confused] Página não encontrada? Ué, cadê a loja?"
+       }
       ]
      },
      {
@@ -714,9 +868,15 @@
         "bracos": "baixo"
        }
       ],
-      "falas": [
-       "O SITE GRÁTIS DO GOOGLE",
-       "TINHA SAÍDO DO AR"
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "O QR code levava para um site grátis do Google. E ele tinha saído do ar."
+       },
+       {
+        "quem": "CELIA",
+        "texto": "[worried] Mas eu entreguei um monte de cartões!"
+       }
       ]
      },
      {
@@ -753,10 +913,15 @@
        "sub": "Veja o cardápio e encomende pelo WhatsApp.",
        "botao": "Fazer encomenda"
       },
-      "falas": [
-       "ENTÃO ELA FEZ",
-       "UM SITE",
-       "PRÓPRIO"
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "Então a Célia fez um site próprio, com o nome dela."
+       },
+       {
+        "quem": "CELIA",
+        "texto": "[excited] Agora o QR code abre o cardápio... e a encomenda vem no WhatsApp!"
+       }
       ]
      },
      {
@@ -767,26 +932,53 @@
       "pessoas": [
        {
         "ref": "CELIA",
-        "x": 540,
+        "x": 380,
         "y": 1240,
         "esc": 1.0,
         "humor": "feliz",
         "bracos": "cima"
+       },
+       {
+        "ref": "RAFAEL",
+        "x": 780,
+        "y": 1240,
+        "esc": 0.95,
+        "humor": "feliz",
+        "bracos": "segura",
+        "segura": "bolo"
        }
       ],
-      "falas": [
-       "AGORA O QR CODE",
-       "ABRE O CARDÁPIO",
-       "E A ENCOMENDA VEM NO WHATSAPP"
+      "linhas": [
+       {
+        "quem": "RAFAEL",
+        "texto": "[happy] Dona Célia, agora abriu! Quero dois bolos de pote!"
+       },
+       {
+        "quem": "CELIA",
+        "texto": "[laughs] Saindo, meu filho!"
+       }
       ]
      },
      {
       "dur": 4.6,
-      "fim": true
+      "fim": true,
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "E o link do seu cartão... ainda funciona?"
+       }
+      ]
      }
     ],
     "fim": {
-     "obs": "História ilustrativa, criada pela ELVANO."
+     "obs": "História ilustrativa, criada pela ELVANO.",
+     "titulo": "E o link do seu cartão <i>ainda funciona?</i>"
+    },
+    "vozes": {
+     "NARRADOR": "Brian – Warm & Emotional Storyteller (vQCPlzZ469uqVHAX36TF)",
+     "CELIA": "Lucinda – Earthy and Wise (fs3nd19KF2GO2hLTzkBm)",
+     "RAFAEL": "Stephano (VL8OhSdXRmJ9XnM32bK3)",
+     "modelo": "eleven_v4"
     }
    },
    "legenda": "O QR code do cartão levava para uma página de erro… 📇😱\n\nHistórias ELVANO · Ep. 6\n\nOs sites grátis do Google (.negocio.site) saíram do ar em 2024. Se o seu cartão ou a sua bio ainda usam esse link, me chama: eu monto a prévia de um site próprio para o seu negócio, sem custo.\n\n(História ilustrativa.)",

@@ -68,9 +68,25 @@ Campos em `dados`:
   - `fim: true`: indica a última cena, a da ELVANO.
 - `fim`: `titulo`, `sub`, `botao` e `obs`. Deixe sempre o aviso "História ilustrativa".
 
-Campo extra do item: `narracao`, o texto para a narração em voz. A ideia é usar o "Texto para fala" do Instagram ou gravar com a voz do Guilherme.
+#### Com vozes (formato atual, aprovado em 20/12)
+Em vez de `falas`, cada cena leva `linhas`: `[{quem, texto}]`. `quem` é `NARRADOR` ou um personagem. O `texto` vai para a ElevenLabs como está, com a marcação de tom entre colchetes: `[suspenseful]`, `[whispering]`, `[sighs]`, `[surprised]`, `[shocked]`, `[excited]`, `[laughs]`, `[worried]`, `[confused]` e outras.
 
-Regras: a história é sempre ilustrativa, sem números de resultado e sem promessa de vendas. Cada episódio mostra um problema real que um dos serviços resolve.
+Cada personagem tem `nome` (o nome que aparece em cima da legenda) e `cor` (a cor da legenda). O `NARRADOR` leva `{nome: "", cor: "#FFFFFF"}`. Cada personagem mantém a mesma voz do começo ao fim, e o narrador da série é sempre o Brian. O campo `dados.vozes` registra a voz usada para cada um.
+
+Os áudios ficam em `reels/vozes/<id do item>/01.mp3, 02.mp3...`, um por fala e na ordem das `linhas`. Ao lado de cada um, `NN.json` guarda os tempos das palavras, como a ElevenLabs devolve. Quando essa pasta existe, o `gerar.py` usa o `reels/vozes.py`, que faz três coisas:
+- calcula a duração de cada cena pelo áudio, com respiros curtos e sem buracos (o `dur` da cena é ignorado);
+- sincroniza a legenda palavra por palavra, na cor de quem fala, e anima a boca do personagem;
+- mixa as vozes no `reels.mp4`.
+
+Nas cenas com `titulo` e na tela final, a voz toca mas a legenda não aparece.
+
+Como gerar as vozes: use o conector da ElevenLabs (`creative_generate_speech`, modelo `eleven_v4`, uma geração por fala, todas no mesmo flow). Depois baixe cada `media[].url` e salve os `words` no `.json`.
+
+Roteiro: de 12 a 13 falas, entre 45 e 60 s. A estrutura é gancho, suspense, descoberta com outro personagem, reação, solução, final feliz com diálogo e a pergunta do narrador na tela final.
+
+Campo antigo `narracao`: só nos episódios sem vozes, com o texto para o "Texto para fala" do Instagram.
+
+Regras: a história é sempre ilustrativa, sem números de resultado e sem promessa de vendas. Cada episódio mostra um problema real que um dos serviços resolve. Voz da ElevenLabs só vai ao ar com plano pago (licença comercial).
 
 **Segmentos com site de exemplo:** `pizzaria`, `unhas`, `odontologia` e `empresa`.
 

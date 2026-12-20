@@ -460,7 +460,7 @@
    "modelo": "historia",
    "id": "historia-ep2-salao",
    "tema": "Os clientes entravam no site… e saíam em 3 segundos",
-   "narracao": "A Carla tinha site, mas a agenda vivia vazia. O que estava acontecendo? No celular da cliente, o site demorava pra abrir. E ela desistia em três segundos. Então a Carla reformulou o site. Agora abre rápido, e o agendamento é no WhatsApp. Seu site está lento ou antigo?",
+   "narracao": "Vozes geradas na ElevenLabs (narrador e personagens), já mixadas no vídeo. Roteiro: ver dados.cenas[].linhas.",
    "dados": {
     "episodio": "Histórias ELVANO · Ep. 2",
     "personagens": {
@@ -470,14 +470,22 @@
       "calca": "#3b2230",
       "cabelo": "#1b1b1b",
       "tipo": "longo",
-      "avental": "#b76e79"
+      "avental": "#b76e79",
+      "cor": "#FF9FC8",
+      "nome": "CARLA"
      },
-     "CLIENTE": {
+     "BIA": {
       "pele": "#f1c27d",
       "camisa": "#ff9800",
       "calca": "#26324a",
       "cabelo": "#8d5524",
-      "tipo": "longo"
+      "tipo": "longo",
+      "cor": "#7CF0A0",
+      "nome": "BIA"
+     },
+     "NARRADOR": {
+      "nome": "",
+      "cor": "#FFFFFF"
      }
     },
     "cenas": [
@@ -496,10 +504,15 @@
         "bracos": "baixo"
        }
       ],
-      "falas": [
-       "A CARLA TINHA SITE",
-       "MAS A AGENDA",
-       "VIVIA VAZIA"
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "[suspenseful] O salão da Carla tinha tudo: cadeira boa, produto bom... e até site."
+       },
+       {
+        "quem": "CARLA",
+        "texto": "[sighs] Então por que a minha agenda tá vazia de novo?"
+       }
       ]
      },
      {
@@ -517,6 +530,12 @@
         "humor": "neutro",
         "bracos": "baixo"
        }
+      ],
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "[whispering] O problema estava no celular das clientes."
+       }
       ]
      },
      {
@@ -525,7 +544,7 @@
       "etiqueta": "NO CELULAR DA CLIENTE",
       "pessoas": [
        {
-        "ref": "CLIENTE",
+        "ref": "BIA",
         "x": 330,
         "y": 1560,
         "esc": 0.95,
@@ -543,10 +562,15 @@
        "texto": "Carregando...",
        "atraso": 0.6
       },
-      "falas": [
-       "O SITE DEMORAVA",
-       "PRA ABRIR",
-       "NO CELULAR..."
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "Do outro lado da cidade, a Bia procurava um salão."
+       },
+       {
+        "quem": "BIA",
+        "texto": "[impatient] Vai, abre... abre logo..."
+       }
       ]
      },
      {
@@ -555,7 +579,7 @@
       "escuro": 0.55,
       "pessoas": [
        {
-        "ref": "CLIENTE",
+        "ref": "BIA",
         "x": 540,
         "y": 1560,
         "esc": 0.95,
@@ -563,9 +587,45 @@
         "bracos": "baixo"
        }
       ],
-      "falas": [
-       "E ELA DESISTIA",
-       "EM 3 SEGUNDOS"
+      "linhas": [
+       {
+        "quem": "BIA",
+        "texto": "[annoyed] Ah, desisto. Vou no outro, que abre rapidinho."
+       },
+       {
+        "quem": "NARRADOR",
+        "texto": "[serious] Três segundos. Foi o tempo que ela esperou."
+       }
+      ]
+     },
+     {
+      "fundo": "salao",
+      "placa": "STUDIO CARLA",
+      "escuro": 0.25,
+      "pessoas": [
+       {
+        "ref": "CARLA",
+        "x": 300,
+        "y": 1260,
+        "esc": 0.95,
+        "humor": "surpreso",
+        "bracos": "segura",
+        "celular": true
+       }
+      ],
+      "fone": {
+       "x": 560,
+       "y": 300,
+       "w": 450,
+       "h": 900,
+       "tipo": "lento",
+       "texto": "Carregando..."
+      },
+      "linhas": [
+       {
+        "quem": "CARLA",
+        "texto": "[shocked] Gente... o meu site demora tudo isso pra abrir?!"
+       }
       ]
      },
      {
@@ -603,10 +663,15 @@
        "sub": "Corte, cor e escova com hora marcada.",
        "botao": "Agendar horário"
       },
-      "falas": [
-       "ENTÃO ELA",
-       "REFORMULOU",
-       "O SITE"
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "Então a Carla reformulou o site. Mesmo endereço, visual novo."
+       },
+       {
+        "quem": "CARLA",
+        "texto": "[excited] Abriu na hora! E o botão de agendar vai direto pro WhatsApp!"
+       }
       ]
      },
      {
@@ -618,29 +683,54 @@
       "pessoas": [
        {
         "ref": "CARLA",
-        "x": 540,
+        "x": 380,
         "y": 1260,
         "esc": 1.0,
         "humor": "feliz",
         "bracos": "cima"
+       },
+       {
+        "ref": "BIA",
+        "x": 780,
+        "y": 1260,
+        "esc": 0.92,
+        "humor": "feliz",
+        "bracos": "baixo"
        }
       ],
-      "falas": [
-       "AGORA ABRE RÁPIDO",
-       "E O AGENDAMENTO",
-       "É NO WHATSAPP"
+      "linhas": [
+       {
+        "quem": "BIA",
+        "texto": "[happy] Oi, Carla! Vi seu site. Tem horário amanhã?"
+       },
+       {
+        "quem": "CARLA",
+        "texto": "[laughs] Tenho sim! Pode vir!"
+       }
       ]
      },
      {
       "dur": 4.6,
-      "fim": true
+      "fim": true,
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "E o seu site... abre rápido no celular do cliente?"
+       }
+      ]
      }
     ],
     "fim": {
-     "titulo": "Seu site está <i>lento ou antigo?</i>",
+     "titulo": "Seu site abre <i>rápido</i> no celular?",
      "sub": "Eu reformulo mantendo o endereço e o que já funciona. Me mande o link.",
      "botao": "Peça a prévia do novo visual",
      "obs": "História ilustrativa, criada pela ELVANO."
+    },
+    "vozes": {
+     "NARRADOR": "Brian – Warm & Emotional Storyteller (vQCPlzZ469uqVHAX36TF)",
+     "CARLA": "Rafaella – Deep & Natural (J7YJHN3HA03m6jg4lzBk)",
+     "BIA": "Teresinha – Energetic Teacher (zgJtwLCCTv9gwvuazaOj)",
+     "modelo": "eleven_v4"
     }
    },
    "legenda": "A Carla tinha site… mas a agenda vivia vazia. O que estava acontecendo? 💇‍♀️\n\nHistórias ELVANO · Ep. 2\n\nSite lento no celular faz o cliente desistir antes de te chamar. Na reformulação, o site ganha visual novo e fica rápido, mantendo o mesmo endereço. Me mande o link do seu site.\n\n(História ilustrativa.)",
@@ -729,7 +819,7 @@
    "modelo": "historia",
    "id": "historia-ep3-marketplace",
    "tema": "Mesmo produto, mesmo preço… por que só o concorrente vendia?",
-   "narracao": "O Bruno vendia o mesmo produto, pelo mesmo preço. Mas só o concorrente vendia. Olha a diferença: foto escura, título confuso. O cliente confia em quem parece profissional. Então ele arrumou a vitrine e os anúncios. Agora a loja tem cara de marca. Vende no Mercado Livre ou na Shopee?",
+   "narracao": "Vozes geradas na ElevenLabs (narrador e personagens), já mixadas no vídeo. Roteiro: ver dados.cenas[].linhas.",
    "dados": {
     "episodio": "Histórias ELVANO · Ep. 3",
     "personagens": {
@@ -738,7 +828,22 @@
       "camisa": "#3483fa",
       "calca": "#24324a",
       "cabelo": "#2b1d14",
-      "tipo": "curto"
+      "tipo": "curto",
+      "cor": "#7FB2FF",
+      "nome": "BRUNO"
+     },
+     "PAULA": {
+      "pele": "#c68642",
+      "camisa": "#22a06b",
+      "calca": "#24324a",
+      "cabelo": "#1b1b1b",
+      "tipo": "longo",
+      "cor": "#7CF0A0",
+      "nome": "PAULA"
+     },
+     "NARRADOR": {
+      "nome": "",
+      "cor": "#FFFFFF"
      }
     },
     "cenas": [
@@ -758,10 +863,15 @@
         "segura": "caixa"
        }
       ],
-      "falas": [
-       "O BRUNO VENDIA",
-       "O MESMO PRODUTO",
-       "PELO MESMO PREÇO"
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "[suspenseful] O Bruno vendia no marketplace. Mesmo produto do concorrente. Mesmo preço."
+       },
+       {
+        "quem": "BRUNO",
+        "texto": "[frustrated] Então me explica... por que só ele vende?"
+       }
       ]
      },
      {
@@ -778,6 +888,12 @@
         "esc": 1.0,
         "humor": "triste",
         "bracos": "baixo"
+       }
+      ],
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "[whispering] A resposta estava bem na frente dele."
        }
       ]
      },
@@ -805,10 +921,15 @@
         }
        ]
       },
-      "falas": [
-       "OLHA A DIFERENÇA",
-       "FOTO ESCURA",
-       "TÍTULO CONFUSO"
+      "linhas": [
+       {
+        "quem": "PAULA",
+        "texto": "[thoughtful] Bruno, olha os dois anúncios lado a lado."
+       },
+       {
+        "quem": "PAULA",
+        "texto": "[serious] O seu tem foto escura e um título que ninguém entende."
+       }
       ]
      },
      {
@@ -818,16 +939,30 @@
       "pessoas": [
        {
         "ref": "BRUNO",
-        "x": 540,
+        "x": 330,
         "y": 1300,
         "esc": 1.0,
         "humor": "surpreso",
         "bracos": "baixo"
+       },
+       {
+        "ref": "PAULA",
+        "x": 780,
+        "y": 1300,
+        "esc": 0.95,
+        "humor": "neutro",
+        "bracos": "baixo"
        }
       ],
-      "falas": [
-       "O CLIENTE CONFIA",
-       "EM QUEM PARECE PROFISSIONAL"
+      "linhas": [
+       {
+        "quem": "BRUNO",
+        "texto": "[surprised] Nossa... olhando assim, nem eu compraria de mim."
+       },
+       {
+        "quem": "NARRADOR",
+        "texto": "O cliente confia em quem parece profissional."
+       }
       ]
      },
      {
@@ -874,10 +1009,15 @@
         }
        ]
       },
-      "falas": [
-       "ENTÃO ELE ARRUMOU",
-       "A VITRINE",
-       "E OS ANÚNCIOS"
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "Então o Bruno arrumou a vitrine, as fotos e os anúncios."
+       },
+       {
+        "quem": "BRUNO",
+        "texto": "[excited] Agora sim! Foto clara, título certo... parece loja de verdade!"
+       }
       ]
      },
      {
@@ -888,22 +1028,42 @@
       "pessoas": [
        {
         "ref": "BRUNO",
-        "x": 540,
+        "x": 380,
         "y": 1300,
         "esc": 1.0,
         "humor": "feliz",
         "bracos": "cima"
+       },
+       {
+        "ref": "PAULA",
+        "x": 790,
+        "y": 1300,
+        "esc": 0.95,
+        "humor": "feliz",
+        "bracos": "segura",
+        "celular": true
        }
       ],
-      "falas": [
-       "AGORA A LOJA",
-       "TEM CARA",
-       "DE MARCA"
+      "linhas": [
+       {
+        "quem": "PAULA",
+        "texto": "[happy] Bruno! Caiu mais uma venda!"
+       },
+       {
+        "quem": "BRUNO",
+        "texto": "[laughs] Separa que eu embalo!"
+       }
       ]
      },
      {
       "dur": 4.6,
-      "fim": true
+      "fim": true,
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "E a sua loja... passa confiança pra quem compra?"
+       }
+      ]
      }
     ],
     "fim": {
@@ -911,6 +1071,12 @@
      "sub": "Vitrine, anúncios e gestão das campanhas dentro do marketplace.",
      "botao": "Fale com a ELVANO",
      "obs": "História ilustrativa, criada pela ELVANO."
+    },
+    "vozes": {
+     "NARRADOR": "Brian – Warm & Emotional Storyteller (vQCPlzZ469uqVHAX36TF)",
+     "BRUNO": "kleiton (ufKbp6DQTjFs6HQiL3T2)",
+     "PAULA": "Tatiana – Velvet Deep (l5wTjEH1vxiX3OmxRV3i)",
+     "modelo": "eleven_v4"
     }
    },
    "legenda": "Mesmo produto. Mesmo preço. Por que só o concorrente vendia? 🛍️\n\nHistórias ELVANO · Ep. 3\n\nNo marketplace, foto, título e vitrine fazem o cliente confiar. Na ELVANO o trabalho é completo: visual da loja, anúncios e gestão das campanhas patrocinadas. Me chame no WhatsApp.\n\n(História ilustrativa.)",
