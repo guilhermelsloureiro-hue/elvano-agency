@@ -1,0 +1,196 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Reels "historinha animada" (estilo desenho 2D com legenda palavra a palavra).
+     História ilustrativa: a Dona Rita, da pizzaria Forno da Vila (marca fictícia), que o cliente não achava no Google. -->
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:Manrope,sans-serif}
+.cena{position:absolute;inset:0;opacity:0;overflow:hidden}
+.palco{position:absolute;inset:0;transform-origin:50% 55%}
+svg{position:absolute;left:0;top:0}
+#leg{position:absolute;left:40px;right:40px;top:1330px;text-align:center;font-family:Anton,sans-serif;font-size:118px;line-height:1.05;color:#fff;text-transform:uppercase;
+  -webkit-text-stroke:10px #000;paint-order:stroke fill;text-shadow:0 8px 0 #000;z-index:20}
+.titulo{position:absolute;left:60px;right:60px;top:420px;text-align:center;font-family:Anton,sans-serif;font-size:150px;line-height:1.02;color:#fff;-webkit-text-stroke:12px #000;paint-order:stroke fill;text-shadow:0 10px 30px rgba(0,0,0,.6);z-index:15}
+.etiqueta{position:absolute;left:0;right:0;top:150px;text-align:center;font-family:Anton,sans-serif;font-size:84px;color:#7CF0A0;-webkit-text-stroke:8px #0b2e17;paint-order:stroke fill;z-index:15}
+.fone{position:absolute;width:520px;height:1040px;border-radius:70px;background:#111;padding:18px;box-shadow:0 40px 90px rgba(0,0,0,.55)}
+.fone .tela{width:100%;height:100%;border-radius:54px;overflow:hidden;background:#fff;position:relative}
+.busca{font-family:Arial,sans-serif;color:#202124;padding:40px 30px}
+.busca .barra{border:2px solid #dfe1e5;border-radius:40px;padding:20px 28px;font-size:30px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.busca .res{margin-top:34px;padding:22px 0;border-bottom:1px solid #eee}
+.busca .res b{display:block;font-size:30px;color:#1a0dab;font-weight:400}
+.busca .res span{display:block;font-size:24px;color:#4d5156;margin-top:8px}
+.estrela{color:#f5a623}
+.bolha{position:absolute;background:#DCF8C6;color:#111;font-size:34px;padding:22px 28px;border-radius:28px 28px 6px 28px;box-shadow:0 8px 20px rgba(0,0,0,.2);font-family:Manrope,sans-serif;font-weight:600}
+.fim{background:radial-gradient(1200px 900px at 85% -5%,rgba(227,200,178,.18),transparent 60%),#141311;color:#F7F5F2}
+.fim .logo{position:absolute;top:110px;left:84px;font-family:"Cormorant Garamond",serif;font-size:50px;font-weight:600}
+.fim .logo span{font-family:Manrope;font-size:22px;letter-spacing:.36em;color:#C7BEB5;margin-left:12px;font-weight:500}
+.fim h1{position:absolute;left:84px;right:84px;top:560px;font-family:"Cormorant Garamond",serif;font-weight:500;font-size:112px;line-height:1.05}
+.fim h1 i{color:#E3C8B2}
+.fim p{position:absolute;left:84px;right:84px;top:1030px;font-size:42px;color:#DDD4CB;line-height:1.4}
+.fim .pill{position:absolute;left:84px;top:1230px;display:inline-flex;align-items:center;gap:18px;background:linear-gradient(90deg,#E3C8B2,#F4E2D2);color:#141311;font-weight:800;border-radius:999px;font-size:46px;padding:34px 58px}
+.fim .rod{position:absolute;left:84px;right:84px;bottom:110px;display:flex;justify-content:space-between;font-size:28px;color:#C7BEB5;border-top:1px solid rgba(227,200,178,.22);padding-top:30px}
+.fim .obs{position:absolute;left:84px;right:84px;bottom:200px;font-size:24px;color:rgba(199,190,181,.7)}
+</style></head><body>
+
+<div class="cena" id="s1"><div class="palco" id="p1"></div><div class="etiqueta">SÁBADO, 20H</div></div>
+<div class="cena" id="s2"><div class="palco" id="p2" style="filter:brightness(.45)"></div><div class="titulo">E NINGUÉM<br>SABIA POR QUÊ</div></div>
+<div class="cena" id="s3"><div class="palco" id="p3"></div><div class="etiqueta">ATÉ QUE...</div></div>
+<div class="cena" id="s4"><div class="palco" id="p4"></div></div>
+<div class="cena" id="s5"><div class="palco" id="p5"></div><div class="etiqueta">DIAS DEPOIS</div></div>
+<div class="cena" id="s6"><div class="palco" id="p6"></div></div>
+<div class="cena fim" id="s7">
+  <div class="logo">ELVANO<span>AGENCY</span></div>
+  <h1>Quer ver como o site do <i>seu negócio</i> pode ficar?</h1>
+  <p>Eu monto a prévia da página inicial e te mando no WhatsApp, sem custo.</p>
+  <div class="pill"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#141311" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Peça a sua prévia</div>
+  <div class="obs">História ilustrativa. Forno da Vila é um modelo de site da ELVANO.</div>
+  <div class="rod"><span>elvano-agency.com.br</span><span>WhatsApp (11) 91202-2007</span></div>
+</div>
+<div id="leg"></div>
+
+<script>
+// ---------- desenho (SVG chapado, estilo da referência) ----------
+const W = 1080, H = 1920;
+function svg(inner, bg) { return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${bg || ''}${inner}</svg>`; }
+function sala(parede, chao, janelaNoite) {
+  const vidro = janelaNoite ? '#1d2a5a' : '#bfe4ff';
+  const lua = janelaNoite ? '<circle cx="880" cy="430" r="26" fill="#e9eefc"/>' : '<circle cx="860" cy="420" r="30" fill="#ffe27a"/>';
+  let listras = '';
+  for (let x = 0; x < W; x += 90) listras += `<rect x="${x}" y="0" width="45" height="1300" fill="rgba(255,255,255,.08)"/>`;
+  return `<rect width="${W}" height="1300" fill="${parede}"/>${listras}
+  <rect y="1300" width="${W}" height="620" fill="${chao}"/>
+  <rect x="700" y="330" width="300" height="330" rx="8" fill="#8b5e3c"/><rect x="718" y="348" width="264" height="294" fill="${vidro}"/>${lua}
+  <rect x="845" y="348" width="10" height="294" fill="#8b5e3c"/><rect x="718" y="490" width="264" height="10" fill="#8b5e3c"/>
+  <rect x="60" y="380" width="200" height="150" rx="6" fill="#6d4a2e"/><rect x="74" y="394" width="172" height="122" fill="#d8f0ff"/>
+  <path d="M74 516 L140 450 L190 490 L246 440 L246 516Z" fill="#7cc576"/><circle cx="210" cy="425" r="14" fill="#ffd54a"/>`;
+}
+function pessoa(o) {
+  // o: x, y (base dos pés), pele, camisa, calca, cabelo, tipo ('coque'|'curto'), humor ('feliz'|'triste'|'neutro'), bracos ('baixo'|'cima'|'segura'), avental
+  const s = o.esc || 1, x = o.x, y = o.y;
+  const boca = o.humor === 'triste' ? `<path d="M-22 40 Q0 22 22 40" stroke="#5a3b2a" stroke-width="7" fill="none" stroke-linecap="round"/>`
+    : o.humor === 'neutro' ? `<path d="M-18 36 L18 36" stroke="#5a3b2a" stroke-width="7" stroke-linecap="round"/>`
+    : `<path d="M-26 26 Q0 54 26 26" stroke="#5a3b2a" stroke-width="7" fill="#fff" stroke-linecap="round"/>`;
+  const olhos = o.humor === 'feliz' ? `<path d="M-46 -4 Q-34 -18 -22 -4" stroke="#2b1d14" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M22 -4 Q34 -18 46 -4" stroke="#2b1d14" stroke-width="7" fill="none" stroke-linecap="round"/>`
+    : `<circle cx="-34" cy="-4" r="10" fill="#2b1d14"/><circle cx="34" cy="-4" r="10" fill="#2b1d14"/>`;
+  const lagrima = o.humor === 'triste' ? `<path d="M46 12 q8 16 0 24 q-8 -8 0 -24z" fill="#6ec6ff"/>` : '';
+  const cabelo = o.tipo === 'coque'
+    ? `<circle cx="0" cy="-118" r="44" fill="${o.cabelo}"/><path d="M-96 -10 Q-100 -104 0 -104 Q100 -104 96 -10 Q80 -70 0 -70 Q-80 -70 -96 -10Z" fill="${o.cabelo}"/>`
+    : `<path d="M-98 -6 Q-104 -108 0 -108 Q104 -108 98 -6 Q86 -60 0 -66 Q-86 -60 -98 -6Z" fill="${o.cabelo}"/>`;
+  let bracos;
+  if (o.bracos === 'cima') bracos = `<path d="M-90 -250 L-170 -390" stroke="${o.camisa}" stroke-width="44" stroke-linecap="round"/><path d="M90 -250 L170 -390" stroke="${o.camisa}" stroke-width="44" stroke-linecap="round"/><circle cx="-172" cy="-396" r="24" fill="${o.pele}"/><circle cx="172" cy="-396" r="24" fill="${o.pele}"/>`;
+  else if (o.bracos === 'segura') bracos = `<path d="M-90 -250 L-60 -170" stroke="${o.camisa}" stroke-width="44" stroke-linecap="round"/><path d="M90 -250 L60 -170" stroke="${o.camisa}" stroke-width="44" stroke-linecap="round"/><circle cx="-58" cy="-164" r="24" fill="${o.pele}"/><circle cx="58" cy="-164" r="24" fill="${o.pele}"/>`;
+  else bracos = `<path d="M-90 -250 L-110 -120" stroke="${o.camisa}" stroke-width="44" stroke-linecap="round"/><path d="M90 -250 L110 -120" stroke="${o.camisa}" stroke-width="44" stroke-linecap="round"/><circle cx="-112" cy="-112" r="24" fill="${o.pele}"/><circle cx="112" cy="-112" r="24" fill="${o.pele}"/>`;
+  const avental = o.avental ? `<path d="M-62 -240 L62 -240 L74 -70 L-74 -70Z" fill="${o.avental}"/><rect x="-30" y="-180" width="60" height="40" rx="8" fill="rgba(255,255,255,.35)"/>` : '';
+  return `<g transform="translate(${x} ${y}) scale(${s})">
+    <ellipse cx="0" cy="6" rx="120" ry="18" fill="rgba(0,0,0,.18)"/>
+    <rect x="-70" y="-90" width="60" height="96" rx="20" fill="${o.calca}"/><rect x="10" y="-90" width="60" height="96" rx="20" fill="${o.calca}"/>
+    <ellipse cx="-44" cy="4" rx="44" ry="18" fill="#f4f4f4"/><ellipse cx="44" cy="4" rx="44" ry="18" fill="#f4f4f4"/>
+    <path d="M-92 -260 Q-100 -300 -40 -300 L40 -300 Q100 -300 92 -260 L84 -70 L-84 -70Z" fill="${o.camisa}"/>${avental}
+    ${bracos}${o.extra || ''}
+    <g transform="translate(0 -400)">
+      <circle cx="0" cy="0" r="100" fill="${o.pele}"/>${cabelo}
+      <circle cx="-62" cy="24" r="16" fill="rgba(255,110,110,.35)"/><circle cx="62" cy="24" r="16" fill="rgba(255,110,110,.35)"/>
+      ${olhos}${boca}${lagrima}
+    </g></g>`;
+}
+function pizza(cx, cy, r) {
+  let p = '';
+  [[-.4, -.3], [.35, -.2], [0, .35], [-.3, .3], [.4, .35]].forEach(([a, b]) => { p += `<circle cx="${cx + a * r}" cy="${cy + b * r}" r="${r * .13}" fill="#c0392b"/>`; });
+  return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#f0b14a"/><circle cx="${cx}" cy="${cy}" r="${r * .82}" fill="#ffd36b"/>${p}<circle cx="${cx - r * .1}" cy="${cy - r * .45}" r="${r * .08}" fill="#4e9a3a"/>`;
+}
+function coracao(x, y, s, cor) { return `<path transform="translate(${x} ${y}) scale(${s})" d="M0 30 C-40 0 -40 -30 -15 -30 C0 -30 0 -15 0 -10 C0 -15 0 -30 15 -30 C40 -30 40 0 0 30Z" fill="${cor}"/>`; }
+function pizzaria(cheia, luz) {
+  const forno = `<path d="M90 820 Q90 600 300 600 Q510 600 510 820Z" fill="#b5563a"/><path d="M170 820 Q170 690 300 690 Q430 690 430 820Z" fill="#2a1410"/>
+    <path d="M230 820 Q260 730 300 760 Q330 700 370 820Z" fill="#ff8a1e"/><path d="M265 820 Q285 770 305 790 Q325 760 340 820Z" fill="#ffd24a"/><rect x="60" y="820" width="480" height="60" fill="#8c3d27"/>`;
+  const placa = `<rect x="610" y="330" width="380" height="110" rx="20" fill="#E2552F"/><text x="800" y="402" text-anchor="middle" font-family="Anton" font-size="62" fill="#fff">FORNO DA VILA</text>`;
+  const balcao = `<rect x="0" y="1180" width="${W}" height="200" fill="#a0673f"/><rect x="0" y="1180" width="${W}" height="30" fill="#c4874f"/>`;
+  let mesas = '';
+  const mesa = (x) => `<rect x="${x - 110}" y="1560" width="220" height="24" rx="10" fill="#8b5e3c"/><rect x="${x - 10}" y="1584" width="20" height="150" fill="#6d4a2e"/>`;
+  mesas = mesa(220) + mesa(820);
+  let clientes = '';
+  if (cheia) {
+    clientes = pessoa({ x: 150, y: 1760, esc: .55, pele: '#f1c27d', camisa: '#3b82f6', calca: '#24324a', cabelo: '#3a2a1a', tipo: 'curto', humor: 'feliz', bracos: 'cima' })
+      + pessoa({ x: 300, y: 1760, esc: .55, pele: '#c68642', camisa: '#e91e63', calca: '#4a2a3a', cabelo: '#1b1b1b', tipo: 'coque', humor: 'feliz', bracos: 'baixo' })
+      + pessoa({ x: 900, y: 1760, esc: .55, pele: '#8d5524', camisa: '#22a06b', calca: '#1f3b2c', cabelo: '#111', tipo: 'curto', humor: 'feliz', bracos: 'cima' })
+      + pizza(220, 1530, 60) + pizza(820, 1530, 60);
+  }
+  const escuro = luz === false ? `<rect width="${W}" height="${H}" fill="rgba(10,10,30,.45)"/>` : '';
+  return sala('#f2d9a8', '#7a4f33', false).replace(/<rect x="700"[\s\S]*?<rect x="718" y="490"[^>]*\/>/, '') + forno + placa + balcao + mesas + clientes + escuro;
+}
+const RITA = { pele: '#f1c27d', camisa: '#ffffff', calca: '#2d2d44', cabelo: '#5a3218', tipo: 'coque', avental: '#E2552F' };
+const CLIENTE = { pele: '#e0ac69', camisa: '#2e9d5a', calca: '#26324a', cabelo: '#2b1d14', tipo: 'curto' };
+function sofa() { return `<rect x="140" y="1250" width="800" height="260" rx="60" fill="#6b5b95"/><rect x="100" y="1300" width="140" height="300" rx="50" fill="#5b4b85"/><rect x="840" y="1300" width="140" height="300" rx="50" fill="#5b4b85"/><rect x="200" y="1420" width="680" height="200" rx="40" fill="#7a6aa8"/>`; }
+
+// ---------- cenas ----------
+const p = id => document.getElementById(id);
+let coracoes = '';
+for (let i = 0; i < 4; i++) coracoes += `<g class="cor" data-i="${i}">${coracao(380 + i * 90, 640 - (i % 2) * 60, 1.6, i % 2 ? '#ff7aa8' : '#ff4f8b')}</g>`;
+p('p1').innerHTML = svg(pizzaria(false, false) + pessoa(Object.assign({ x: 540, y: 1240, esc: 1.05, humor: 'triste', bracos: 'baixo' }, RITA)));
+p('p2').innerHTML = p('p1').innerHTML;
+// cena 3: cliente no sofá procurando no Google
+p('p3').innerHTML = svg(sala('#cfd8ea', '#4a3d5c', true) + sofa() + pessoa(Object.assign({ x: 330, y: 1560, esc: .95, humor: 'neutro', bracos: 'segura', extra: '<rect x="-34" y="-230" width="68" height="120" rx="12" fill="#111"/>' }, CLIENTE)))
+  + `<div class="fone" id="fone3" style="left:560px;top:300px;width:450px;height:900px"><div class="tela"><div class="busca">
+      <div class="barra">🔍 pizzaria perto de mim</div>
+      <div class="res"><b>Pizzaria Concorrente</b><span><span class="estrela">★★★★☆</span> 4,3 · Delivery</span></div>
+      <div class="res"><b>Pizza Express Centro</b><span><span class="estrela">★★★★☆</span> 4,1 · Aberto</span></div>
+      <div class="res"><b>Rede de Pizzas</b><span><span class="estrela">★★★★★</span> 4,6 · Site · Cardápio</span></div>
+      <div class="res" style="opacity:.55"><b style="color:#70757a">Forno da Vila?</b><span>Nenhum site encontrado</span></div>
+    </div></div></div>`;
+// cena 4: a descoberta, close no celular
+p('p4').innerHTML = svg(sala('#cfd8ea', '#4a3d5c', true) + '<rect width="1080" height="1920" fill="rgba(0,0,20,.55)"/>')
+  + `<div class="fone" id="fone4" style="left:180px;top:160px;width:720px;height:1100px"><div class="tela"><div class="busca" style="padding:50px 40px">
+      <div class="barra" style="font-size:38px">🔍 pizzaria perto de mim</div>
+      <div class="res"><b style="font-size:40px">Pizzaria Concorrente</b><span style="font-size:30px"><span class="estrela">★★★★☆</span> 4,3 · Site · Delivery</span></div>
+      <div class="res"><b style="font-size:40px">Rede de Pizzas</b><span style="font-size:30px"><span class="estrela">★★★★★</span> 4,6 · Site · Cardápio</span></div>
+      <div class="res" id="achado" style="border:6px solid #e53935;border-radius:20px;padding:24px;margin-top:40px"><b style="font-size:40px;color:#70757a">Forno da Vila</b><span style="font-size:32px;color:#e53935;font-weight:700">Nenhum site encontrado</span></div>
+    </div></div></div>`;
+// cena 5: Rita pede a prévia pelo WhatsApp
+p('p5').innerHTML = svg(pizzaria(false) + pessoa(Object.assign({ x: 300, y: 1240, esc: .95, humor: 'feliz', bracos: 'segura', extra: '<rect x="-34" y="-230" width="68" height="120" rx="12" fill="#111"/>' }, RITA)))
+  + `<div class="bolha" id="bolha5" style="left:80px;top:290px;max-width:440px">Oi! Quero ver uma prévia do site da minha pizzaria 🍕</div>
+     <div class="fone" id="fone5" style="left:560px;top:420px;width:440px;height:880px"><div class="tela"><img src="/build/capa-pizzaria-mobile.png" style="width:100%;display:block"></div></div>`;
+// cena 6: cliente acha o site e a pizzaria enche
+p('p6').innerHTML = svg(pizzaria(true) + pessoa(Object.assign({ x: 540, y: 1240, esc: 1.0, humor: 'feliz', bracos: 'cima' }, RITA))
+  + coracao(300, 560, 1.8, '#ff4f8b') + coracao(780, 520, 1.6, '#ff7aa8') + coracao(560, 430, 1.3, '#ff4f8b'))
+  + `<div class="fone" id="fone6" style="left:60px;top:300px;width:360px;height:720px"><div class="tela"><img src="/build/capa-pizzaria-mobile.png" style="width:100%;display:block"></div></div>`;
+
+// ---------- tempo ----------
+const C = [ // [início, fim]
+  [0, 4.4], [4.4, 6.6], [6.6, 11.0], [11.0, 13.8], [13.8, 18.2], [18.2, 22.4], [22.4, 27.0]];
+const LEG = [ // legenda palavra a palavra (blocos curtos)
+  [0.15, 1.3, 'TODO SÁBADO'], [1.3, 2.6, 'A PIZZARIA DA RITA'], [2.6, 4.4, 'FICAVA VAZIA'],
+  [6.8, 7.9, 'O NETO DELA'], [7.9, 8.9, 'PESQUISOU'], [8.9, 9.9, 'NO GOOGLE'], [9.9, 11.0, 'E DESCOBRIU...'],
+  [11.4, 12.6, 'QUE A PIZZARIA'], [12.6, 13.8, 'NEM APARECIA'],
+  [14.0, 15.2, 'ENTÃO ELA'], [15.2, 16.6, 'PEDIU UMA PRÉVIA'], [16.6, 18.2, 'DO SITE'],
+  [18.4, 19.6, 'AGORA TEM'], [19.6, 20.8, 'CARDÁPIO NO SITE'], [20.8, 22.4, 'E PEDIDO NO WHATSAPP'],
+];
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = x => (x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+const pop = (t, a) => { const k = clamp((t - a) / .18); return 0.6 + 0.4 * ease(k) + Math.sin(k * Math.PI) * .12; };
+window.END = C[6][1];
+window.setT = function (t) {
+  C.forEach(([a, b], i) => {
+    const el = document.getElementById('s' + (i + 1));
+    el.style.opacity = (t >= a && t < b) || (i === 6 && t >= a) ? 1 : 0;
+    const palco = document.getElementById('p' + (i + 1));
+    if (palco) palco.style.transform = `scale(${1 + 0.06 * clamp((t - a) / (b - a))})`;
+  });
+  // título "SÓ TEM UM DETALHE"
+  const tt = document.querySelector('#s2 .titulo'); tt.style.transform = `scale(${pop(t, C[1][0] + .1)})`;
+  // corações sobem na cena 1
+  document.querySelectorAll('#p1 .cor').forEach(g => { const i = +g.dataset.i; const k = clamp((t - .4 - i * .5) / 1.6); g.style.transform = `translateY(${-160 * k}px)`; g.style.opacity = k > 0 ? 1 - k * .7 : 0; });
+  // celular entra nas cenas 3, 5 e 6
+  [['fone3', C[2][0] + 1.0], ['fone4', C[3][0]], ['fone5', C[4][0] + .9], ['fone6', C[5][0] + .2]].forEach(([id, a]) => { const el = document.getElementById(id); if (!el) return; const k = ease(clamp((t - a) / .5)); el.style.transform = `translateY(${(1 - k) * 220}px) rotate(${(1 - k) * -6}deg)`; el.style.opacity = k; });
+  const b5 = document.getElementById('bolha5'); const kb = ease(clamp((t - C[4][0] - .2) / .4)); b5.style.opacity = kb; b5.style.transform = `scale(${0.8 + .2 * kb})`;
+  // destaque piscando no resultado sem site
+  const ach = document.getElementById('achado'); ach.style.opacity = (t > C[3][0] + .5) ? (Math.floor((t - C[3][0]) * 4) % 2 ? 1 : .55) : 0;
+  // tela do celular 5 rola o site
+  const img5 = document.querySelector('#fone5 img'); img5.style.transform = `translateY(${-180 * ease(clamp((t - C[4][0] - 1.6) / 2.4))}px)`;
+  // cena final
+  const fim = document.getElementById('s7'); const kf = ease(clamp((t - C[6][0]) / .6));
+  fim.querySelector('h1').style.transform = `translateY(${(1 - kf) * 40}px)`;
+  // legenda
+  const leg = LEG.find(([a, b]) => t >= a && t < b);
+  const el = document.getElementById('leg');
+  if (leg) { el.textContent = leg[2]; el.style.opacity = 1; el.style.transform = `scale(${pop(t, leg[0])})`; } else { el.style.opacity = 0; }
+};
+</script></body></html>
