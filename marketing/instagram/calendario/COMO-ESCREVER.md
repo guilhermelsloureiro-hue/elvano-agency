@@ -29,7 +29,48 @@ Em qualquer título, `<i>palavra</i>` (nos posts) ou `*palavra*` (nos Reels) dei
 | `dica` | `eyebrow`, `gancho`, `dicas[{titulo,texto}]` (de 2 a 4) | ~16 s com 3 dicas |
 | `antes_depois` | `gancho`, `antes_titulo`, `antes_texto`, `antes_url`, `depois_titulo`, `segmento` | ~15 s |
 
-Todos os Reels aceitam `cta_eyebrow`, `cta_titulo`, `cta_sub` e `cta_botao` para trocar a tela final.
+Os Reels `site`, `dica` e `antes_depois` aceitam `cta_eyebrow`, `cta_titulo`, `cta_sub` e `cta_botao` para trocar a tela final.
+
+### Reels `historia` (história animada com suspense)
+É um desenho 2D com legenda palavra por palavra, no estilo dos vídeos de história do TikTok. A estrutura de cada episódio é sempre a mesma:
+1. **Gancho:** o problema, nos primeiros 3 segundos.
+2. **Título de suspense:** por exemplo, "E ninguém sabia por quê".
+3. **Descoberta:** um close no celular.
+4. **Consequência.**
+5. **Solução**, com o serviço da ELVANO.
+6. **Final feliz.**
+7. **Tela da ELVANO** com a chamada.
+
+Campos em `dados`:
+- `episodio`: por exemplo, "Histórias ELVANO · Ep. 1".
+- `personagens`: `{NOME: {pele, camisa, calca, cabelo, tipo (coque|longo|curto|careca), avental?, bigode?}}`.
+- `cenas`: lista de cenas, cada uma com:
+  - `dur`: duração em segundos.
+  - `fundo`: `pizzaria`, `confeitaria`, `sala`, `salao`, `oficina`, `estoque` ou `estudio`. Pode vir com `placa` (o texto da fachada) e, na sala, com `noite`.
+  - `escuro`: de 0 a 1.
+  - `etiqueta`: texto verde no topo.
+  - `titulo`: frase grande de suspense.
+  - `falas`: as legendas da cena, que se dividem sozinhas no tempo dela.
+  - `pessoas`: cada uma com `ref`, `x`, `y`, `esc`, `humor` (feliz|triste|neutro|surpreso), `bracos` (baixo|cima|segura), `celular` e `segura` (pizza|bolo|cartao|chave|caixa).
+  - `cheio`: põe clientes na cena.
+  - `coracoes`: põe corações na cena.
+  - `bolha`: mensagem de WhatsApp, com `{texto, x, y}`.
+  - `cartao`: o cartão de visita com QR code.
+  - `fone`: o celular, com `{x, y, w, h, atraso, tipo, ...}`. Os tipos são:
+    - `busca`: `consulta`, `resultados` e `destaque`, que fica piscando em vermelho.
+    - `erro`: `url`, `titulo` e `texto`.
+    - `lento`.
+    - `lista`: `titulo` e `itens`.
+    - `minisite`: `marca`, `cor`, `fundo`, `texto`, `etiqueta`, `titulo`, `sub` e `botao`.
+    - `site`: `segmento`, que usa o print de um dos sites de exemplo.
+    - `feed`: `estilo` (bagunçado|organizado) e `perfil`.
+    - `anuncios`: `itens` com `titulo`, `preco`, `pro` e `destaque`.
+  - `fim: true`: indica a última cena, a da ELVANO.
+- `fim`: `titulo`, `sub`, `botao` e `obs`. Deixe sempre o aviso "História ilustrativa".
+
+Campo extra do item: `narracao`, o texto para a narração em voz. A ideia é usar o "Texto para fala" do Instagram ou gravar com a voz do Guilherme.
+
+Regras: a história é sempre ilustrativa, sem números de resultado e sem promessa de vendas. Cada episódio mostra um problema real que um dos serviços resolve.
 
 **Segmentos com site de exemplo:** `pizzaria`, `unhas`, `odontologia` e `empresa`.
 
