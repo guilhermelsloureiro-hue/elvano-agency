@@ -65,7 +65,7 @@
    "modelo": "historia",
    "id": "historia-ep1-pizzaria",
    "tema": "A pizzaria que ninguém achava no Google",
-   "narracao": "Todo sábado, a pizzaria da Rita ficava vazia. E ninguém sabia por quê. Até que o neto dela pesquisou no Google e descobriu que a pizzaria nem aparecia. Então ela pediu uma prévia do site. Agora tem cardápio no site e pedido no WhatsApp. Quer ver como o site do seu negócio pode ficar?",
+   "narracao": "Vozes geradas na ElevenLabs (narrador, dona Rita e Davi), já mixadas no vídeo. Roteiro: ver dados.cenas[].linhas.",
    "dados": {
     "episodio": "Histórias ELVANO · Ep. 1",
     "personagens": {
@@ -75,14 +75,22 @@
       "calca": "#2d2d44",
       "cabelo": "#5a3218",
       "tipo": "coque",
-      "avental": "#E2552F"
+      "avental": "#E2552F",
+      "nome": "DONA RITA",
+      "cor": "#FFC56B"
      },
-     "NETO": {
+     "DAVI": {
       "pele": "#e0ac69",
       "camisa": "#2e9d5a",
       "calca": "#26324a",
       "cabelo": "#2b1d14",
-      "tipo": "curto"
+      "tipo": "curto",
+      "nome": "DAVI",
+      "cor": "#7CF0A0"
+     },
+     "NARRADOR": {
+      "nome": "",
+      "cor": "#FFFFFF"
      }
     },
     "cenas": [
@@ -101,10 +109,15 @@
         "bracos": "baixo"
        }
       ],
-      "falas": [
-       "TODO SÁBADO",
-       "A PIZZARIA DA RITA",
-       "FICAVA VAZIA"
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "[suspenseful] Sábado, oito da noite. A pizzaria da dona Rita... estava vazia. De novo."
+       },
+       {
+        "quem": "RITA",
+        "texto": "[sighs] Forno quente, massa pronta... e nenhum pedido. Onde foi parar todo mundo?"
+       }
       ]
      },
      {
@@ -121,16 +134,22 @@
         "humor": "triste",
         "bracos": "baixo"
        }
+      ],
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "[whispering] O pior é que ninguém sabia por quê."
+       }
       ]
      },
      {
       "dur": 4.4,
       "fundo": "sala",
       "noite": true,
-      "etiqueta": "ATÉ QUE...",
+      "etiqueta": "NAQUELA NOITE...",
       "pessoas": [
        {
-        "ref": "NETO",
+        "ref": "DAVI",
         "x": 330,
         "y": 1560,
         "esc": 0.95,
@@ -162,11 +181,15 @@
         ]
        ]
       },
-      "falas": [
-       "O NETO DELA",
-       "PESQUISOU",
-       "NO GOOGLE",
-       "E DESCOBRIU..."
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "Até que o neto dela, o Davi, resolveu fazer um teste."
+       },
+       {
+        "quem": "DAVI",
+        "texto": "[curious] Deixa eu ver... pizzaria perto de mim."
+       }
       ]
      },
      {
@@ -196,9 +219,44 @@
         "Nenhum site encontrado"
        ]
       },
-      "falas": [
-       "QUE A PIZZARIA",
-       "NEM APARECIA"
+      "linhas": [
+       {
+        "quem": "DAVI",
+        "texto": "[shocked] Vó... a sua pizzaria nem aparece no Google!"
+       },
+       {
+        "quem": "RITA",
+        "texto": "[surprised] Como assim, não aparece?!"
+       }
+      ]
+     },
+     {
+      "fundo": "pizzaria",
+      "escuro": 0.3,
+      "pessoas": [
+       {
+        "ref": "RITA",
+        "x": 300,
+        "y": 1240,
+        "esc": 0.95,
+        "humor": "surpreso",
+        "bracos": "baixo"
+       },
+       {
+        "ref": "DAVI",
+        "x": 780,
+        "y": 1240,
+        "esc": 0.95,
+        "humor": "neutro",
+        "bracos": "segura",
+        "celular": true
+       }
+      ],
+      "linhas": [
+       {
+        "quem": "DAVI",
+        "texto": "[serious] O cliente procura, não te acha... e pede no concorrente."
+       }
       ]
      },
      {
@@ -228,10 +286,15 @@
        "segmento": "pizzaria",
        "atraso": 0.9
       },
-      "falas": [
-       "ENTÃO ELA",
-       "PEDIU UMA PRÉVIA",
-       "DO SITE"
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "Então a Rita pediu uma prévia do site da pizzaria."
+       },
+       {
+        "quem": "RITA",
+        "texto": "[excited] Olha só, Davi! Cardápio, endereço... e o botão do WhatsApp!"
+       }
       ]
      },
      {
@@ -242,11 +305,19 @@
       "pessoas": [
        {
         "ref": "RITA",
-        "x": 540,
+        "x": 600,
         "y": 1240,
         "esc": 1.0,
         "humor": "feliz",
         "bracos": "cima"
+       },
+       {
+        "ref": "DAVI",
+        "x": 900,
+        "y": 1240,
+        "esc": 0.85,
+        "humor": "feliz",
+        "bracos": "baixo"
        }
       ],
       "fone": {
@@ -258,19 +329,38 @@
        "segmento": "pizzaria",
        "atraso": 0.2
       },
-      "falas": [
-       "AGORA TEM",
-       "CARDÁPIO NO SITE",
-       "E PEDIDO NO WHATSAPP"
-      ]
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "[warmly] E no sábado seguinte..."
+       },
+       {
+        "quem": "RITA",
+        "texto": "[laughs] Chegou pedido pelo WhatsApp! Davi, vem me ajudar!"
+       }
+      ],
+      "etiqueta": "SÁBADO SEGUINTE"
      },
      {
       "dur": 4.6,
-      "fim": true
+      "fim": true,
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "E o seu negócio... aparece quando o cliente procura?"
+       }
+      ]
      }
     ],
     "fim": {
-     "obs": "História ilustrativa. Forno da Vila é um modelo de site da ELVANO."
+     "obs": "História ilustrativa. Forno da Vila é um modelo de site da ELVANO.",
+     "titulo": "E o seu negócio <i>aparece</i> quando o cliente procura?"
+    },
+    "vozes": {
+     "NARRADOR": "Brian – Warm & Emotional Storyteller (vQCPlzZ469uqVHAX36TF)",
+     "RITA": "Ester – Natural e envolvente (tafm7ExcoJRarAhYvRDv)",
+     "DAVI": "Pedro – Expressive Brazilian Portuguese (nttpiX4gdPfWKzBEKOzX)",
+     "modelo": "eleven_v4"
     }
    },
    "legenda": "Todo sábado, a pizzaria da Rita ficava vazia… e ninguém sabia por quê. 🍕👀\n\nHistórias ELVANO · Ep. 1\n\nSe o seu negócio não aparece quando o cliente procura, ele pede no concorrente. Quer ver como o site do seu negócio pode ficar? Eu monto a prévia da página inicial, sem custo. Link na bio.\n\n(História ilustrativa.)",

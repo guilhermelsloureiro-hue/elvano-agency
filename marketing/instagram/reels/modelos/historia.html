@@ -9,6 +9,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:Manr
 .palco{position:absolute;inset:0;transform-origin:50% 55%}
 svg{position:absolute;left:0;top:0}
 #leg{position:absolute;left:40px;right:40px;top:1330px;text-align:center;font-family:Anton,sans-serif;font-size:116px;line-height:1.05;color:#fff;text-transform:uppercase;-webkit-text-stroke:10px #000;paint-order:stroke fill;text-shadow:0 8px 0 #000;z-index:20}
+#quem{position:absolute;left:0;right:0;top:1252px;text-align:center;font-family:Anton,sans-serif;font-size:54px;letter-spacing:.06em;-webkit-text-stroke:8px #000;paint-order:stroke fill;z-index:20;opacity:0;text-transform:uppercase}
 .titulo{position:absolute;left:60px;right:60px;top:420px;text-align:center;font-family:Anton,sans-serif;font-size:140px;line-height:1.04;color:#fff;-webkit-text-stroke:12px #000;paint-order:stroke fill;text-shadow:0 10px 30px rgba(0,0,0,.6);z-index:15;text-transform:uppercase}
 .etiqueta{position:absolute;left:0;right:0;top:150px;text-align:center;font-family:Anton,sans-serif;font-size:80px;color:#7CF0A0;-webkit-text-stroke:8px #0b2e17;paint-order:stroke fill;z-index:15;text-transform:uppercase}
 .fone{position:absolute;border-radius:64px;background:#111;padding:16px;box-shadow:0 40px 90px rgba(0,0,0,.55)}
@@ -65,7 +66,7 @@ svg{position:absolute;left:0;top:0}
 .fim .obs{position:absolute;left:84px;right:84px;bottom:200px;font-size:24px;color:rgba(199,190,181,.7)}
 </style></head><body>
 <div id="cenas"></div>
-<div id="leg"></div>
+<div id="quem"></div><div id="leg"></div>
 <script>
 const W = 1080, H = 1920, D = window.DADOS;
 const svg = inner => `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${inner}</svg>`;
@@ -135,11 +136,12 @@ function pessoa(o) {
   if (o.segura === 'cartao') extra = '<rect x="-70" y="-220" width="140" height="84" rx="8" fill="#fff7ef" stroke="#c2577e" stroke-width="4"/>';
   if (o.segura === 'chave') extra = '<rect x="-14" y="-260" width="28" height="130" rx="8" fill="#9e9e9e"/><circle cx="0" cy="-262" r="26" fill="none" stroke="#9e9e9e" stroke-width="12"/>';
   if (o.segura === 'caixa') extra = '<rect x="-80" y="-240" width="160" height="120" fill="#c8955c"/><rect x="-12" y="-240" width="24" height="120" fill="#e8c48f"/>';
-  return `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="6" rx="120" ry="18" fill="rgba(0,0,0,.18)"/>
+  const bocaA = `<ellipse class="bocaA" cx="0" cy="36" rx="20" ry="16" fill="#5a2b20" stroke="#5a3b2a" stroke-width="5" opacity="0"/>`;
+  return `<g ${o.ref ? `data-ref="${o.ref}"` : ''} transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="6" rx="120" ry="18" fill="rgba(0,0,0,.18)"/>
     <rect x="-70" y="-90" width="60" height="96" rx="20" fill="${o.calca}"/><rect x="10" y="-90" width="60" height="96" rx="20" fill="${o.calca}"/>
     <ellipse cx="-44" cy="4" rx="44" ry="18" fill="#f4f4f4"/><ellipse cx="44" cy="4" rx="44" ry="18" fill="#f4f4f4"/>
     <path d="M-92 -260 Q-100 -300 -40 -300 L40 -300 Q100 -300 92 -260 L84 -70 L-84 -70Z" fill="${o.camisa}"/>${avental}${br}${extra}
-    <g transform="translate(0 -400)"><circle r="100" fill="${o.pele}"/>${cab}<circle cx="-62" cy="24" r="16" fill="rgba(255,110,110,.35)"/><circle cx="62" cy="24" r="16" fill="rgba(255,110,110,.35)"/>${olhos}${boca}${bigode}${lagrima}</g></g>`;
+    <g transform="translate(0 -400)"><circle r="100" fill="${o.pele}"/>${cab}<circle cx="-62" cy="24" r="16" fill="rgba(255,110,110,.35)"/><circle cx="62" cy="24" r="16" fill="rgba(255,110,110,.35)"/>${olhos}${boca}${bocaA}${bigode}${lagrima}</g></g>`;
 }
 const FIGURANTES = [
   { pele: '#f1c27d', camisa: '#3b82f6', calca: '#24324a', cabelo: '#3a2a1a', tipo: 'curto' },
@@ -180,10 +182,22 @@ D.cenas.forEach((c, i) => {
   if (c.fone) { const f = c.fone; html += `<div class="fone" data-fone="1" style="left:${f.x}px;top:${f.y}px;width:${f.w}px;height:${f.h}px"><div class="tela"><div style="zoom:${f.w >= 600 ? 1.45 : 1};height:${f.w >= 600 ? 69 : 100}%">${TELAS[f.tipo](f)}</div></div></div>`; }
   if (c.fim) { const e = D.fim || {}; html = `<div class="logo">ELVANO<span>AGENCY</span></div>${D.episodio ? `<div class="ep">${D.episodio}</div>` : ''}<h1>${e.titulo || 'Quer ver como o site do <i>seu negócio</i> pode ficar?'}</h1><p>${e.sub || 'Eu monto a prévia da página inicial e te mando no WhatsApp, sem custo.'}</p><div class="pill"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#141311" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="position:static"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>${e.botao || 'Peça a sua prévia'}</div><div class="obs">${e.obs || 'História ilustrativa, criada pela ELVANO.'}</div><div class="rod"><span>elvano-agency.com.br</span><span>WhatsApp (11) 91202-2007</span></div>`; }
   const el = document.createElement('div'); el.className = 'cena' + (c.fim ? ' fim' : ''); el.innerHTML = html; cont.appendChild(el);
-  // falas distribuídas na cena
-  const falas = c.falas || []; const passo = (c.dur - .3) / Math.max(1, falas.length);
-  const leg = falas.map((txt, k) => [ini + .15 + k * passo, ini + .15 + (k + 1) * passo, txt]);
-  CEN.push({ ini, fim, el, leg, fone: el.querySelector('[data-fone]'), bolha: el.querySelector('[data-bolha]'), tit: el.querySelector('.titulo'), palco: el.querySelector('.palco'), foneAtraso: (c.fone && c.fone.atraso) || 0 });
+  let leg = [];
+  if (c.linhas && c.linhas.length) {
+    // diálogo com áudio: legenda palavra a palavra, na cor de quem fala (tempos vêm do historia_voz.py)
+    if (!c.titulo && !c.fim) c.linhas.forEach(l => {
+      const ws = (l.palavras || []).filter(w => !/^\[.*\]$/.test(w[0]));
+      const grupos = []; let g = [];
+      ws.forEach(w => { const txt = g.map(x => x[0]).join(' ') + ' ' + w[0]; if (g.length && (g.length >= 3 || txt.length > 20)) { grupos.push(g); g = []; } g.push(w); });
+      if (g.length) grupos.push(g);
+      grupos.forEach((gr, k) => leg.push([gr[0][1], k + 1 < grupos.length ? grupos[k + 1][0][1] : l.fim + .15, gr.map(x => x[0]).join(' ').replace(/\.\.\.$/, '…'), l.quem]));
+    });
+  } else {
+    // falas distribuídas na cena
+    const falas = c.falas || []; const passo = (c.dur - .3) / Math.max(1, falas.length);
+    leg = falas.map((txt, k) => [ini + .15 + k * passo, ini + .15 + (k + 1) * passo, txt]);
+  }
+  CEN.push({ ini, fim, el, leg, linhas: c.linhas || [], bocas: [...el.querySelectorAll('[data-ref]')], fone: el.querySelector('[data-fone]'), bolha: el.querySelector('[data-bolha]'), tit: el.querySelector('.titulo'), palco: el.querySelector('.palco'), foneAtraso: (c.fone && c.fone.atraso) || 0 });
 });
 window.END = t0;
 const LEG = CEN.flatMap(c => c.leg);
@@ -202,8 +216,15 @@ window.setT = function (t) {
       const p = c.fone.querySelector('[data-pisca]'); if (p) p.style.opacity = t - c.ini < .5 ? 0 : (Math.floor((t - c.ini) * 4) % 2 ? 1 : .5); }
     if (c.bolha) { const kb = ease(clamp((t - c.ini - .2) / .4)); c.bolha.style.opacity = kb; c.bolha.style.transform = `scale(${.8 + .2 * kb})`; }
     const h1 = c.el.querySelector('h1'); if (h1) h1.style.transform = `translateY(${(1 - ease(clamp((t - c.ini) / .6))) * 40}px)`;
+    // boca mexendo em quem está falando agora
+    const fala = c.linhas.find(l => t >= l.ini && t < l.fim);
+    c.bocas.forEach(b => { const a = b.querySelector('.bocaA'); if (a) a.style.opacity = fala && fala.quem === b.dataset.ref && Math.sin((t - fala.ini) * 24) > -.3 ? 1 : 0; });
   });
-  const l = LEG.find(([a, b]) => t >= a && t < b); const el = document.getElementById('leg');
-  if (l) { el.textContent = l[2]; el.style.opacity = 1; el.style.transform = `scale(${pop(t, l[0])})`; } else el.style.opacity = 0;
+  const l = LEG.find(([a, b]) => t >= a && t < b); const el = document.getElementById('leg'), q = document.getElementById('quem');
+  if (l) {
+    const pp = l[3] && P[l[3]], cor = (pp && pp.cor) || '#fff';
+    el.textContent = l[2]; el.style.color = cor; el.style.opacity = 1; el.style.transform = `scale(${pop(t, l[0])})`;
+    if (pp && pp.nome) { q.textContent = pp.nome; q.style.color = cor; q.style.opacity = 1; } else q.style.opacity = 0;
+  } else { el.style.opacity = 0; q.style.opacity = 0; }
 };
 </script></body></html>

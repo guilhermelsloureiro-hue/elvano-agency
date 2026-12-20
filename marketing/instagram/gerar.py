@@ -22,6 +22,7 @@ import urllib.request
 RAIZ = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, RAIZ)
 from posts.modelos import MODELOS as MODELOS_POST  # noqa: E402
+from reels import vozes  # noqa: E402
 
 DIAS = ['segunda', 'terca', 'quarta', 'quinta', 'sexta', 'sabado', 'domingo']
 DIAS_TXT = ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado', 'Domingo']
@@ -107,9 +108,20 @@ def main():
                 if servidor is None:
                     servidor = subir_servidor() or 'externo'
                 dados = os.path.join(RAIZ, 'build', f'{item["id"]}.json')
-                json.dump(item['dados'], open(dados, 'w', encoding='utf-8'), ensure_ascii=False)
-                subprocess.run(['node', os.path.join(RAIZ, 'reels', 'gravar.cjs'), item['modelo'], dados,
-                                os.path.join(pasta, 'reels.mp4')], check=True)
+                vozes_dir = os.path.join(RAIZ, 'reels', 'vozes', item['id'])
+                conteudo, clipes = item['dados'], None
+                if os.path.isdir(vozes_dir):  # história com vozes: o vídeo segue o áudio
+                    conteudo, clipes = vozes.montar(item['dados'], vozes_dir)
+                json.dump(conteudo, open(dados, 'w', encoding='utf-8'), ensure_ascii=False)
+                saida = os.path.join(pasta, 'reels.mp4')
+                mudo = os.path.join(RAIZ, 'build', f'{item["id"]}-mudo.mp4') if clipes else saida
+                subprocess.run(['node', os.path.join(RAIZ, 'reels', 'gravar.cjs'), item['modelo'], dados, mudo],
+                               check=True)
+                if clipes:
+                    vozes.mixar(mudo, clipes, saida)
+                    if os.path.exists(mudo.replace('.mp4', '-capa.jpg')):
+                        os.replace(mudo.replace('.mp4', '-capa.jpg'), saida.replace('.mp4', '-capa.jpg'))
+                    print('vozes ok', pasta_nome, len(clipes), 'falas')
     finally:
         if servidor not in (None, 'externo'):
             servidor.terminate()
