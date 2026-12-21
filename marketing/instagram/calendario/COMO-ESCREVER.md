@@ -28,8 +28,15 @@ Em qualquer título, `<i>palavra</i>` (nos posts) ou `*palavra*` (nos Reels) dei
 | `site` | `segmento`, `nome_segmento`, `eyebrow`, `gancho` | ~17 s |
 | `dica` | `eyebrow`, `gancho`, `dicas[{titulo,texto}]` (de 2 a 4) | ~16 s com 3 dicas |
 | `antes_depois` | `gancho`, `antes_titulo`, `antes_texto`, `antes_url`, `depois_titulo`, `segmento` | ~15 s |
+| `pov` | `gancho`, `busca`, `resultados[{nome,info}]` (3), `aviso`, `frase_sem`, `frase_com`, `segmento`, `nome_segmento` | ~20 s |
+| `bastidores` | `segmento`, `nome_segmento`, `gancho`, `eyebrow` (opcional), `etapas` (4, opcional) | ~19 s |
 
-Os Reels `site`, `dica` e `antes_depois` aceitam `cta_eyebrow`, `cta_titulo`, `cta_sub` e `cta_botao` para trocar a tela final.
+`pov`: busca no Google digitada no celular, resultados da concorrência e o aviso "não apareceu"; depois o site modelo rolando. Os nomes nos resultados são inventados: diga na legenda que são ilustrativos.
+`bastidores`: a página "se monta" (blocos cinza que ganham cor, depois o site real). O vídeo mostra o selo "vídeo acelerado" e não tem relógio: não prometa prazo de entrega.
+
+Reels sem rosto (`pov`, `bastidores`, `antes_depois`) terminam pedindo um comentário: "Comente PRÉVIA ou me chame no WhatsApp." Na legenda, a linha do comentário vem antes das hashtags (e antes de "(História ilustrativa.)" nas histórias).
+
+Os Reels `site`, `dica`, `antes_depois`, `pov` e `bastidores` aceitam `cta_eyebrow`, `cta_titulo`, `cta_sub` e `cta_botao` para trocar a tela final.
 
 ### Reels `historia` (história animada com suspense)
 É um desenho 2D com legenda palavra por palavra, no estilo dos vídeos de história do TikTok. A estrutura de cada episódio é sempre a mesma:

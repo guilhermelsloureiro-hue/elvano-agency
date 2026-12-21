@@ -1,6 +1,6 @@
 # Roteiro de publicações: 21/12/2026 a 03/01/2027
 
-Reels na segunda, quarta e sexta. Posts na terça, quinta, sábado e domingo.
+Reels na segunda, quarta e sexta (e também no domingo, 03/01). Posts nos outros dias.
 
 | Data | Dia | Tipo | Pasta |
 |---|---|---|---|
@@ -17,7 +17,7 @@ Reels na segunda, quarta e sexta. Posts na terça, quinta, sábado e domingo.
 | 31/12 | Quinta | Post (data) | `2026-12-31-quinta-post` |
 | 01/01 | Sexta | Reels (historia) | `2027-01-01-sexta-reel` |
 | 02/01 | Sábado | Post (carrossel) | `2027-01-02-sabado-post` |
-| 03/01 | Domingo | Post (unico) | `2027-01-03-domingo-post` |
+| 03/01 | Domingo | Reels (pov) | `2027-01-03-domingo-reel` |
 
 Em cada pasta: as imagens (carrossel na ordem 01, 02, 03...) ou o vídeo `reels.mp4` com a capa,
 e o arquivo `LEGENDA.txt` com o texto para copiar.

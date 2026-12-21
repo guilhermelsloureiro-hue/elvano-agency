@@ -1,0 +1,89 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Reels "POV": gancho em primeira pessoa, busca no Google no celular (o negócio não aparece), virada com o site próprio, chamada final.
+     DADOS: gancho, eyebrow?, busca, resultados [{nome, info}], frase_sem, frase_com, segmento, nome_segmento, cta_* -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+.gancho{position:absolute;left:84px;right:84px;top:520px}
+.gancho .pov{font:800 150px Manrope;color:#E3C8B2;letter-spacing:-.02em}
+.gancho h1{font-size:104px;margin-top:20px}
+.phone{position:absolute;left:50%;top:400px;width:600px;height:1180px;margin-left:-300px;border-radius:80px;background:#0D0C0B;padding:18px;box-shadow:0 60px 140px rgba(0,0,0,.7),0 0 0 2px rgba(227,200,178,.25)}
+.screen{width:564px;height:1144px;border-radius:64px;overflow:hidden;position:relative;background:#fff;color:#202124;font-family:Arial,sans-serif}
+.notch{position:absolute;top:14px;left:50%;width:140px;height:32px;margin-left:-70px;border-radius:22px;background:#000;z-index:6}
+.g{position:absolute;inset:0;padding:90px 34px 0}
+.g .logo-g{font:700 52px Arial;letter-spacing:-.02em;margin-bottom:26px}
+.g .logo-g span:nth-child(1){color:#4285F4}.g .logo-g span:nth-child(2){color:#EA4335}.g .logo-g span:nth-child(3){color:#FBBC05}.g .logo-g span:nth-child(4){color:#4285F4}.g .logo-g span:nth-child(5){color:#34A853}.g .logo-g span:nth-child(6){color:#EA4335}
+.bus{border:2px solid #DFE1E5;border-radius:999px;padding:22px 30px;font-size:30px;display:flex;align-items:center;gap:16px;min-height:84px}
+.bus i{width:3px;height:36px;background:#202124;display:inline-block}
+.res{margin-top:34px}
+.r{padding:24px 6px;border-bottom:1px solid #ECEDEF;opacity:0}
+.r b{display:block;color:#1A0DAB;font-size:32px;font-weight:400}
+.r span{display:block;color:#5F6368;font-size:24px;margin-top:8px}
+.r .st{color:#E7711B}
+.sem{position:absolute;left:30px;right:30px;bottom:40px;background:#FDECEA;border:2px solid #E36A5C;border-radius:22px;padding:26px;font-size:28px;color:#B3261E;opacity:0}
+.site{position:absolute;inset:0;opacity:0}
+.site iframe{position:absolute;left:0;top:56px;width:390px;height:780px;border:0;transform:scale(1.4462);transform-origin:0 0}
+.frase{position:absolute;left:84px;right:84px;top:1630px;text-align:center;font-family:"Cormorant Garamond",serif;font-size:72px;line-height:1.05;opacity:0}
+</style></head><body>
+<div class="top"><div class="logo">ELVANO<span>AGENCY</span></div><div class="reg" id="reg">POV</div></div>
+<div class="cena" id="c1"><div class="gancho"><div class="pov">POV:</div><h1 id="gancho"></h1></div></div>
+<div class="cena" id="c2">
+ <div class="phone" id="ph"><div class="screen"><div class="notch"></div>
+  <div class="g" id="g"><div class="logo-g"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></div>
+   <div class="bus"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#9AA0A6" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span id="q"></span><i id="cur"></i></div>
+   <div class="res" id="res"></div></div>
+  <div class="sem" id="sem"></div>
+  <div class="site" id="site"><iframe id="f"></iframe></div>
+ </div></div>
+ <div class="frase" id="fr1"></div><div class="frase" id="fr2"></div>
+</div>
+<div class="cena" id="c3"><div class="cta" id="cta"></div></div>
+<div class="foot"><span>elvano-agency.com.br</span><span>WhatsApp (11) 91202-2007</span></div>
+<script src="comum.js"></script>
+<script>
+const D = window.DADOS;
+U.palavras(document.getElementById('gancho'), D.gancho);
+document.getElementById('res').innerHTML = (D.resultados || []).map(r =>
+  `<div class="r"><b>${r.nome}</b><span><span class="st">★★★★☆</span> ${r.info}</span></div>`).join('');
+document.getElementById('sem').innerHTML = D.aviso || 'O seu negócio não apareceu.';
+document.getElementById('fr1').innerHTML = D.frase_sem;
+document.getElementById('fr2').innerHTML = D.frase_com;
+document.getElementById('f').src = '/exemplos/' + D.segmento + '/index.html';
+document.getElementById('cta').innerHTML = CTA_HTML(D);
+const G = 3.6, B = 7.0, S = 5.2, END = G + B + S + 3.8;
+window.END = END;
+window.setT = function (t) {
+  document.getElementById('c1').style.opacity = U.fade(t, -1, G, .4);
+  U.animaPalavras(document.getElementById('gancho'), t, .5);
+  document.getElementById('c2').style.opacity = U.fade(t, G - .3, G + B + S + .1, .4);
+  U.sobe(document.getElementById('ph'), t, G - .3, 120);
+  const r = t - G;
+  // digita a busca
+  const n = Math.floor(U.clamp((r - .4) / 1.6) * D.busca.length);
+  document.getElementById('q').textContent = D.busca.slice(0, n);
+  document.getElementById('cur').style.opacity = (Math.floor(r * 3) % 2 && r < 2.4) ? 0 : 1;
+  // resultados dos concorrentes
+  document.querySelectorAll('.r').forEach((el, i) => {
+    const k = U.clamp((r - 2.3 - i * .45) / .3);
+    el.style.opacity = k; el.style.transform = `translateY(${(1 - U.ease(k)) * 20}px)`;
+  });
+  const ks = U.clamp((r - 4.2) / .3);
+  const sem = document.getElementById('sem');
+  sem.style.opacity = ks * (1 - U.clamp((r - B) / .3));
+  sem.style.transform = `translateX(${ks < 1 ? 0 : Math.sin((r - 4.5) * 50) * (r < 4.9 ? 8 : 0)}px)`;
+  document.getElementById('fr1').style.opacity = U.fade(t, G + 4.5, G + B, .35);
+  // virada: o site próprio
+  const kv = U.clamp((r - B) / .5);
+  document.getElementById('site').style.opacity = kv;
+  document.getElementById('g').style.opacity = 1 - kv;
+  document.getElementById('fr2').style.opacity = U.fade(t, G + B + .4, G + B + S, .35);
+  const f = document.getElementById('f'), doc = f.contentDocument;
+  if (doc && doc.scrollingElement) {
+    const max = Math.min(doc.scrollingElement.scrollHeight - 780, 2000);
+    const kk = U.clamp((r - B - .8) / (S - 1.4));
+    f.contentWindow.scrollTo({ top: U.ease(kk) * max, behavior: 'instant' });
+  }
+  document.getElementById('c3').style.opacity = U.fade(t, G + B + S, END + 1, .45);
+  U.sobe(document.getElementById('cta'), t, G + B + S);
+};
+</script></body></html>

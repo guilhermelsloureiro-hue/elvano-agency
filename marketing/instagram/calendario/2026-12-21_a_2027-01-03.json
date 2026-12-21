@@ -1,6 +1,6 @@
 {
  "periodo": "21/12/2026 a 03/01/2027",
- "regra": "Reels na segunda, quarta e sexta. Posts na terça, quinta, sábado e domingo.",
+ "regra": "Reels na segunda, quarta e sexta (e também no domingo, 03/01). Posts nos outros dias.",
  "hashtags_base": "#jandira #barueri #itapevi #cotia #carapicuiba #osasco #negociolocal",
  "itens": [
   {
@@ -733,7 +733,7 @@
      "modelo": "eleven_v4"
     }
    },
-   "legenda": "A Carla tinha site… mas a agenda vivia vazia. O que estava acontecendo? 💇‍♀️\n\nHistórias ELVANO · Ep. 2\n\nSite lento no celular faz o cliente desistir antes de te chamar. Na reformulação, o site ganha visual novo e fica rápido, mantendo o mesmo endereço. Me mande o link do seu site.\n\n(História ilustrativa.)",
+   "legenda": "A Carla tinha site… mas a agenda vivia vazia. O que estava acontecendo? 💇‍♀️\n\nHistórias ELVANO · Ep. 2\n\nSite lento no celular faz o cliente desistir antes de te chamar. Na reformulação, o site ganha visual novo e fica rápido, mantendo o mesmo endereço. Me mande o link do seu site.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.\n\n(História ilustrativa.)",
    "hashtags": "#salaodebeleza #reformulacaodesite #historiasdenegocio #empreendedorismo #negociolocal",
    "substitui": "reel-antes-depois-negocio-site"
   },
@@ -781,7 +781,7 @@
      "sub": "Eu te ajudo a resolver. Se ainda não tem site, peça a prévia da sua página inicial."
     }
    },
-   "legenda": "Checklist de fim de ano: o seu site está pronto para 2027? ✅\n\nSalve para conferir com calma. Se faltou algum item, ou se você ainda não tem site, me chame no WhatsApp.",
+   "legenda": "Checklist de fim de ano: o seu site está pronto para 2027? ✅\n\nSalve para conferir com calma. Se faltou algum item, ou se você ainda não tem site, me chame no WhatsApp.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
    "hashtags": "#checklist #sitesprofissionais #planejamento2027"
   },
   {
@@ -795,7 +795,7 @@
     "eyebrow": "Clínicas e consultórios",
     "gancho": "Como seria o site da *sua clínica?*"
    },
-   "legenda": "Como seria o site da sua clínica? 🦷\n\nTratamentos, equipe, convênios e agendamento de avaliação a um toque, com um visual claro que transmite cuidado.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/odontologia\n\nPeça a prévia do site da sua clínica, sem custo. Link na bio.",
+   "legenda": "Como seria o site da sua clínica? 🦷\n\nTratamentos, equipe, convênios e agendamento de avaliação a um toque, com um visual claro que transmite cuidado.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/odontologia\n\nPeça a prévia do site da sua clínica, sem custo. Link na bio.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
    "hashtags": "#odontologia #clinicaodontologica #dentista"
   },
   {
@@ -1079,7 +1079,7 @@
      "modelo": "eleven_v4"
     }
    },
-   "legenda": "Mesmo produto. Mesmo preço. Por que só o concorrente vendia? 🛍️\n\nHistórias ELVANO · Ep. 3\n\nNo marketplace, foto, título e vitrine fazem o cliente confiar. Na ELVANO o trabalho é completo: visual da loja, anúncios e gestão das campanhas patrocinadas. Me chame no WhatsApp.\n\n(História ilustrativa.)",
+   "legenda": "Mesmo produto. Mesmo preço. Por que só o concorrente vendia? 🛍️\n\nHistórias ELVANO · Ep. 3\n\nNo marketplace, foto, título e vitrine fazem o cliente confiar. Na ELVANO o trabalho é completo: visual da loja, anúncios e gestão das campanhas patrocinadas. Me chame no WhatsApp.\n\n💬 Vende em marketplace? Comente LOJA que eu te chamo para conversar.\n\n(História ilustrativa.)",
    "hashtags": "#mercadolivre #shopee #lojavirtual #historiasdenegocio #empreendedorismo #negociolocal",
    "substitui": "reel-dica-marketplace"
   },
@@ -1122,9 +1122,44 @@
      "sub": "Me mande o nome e o segmento do seu negócio."
     }
    },
-   "legenda": "Como é fazer um site com a ELVANO, do primeiro contato ao site no ar. 👉 Arraste.\n\nO primeiro passo é a prévia da página inicial, que não tem custo. Me chame no WhatsApp pelo link da bio.",
+   "legenda": "Como é fazer um site com a ELVANO, do primeiro contato ao site no ar. 👉 Arraste.\n\nO primeiro passo é a prévia da página inicial, que não tem custo. Me chame no WhatsApp pelo link da bio.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
    "hashtags": "#sitesprofissionais #empreendedorismo"
   },
+  {
+   "data": "2027-01-03",
+   "tipo": "reel",
+   "modelo": "pov",
+   "id": "reel-pov-unhas",
+   "dados": {
+    "gancho": "sua cliente procura *manicure perto de mim*…",
+    "busca": "manicure perto de mim",
+    "resultados": [
+     {
+      "nome": "Studio Bella Unhas",
+      "info": "4,8 · Site · Agendar"
+     },
+     {
+      "nome": "Espaço Nail Design",
+      "info": "4,7 · Site · WhatsApp"
+     },
+     {
+      "nome": "Unhas & Cia",
+      "info": "4,6 · Site · Agendar"
+     }
+    ],
+    "aviso": "E o seu estúdio? <b>Não apareceu.</b>",
+    "frase_sem": "Ela agendou <i>com outra.</i>",
+    "frase_com": "Com site próprio, <i>você aparece.</i>",
+    "segmento": "unhas",
+    "nome_segmento": "Estúdio de unhas",
+    "cta_titulo": "Quer ver como ficaria o <i>site do seu estúdio?</i>",
+    "cta_sub": "Comente PRÉVIA ou me chame no WhatsApp."
+   },
+   "legenda": "POV: sua cliente procura \"manicure perto de mim\"… e quem aparece é a concorrência. 💅\n\nQuando o seu estúdio tem site próprio, com serviços, fotos e botão para agendar, ele tem mais chance de ser encontrado e escolhido.\n\n(Os nomes da busca são ilustrativos. O site do vídeo é um modelo da ELVANO.)\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
+   "hashtags": "#nailsdesigner #manicure #pov"
+  }
+ ],
+ "reserva": [
   {
    "data": "2027-01-03",
    "tipo": "post",
@@ -1139,7 +1174,8 @@
     "tam_titulo": 96
    },
    "legenda": "Um feed organizado, com cores e fontes da sua marca, passa mais confiança antes mesmo de a pessoa ler qualquer coisa.\n\nNo design para Instagram eu cuido da direção visual do perfil, crio modelos de posts e stories para você usar no dia a dia e as artes nos formatos certos para anúncios no Meta e no Google. Me chame no WhatsApp.",
-   "hashtags": "#designparainstagram #identidadevisual #socialmedia"
+   "hashtags": "#designparainstagram #identidadevisual #socialmedia",
+   "motivo": "Trocado por Reels sem rosto em 21/12 (plano de crescimento)"
   }
  ]
 }

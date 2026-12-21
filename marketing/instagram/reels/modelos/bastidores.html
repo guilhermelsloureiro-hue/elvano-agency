@@ -1,0 +1,86 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Reels "bastidores": gancho, a prévia de um site sendo montada no celular (vídeo acelerado), chamada final.
+     DADOS: segmento, nome_segmento, gancho, eyebrow?, etapas? (4 textos), cta_* -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+.gancho{position:absolute;left:84px;right:84px;top:540px}
+.gancho h1{font-size:112px;margin-top:40px}
+#lab{position:absolute;left:84px;right:84px;top:230px;display:flex;justify-content:space-between;align-items:flex-end}
+#lab .n{font-family:"Cormorant Garamond",serif;font-size:60px;margin-top:10px}
+#rel small{display:block;font-size:22px;padding:14px 24px;border:1.5px solid rgba(227,200,178,.4);border-radius:999px;letter-spacing:.24em;color:#C7BEB5;text-transform:uppercase;font-weight:600;text-align:right}
+.phone{position:absolute;left:84px;top:430px;width:560px;height:1140px;border-radius:76px;background:#0D0C0B;padding:18px;box-shadow:0 60px 140px rgba(0,0,0,.7),0 0 0 2px rgba(227,200,178,.25)}
+.screen{width:524px;height:1104px;border-radius:60px;overflow:hidden;position:relative;background:#fff}
+.screen iframe{position:absolute;left:0;top:56px;width:390px;height:780px;border:0;transform:scale(1.3436);transform-origin:0 0}
+.notch{position:absolute;top:14px;left:50%;width:140px;height:32px;margin-left:-70px;border-radius:22px;background:#000;z-index:6}
+#esq{position:absolute;inset:0;background:#F4F2EF;z-index:4;padding:90px 34px 0}
+#esq div{border-radius:14px;margin-bottom:26px;background:#DCD8D2;transition:none}
+#wa{position:absolute;right:26px;bottom:34px;z-index:5;display:flex;align-items:center;gap:12px;background:#25D366;color:#fff;font:800 26px Manrope;padding:20px 28px;border-radius:999px;box-shadow:0 14px 30px rgba(0,0,0,.35);opacity:0}
+.passos{position:absolute;left:680px;right:60px;top:520px}
+.passo{display:flex;gap:22px;align-items:flex-start;margin-bottom:58px;opacity:.28}
+.passo b{flex:none;width:64px;height:64px;border-radius:50%;border:2px solid #E3C8B2;color:#E3C8B2;display:flex;align-items:center;justify-content:center;font-size:30px}
+.passo span{font-size:36px;line-height:1.25;font-weight:600;padding-top:8px}
+.passo.on b{background:#E3C8B2;color:#141311}
+</style></head><body>
+<div class="top"><div class="logo">ELVANO<span>AGENCY</span></div><div class="reg">Bastidores</div></div>
+<div class="cena" id="c1"><div class="gancho"><div class="eyebrow" id="eb"></div><h1 id="gancho"></h1></div></div>
+<div class="cena" id="c2">
+ <div id="lab"><div><div class="eyebrow">Prévia · modelo</div><div class="n" id="nome"></div></div><div id="rel"><small>vídeo acelerado</small></div></div>
+ <div class="phone" id="ph"><div class="screen"><div class="notch"></div><iframe id="f"></iframe><div id="esq"></div>
+  <div id="wa"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>WhatsApp</div></div></div>
+ <div class="passos" id="passos"></div>
+</div>
+<div class="cena" id="c3"><div class="cta" id="cta"></div></div>
+<div class="foot"><span>elvano-agency.com.br</span><span>WhatsApp (11) 91202-2007</span></div>
+<script src="comum.js"></script>
+<script>
+const D = window.DADOS;
+document.getElementById('eb').textContent = D.eyebrow || 'Bastidores';
+U.palavras(document.getElementById('gancho'), D.gancho);
+document.getElementById('nome').textContent = D.nome_segmento;
+document.getElementById('f').src = '/exemplos/' + D.segmento + '/index.html';
+document.getElementById('cta').innerHTML = CTA_HTML(D);
+const ETAPAS = D.etapas || ['Estrutura da página', 'Cores e fontes da marca', 'Textos, fotos e serviços', 'Botão do WhatsApp'];
+document.getElementById('passos').innerHTML = ETAPAS.map((e, i) => `<div class="passo" id="p${i}"><b>${i + 1}</b><span>${e}</span></div>`).join('');
+// esqueleto da página (blocos cinza que ganham cor)
+const BL = [[456, 60], [300, 34], [420, 34], [220, 70], [456, 300], [456, 34], [380, 34], [456, 200]];
+document.getElementById('esq').innerHTML = BL.map(([w, h]) => `<div style="width:${w}px;height:${h}px"></div>`).join('');
+const G = 3.4, P = 2.4, S = P * 4 + 2.6, END = G + S + 3.8;
+window.END = END;
+const mix = (a, b, k) => a.map((x, i) => Math.round(x + (b[i] - x) * k));
+const CORES = [[217, 120, 70], [40, 33, 28], [120, 110, 100], [217, 120, 70], [60, 50, 42], [120, 110, 100], [150, 140, 130], [235, 225, 214]];
+window.setT = function (t) {
+  document.getElementById('c1').style.opacity = U.fade(t, -1, G, .4);
+  U.animaPalavras(document.getElementById('gancho'), t, .15);
+  document.getElementById('c2').style.opacity = U.fade(t, G - .3, G + S + .1, .4);
+  U.sobe(document.getElementById('ph'), t, G - .3, 120);
+  const r = t - G;
+  ETAPAS.forEach((_, i) => document.getElementById('p' + i).className = 'passo' + (r >= i * P ? ' on' : ''));
+  ETAPAS.forEach((_, i) => document.getElementById('p' + i).style.opacity = r >= i * P ? 1 : .28);
+  // etapa 1: blocos aparecem
+  const esq = document.getElementById('esq');
+  [...esq.children].forEach((b, i) => {
+    const k = U.clamp((r - i * .18) / .3);
+    b.style.opacity = k; b.style.transform = `translateX(${(1 - U.ease(k)) * -40}px)`;
+    // etapa 2: ganham cor
+    const c = U.clamp((r - P - i * .12) / .4);
+    b.style.background = `rgb(${mix([220, 216, 210], CORES[i % CORES.length], c).join(',')})`;
+  });
+  // etapa 3: o site de verdade aparece de cima para baixo
+  const k3 = U.clamp((r - P * 2) / (P * .8));
+  esq.style.clipPath = `inset(${U.ease(k3) * 100}% 0 0 0)`;
+  // etapa 4: botão do WhatsApp entra e pulsa; depois a página rola
+  const k4 = U.clamp((r - P * 3) / .4);
+  const wa = document.getElementById('wa');
+  wa.style.opacity = k4;
+  wa.style.transform = `scale(${k4 < 1 ? .6 + .4 * U.ease(k4) : 1 + .05 * Math.sin((r - P * 3) * 7)})`;
+  const f = document.getElementById('f'), doc = f.contentDocument;
+  if (doc && doc.scrollingElement) {
+    const max = Math.min(doc.scrollingElement.scrollHeight - 780, 2400);
+    const ks = U.clamp((r - P * 3 - .6) / (P + 1.6));
+    f.contentWindow.scrollTo({ top: U.ease(ks) * max, behavior: 'instant' });
+  }
+  document.getElementById('c3').style.opacity = U.fade(t, G + S, END + 1, .45);
+  U.sobe(document.getElementById('cta'), t, G + S);
+};
+</script></body></html>
