@@ -63,10 +63,11 @@ def montar(dados, pasta):
 
 def mixar(video, clipes, saida):
     filtros, rot = [], []
-    for k, (mp3, a, b, quando) in enumerate(clipes):
+    for k, (mp3, a, b, quando, *vel) in enumerate(clipes):
         ms = int(quando * 1000)
-        filtros.append(f'[{k + 1}:a]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,'
-                       f'afade=t=in:d=0.02,afade=t=out:st={max(0, b - a - 0.04):.3f}:d=0.04,'
+        tempo = f'atempo={vel[0]},' if vel and vel[0] != 1 else ''
+        filtros.append(f'[{k + 1}:a]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,{tempo}'
+                       f'afade=t=in:d=0.02,afade=t=out:st={max(0, (b - a) / (vel[0] if vel else 1) - 0.04):.3f}:d=0.04,'
                        f'aresample=44100,adelay={ms}|{ms}[f{k}]')
         rot.append(f'[f{k}]')
     filtros.append(''.join(rot) + f'amix=inputs={len(rot)}:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,'
@@ -77,3 +78,53 @@ def mixar(video, clipes, saida):
     subprocess.run(['ffmpeg', '-y', '-v', 'error', *entradas, '-filter_complex', ';'.join(filtros),
                     '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-ac', '2',
                     '-shortest', '-movflags', '+faststart', saida], check=True)
+
+
+# ---------------------------------------------------------------------------
+# Narração dos Reels sem rosto (pov, bastidores, antes_depois)
+#
+# dados.narracao = [{"parte": "G", "texto": "...", "em": 0.3}, ...], na ordem dos áudios
+# (reels/vozes/<id>/01.mp3, 02.mp3...). "em" é quando a fala começa dentro da parte
+# (padrão 0.3 s). Cada parte dura o tempo padrão do modelo ou o tempo das falas, o que
+# for maior; o modelo recebe esses tempos em dados.tempos.
+
+PARTES = {
+    'pov': [('G', 3.6), ('B', 7.0), ('S', 5.2), ('C', 3.8)],
+    'bastidores': [('G', 3.4), ('P0', 2.4), ('P1', 2.4), ('P2', 2.4), ('P3', 2.4), ('R', 2.6), ('C', 3.8)],
+    'antes_depois': [('G', 3.0), ('A', 3.8), ('B', 4.6), ('C', 3.8)],
+}
+LISTAS = {'bastidores': {'PS': ['P0', 'P1', 'P2', 'P3']}}  # partes que o modelo recebe como lista
+VELOCIDADE = 1.1  # a narração toca um pouco mais rápida, no ritmo de Reels
+RESPIRO = 0.35   # depois da última fala da parte
+SEGURA_CTA = 1.5  # tela final depois da última fala
+
+
+def narrar(modelo, dados, pasta):
+    d = copy.deepcopy(dados)
+    partes = PARTES[modelo]
+    falas = {nome: [] for nome, _ in partes}
+    for n, ln in enumerate(d['narracao'], 1):
+        mp3 = os.path.join(pasta, f'{n:02d}.mp3')
+        a, b = _bordas(mp3)
+        falas[ln['parte']].append((mp3, a, b, ln.get('em', 0.3), (b - a) / VELOCIDADE))
+    # 1) duração de cada parte
+    dur = {}
+    for nome, padrao in partes:
+        t = 0.0
+        for _, a, b, em, ln in falas[nome]:
+            t = max(em, t + ENTRE_FALAS if t else em) + ln
+        fim = t + (SEGURA_CTA if nome == 'C' else RESPIRO) if falas[nome] else 0
+        dur[nome] = round(max(padrao, fim), 3)
+    for lista, membros in LISTAS.get(modelo, {}).items():
+        dur[lista] = [dur[x] for x in membros]
+    # 2) onde cada fala entra no vídeo
+    clipes, ini = [], 0.0
+    for nome, _ in partes:
+        t = 0.0
+        for mp3, a, b, em, ln in falas[nome]:
+            t = max(em, t + ENTRE_FALAS if t else em)
+            clipes.append((mp3, a, b, round(ini + t, 3), VELOCIDADE))
+            t += ln
+        ini += dur[nome]
+    d['tempos'] = dur
+    return d, clipes

@@ -110,7 +110,9 @@ def main():
                 dados = os.path.join(RAIZ, 'build', f'{item["id"]}.json')
                 vozes_dir = os.path.join(RAIZ, 'reels', 'vozes', item['id'])
                 conteudo, clipes = item['dados'], None
-                if os.path.isdir(vozes_dir):  # história com vozes: o vídeo segue o áudio
+                if os.path.isdir(vozes_dir) and 'narracao' in item['dados']:  # Reels sem rosto narrado
+                    conteudo, clipes = vozes.narrar(item['modelo'], item['dados'], vozes_dir)
+                elif os.path.isdir(vozes_dir):  # história com vozes: o vídeo segue o áudio
                     conteudo, clipes = vozes.montar(item['dados'], vozes_dir)
                 json.dump(conteudo, open(dados, 'w', encoding='utf-8'), ensure_ascii=False)
                 saida = os.path.join(pasta, 'reels.mp4')

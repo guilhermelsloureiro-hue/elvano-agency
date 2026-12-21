@@ -36,6 +36,12 @@ Em qualquer título, `<i>palavra</i>` (nos posts) ou `*palavra*` (nos Reels) dei
 
 Reels sem rosto (`pov`, `bastidores`, `antes_depois`) terminam pedindo um comentário: "Comente PRÉVIA ou me chame no WhatsApp." Na legenda, a linha do comentário vem antes das hashtags (e antes de "(História ilustrativa.)" nas histórias).
 
+**Narração (pov, bastidores, antes_depois):** coloque em `dados.narracao` a lista de falas, na ordem:
+`{"parte": "G", "texto": "...", "em": 0.3}`. As partes são `G`, `B`, `S`, `C` no `pov`; `G`, `P0` a `P3`, `R`, `C` no
+`bastidores`; `G`, `A`, `B`, `C` no `antes_depois` (`C` é a tela final). Os áudios ficam em
+`reels/vozes/<id>/01.mp3, 02.mp3...` (narrador Brian, eleven_v4). Cada parte dura o tempo padrão ou o tempo da fala, o que
+for maior, e a fala toca 10% mais rápida. O narrador fala como "a ELVANO", nunca como se fosse o Guilherme.
+
 Os Reels `site`, `dica`, `antes_depois`, `pov` e `bastidores` aceitam `cta_eyebrow`, `cta_titulo`, `cta_sub` e `cta_botao` para trocar a tela final.
 
 ### Reels `historia` (história animada com suspense)

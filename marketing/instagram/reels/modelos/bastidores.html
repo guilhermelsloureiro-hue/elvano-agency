@@ -45,7 +45,10 @@ document.getElementById('passos').innerHTML = ETAPAS.map((e, i) => `<div class="
 // esqueleto da página (blocos cinza que ganham cor)
 const BL = [[456, 60], [300, 34], [420, 34], [220, 70], [456, 300], [456, 34], [380, 34], [456, 200]];
 document.getElementById('esq').innerHTML = BL.map(([w, h]) => `<div style="width:${w}px;height:${h}px"></div>`).join('');
-const G = 3.4, P = 2.4, S = P * 4 + 2.6, END = G + S + 3.8;
+const T = D.tempos || {};  // com narração, as partes seguem o áudio
+const G = T.G ?? 3.4, PS = T.PS || [2.4, 2.4, 2.4, 2.4];  // duração de cada etapa
+const ST = PS.reduce((a, x) => (a.push(a[a.length - 1] + x), a), [0]);  // início de cada etapa
+const S = ST[4] + (T.R ?? 2.6), END = G + S + (T.C ?? 3.8);
 window.END = END;
 const mix = (a, b, k) => a.map((x, i) => Math.round(x + (b[i] - x) * k));
 const CORES = [[217, 120, 70], [40, 33, 28], [120, 110, 100], [217, 120, 70], [60, 50, 42], [120, 110, 100], [150, 140, 130], [235, 225, 214]];
@@ -55,29 +58,29 @@ window.setT = function (t) {
   document.getElementById('c2').style.opacity = U.fade(t, G - .3, G + S + .1, .4);
   U.sobe(document.getElementById('ph'), t, G - .3, 120);
   const r = t - G;
-  ETAPAS.forEach((_, i) => document.getElementById('p' + i).className = 'passo' + (r >= i * P ? ' on' : ''));
-  ETAPAS.forEach((_, i) => document.getElementById('p' + i).style.opacity = r >= i * P ? 1 : .28);
+  ETAPAS.forEach((_, i) => document.getElementById('p' + i).className = 'passo' + (r >= ST[i] ? ' on' : ''));
+  ETAPAS.forEach((_, i) => document.getElementById('p' + i).style.opacity = r >= ST[i] ? 1 : .28);
   // etapa 1: blocos aparecem
   const esq = document.getElementById('esq');
   [...esq.children].forEach((b, i) => {
     const k = U.clamp((r - i * .18) / .3);
     b.style.opacity = k; b.style.transform = `translateX(${(1 - U.ease(k)) * -40}px)`;
     // etapa 2: ganham cor
-    const c = U.clamp((r - P - i * .12) / .4);
+    const c = U.clamp((r - ST[1] - i * .12) / .4);
     b.style.background = `rgb(${mix([220, 216, 210], CORES[i % CORES.length], c).join(',')})`;
   });
   // etapa 3: o site de verdade aparece de cima para baixo
-  const k3 = U.clamp((r - P * 2) / (P * .8));
+  const k3 = U.clamp((r - ST[2]) / (PS[2] * .8));
   esq.style.clipPath = `inset(${U.ease(k3) * 100}% 0 0 0)`;
   // etapa 4: botão do WhatsApp entra e pulsa; depois a página rola
-  const k4 = U.clamp((r - P * 3) / .4);
+  const k4 = U.clamp((r - ST[3]) / .4);
   const wa = document.getElementById('wa');
   wa.style.opacity = k4;
-  wa.style.transform = `scale(${k4 < 1 ? .6 + .4 * U.ease(k4) : 1 + .05 * Math.sin((r - P * 3) * 7)})`;
+  wa.style.transform = `scale(${k4 < 1 ? .6 + .4 * U.ease(k4) : 1 + .05 * Math.sin((r - ST[3]) * 7)})`;
   const f = document.getElementById('f'), doc = f.contentDocument;
   if (doc && doc.scrollingElement) {
     const max = Math.min(doc.scrollingElement.scrollHeight - 780, 2400);
-    const ks = U.clamp((r - P * 3 - .6) / (P + 1.6));
+    const ks = U.clamp((r - ST[3] - .6) / (S - ST[3] - 1.0));
     f.contentWindow.scrollTo({ top: U.ease(ks) * max, behavior: 'instant' });
   }
   document.getElementById('c3').style.opacity = U.fade(t, G + S, END + 1, .45);

@@ -1131,7 +1131,7 @@
    "modelo": "pov",
    "id": "reel-pov-unhas",
    "dados": {
-    "gancho": "sua cliente procura *manicure perto de mim*…",
+    "gancho": "sua cliente procura *manicure perto de mim…*",
     "busca": "manicure perto de mim",
     "resultados": [
      {
@@ -1153,7 +1153,32 @@
     "segmento": "unhas",
     "nome_segmento": "Estúdio de unhas",
     "cta_titulo": "Quer ver como ficaria o <i>site do seu estúdio?</i>",
-    "cta_sub": "Comente PRÉVIA ou me chame no WhatsApp."
+    "cta_sub": "Comente PRÉVIA ou me chame no WhatsApp.",
+    "narracao": [
+     {
+      "parte": "G",
+      "texto": "Imagina: a sua cliente procura manicure perto de mim..."
+     },
+     {
+      "parte": "B",
+      "texto": "E aparecem outros estúdios, com avaliações e botão para agendar."
+     },
+     {
+      "parte": "B",
+      "texto": "O seu não aparece. E ela agenda com outra.",
+      "em": 4.2
+     },
+     {
+      "parte": "S",
+      "texto": "Com site próprio, o seu estúdio tem mais chance de ser encontrado... e escolhido.",
+      "em": 0.5
+     },
+     {
+      "parte": "C",
+      "texto": "Quer ver como ficaria o seu? Comente prévia, ou chame a ELVANO no WhatsApp.",
+      "em": 0.4
+     }
+    ]
    },
    "legenda": "POV: sua cliente procura \"manicure perto de mim\"… e quem aparece é a concorrência. 💅\n\nQuando o seu estúdio tem site próprio, com serviços, fotos e botão para agendar, ele tem mais chance de ser encontrado e escolhido.\n\n(Os nomes da busca são ilustrativos. O site do vídeo é um modelo da ELVANO.)\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
    "hashtags": "#nailsdesigner #manicure #pov"

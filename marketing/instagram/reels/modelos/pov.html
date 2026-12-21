@@ -50,7 +50,8 @@ document.getElementById('fr1').innerHTML = D.frase_sem;
 document.getElementById('fr2').innerHTML = D.frase_com;
 document.getElementById('f').src = '/exemplos/' + D.segmento + '/index.html';
 document.getElementById('cta').innerHTML = CTA_HTML(D);
-const G = 3.6, B = 7.0, S = 5.2, END = G + B + S + 3.8;
+const T = D.tempos || {};  // com narração, as partes seguem o áudio
+const G = T.G ?? 3.6, B = T.B ?? 7.0, S = T.S ?? 5.2, END = G + B + S + (T.C ?? 3.8);
 window.END = END;
 window.setT = function (t) {
   document.getElementById('c1').style.opacity = U.fade(t, -1, G, .4);

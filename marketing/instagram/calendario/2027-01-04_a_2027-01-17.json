@@ -330,7 +330,43 @@
      "Botão do WhatsApp"
     ],
     "cta_titulo": "Me mande o nome do seu negócio. <i>Eu monto a sua.</i>",
-    "cta_sub": "Comente PRÉVIA ou me chame no WhatsApp."
+    "cta_sub": "Comente PRÉVIA ou me chame no WhatsApp.",
+    "narracao": [
+     {
+      "parte": "G",
+      "texto": "Bastidores: como a ELVANO monta a prévia do seu site."
+     },
+     {
+      "parte": "P0",
+      "texto": "Primeiro, a estrutura da página.",
+      "em": 0.2
+     },
+     {
+      "parte": "P1",
+      "texto": "Depois, as cores e as fontes da marca.",
+      "em": 0.2
+     },
+     {
+      "parte": "P2",
+      "texto": "Aí entram os textos, as fotos e os tratamentos.",
+      "em": 0.2
+     },
+     {
+      "parte": "P3",
+      "texto": "E o botão do WhatsApp, para o paciente chamar direto.",
+      "em": 0.2
+     },
+     {
+      "parte": "R",
+      "texto": "Você recebe a prévia no WhatsApp e só decide depois de ver.",
+      "em": 0.2
+     },
+     {
+      "parte": "C",
+      "texto": "Comente prévia, ou mande o nome do seu negócio no WhatsApp.",
+      "em": 0.4
+     }
+    ]
    },
    "legenda": "Bastidores: como eu monto a prévia da página inicial de um site. 🛠️ (vídeo acelerado)\n\nEstrutura, cores e fontes da marca, textos e fotos, e o botão do WhatsApp. Você recebe a prévia no WhatsApp e só decide depois de ver, sem custo.\n\n(O site do vídeo é um modelo da ELVANO.)\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
    "hashtags": "#bastidores #sitesprofissionais #odontologia"
@@ -734,7 +770,28 @@
     "depois_titulo": "Site próprio, <i>com o seu domínio</i>",
     "segmento": "empresa",
     "cta_titulo": "Quer ver o <i>depois</i> da sua empresa?",
-    "cta_sub": "Comente PRÉVIA ou me chame no WhatsApp."
+    "cta_sub": "Comente PRÉVIA ou me chame no WhatsApp.",
+    "narracao": [
+     {
+      "parte": "G",
+      "texto": "O link do seu site ainda funciona?"
+     },
+     {
+      "parte": "A",
+      "texto": "Os sites grátis do Google saíram do ar em 2024. Se o seu cartão ainda leva para lá, quem clica vê uma página de erro.",
+      "em": 0.2
+     },
+     {
+      "parte": "B",
+      "texto": "Com site próprio e o domínio da sua empresa, o link funciona... e passa confiança.",
+      "em": 0.4
+     },
+     {
+      "parte": "C",
+      "texto": "Quer ver o depois da sua empresa? Comente prévia.",
+      "em": 0.4
+     }
+    ]
    },
    "legenda": "Antes: o link do site levava para uma página de erro. Depois: site próprio, com domínio da empresa. 🔗\n\nSe o seu cartão, a sua bio ou o seu perfil no Google ainda apontam para o endereço antigo do Google (.negocio.site), quem clica não encontra nada.\n\n(O \"depois\" é um modelo da ELVANO.)\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
    "hashtags": "#dominioproprio #sitesprofissionais #empresas"
