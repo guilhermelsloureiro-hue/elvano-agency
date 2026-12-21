@@ -15,7 +15,22 @@
     "gancho": "Como seria o site da *sua pizzaria?*"
    },
    "legenda": "Como seria o site da sua pizzaria? 🍕\n\nCardápio com preços, pedido direto pelo WhatsApp, área de delivery, horários e mapa. Tudo em uma página que abre rápido no celular.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/pizzaria\n\nQuer ver como ficaria o da sua? Eu monto a prévia da página inicial e te mando no WhatsApp, sem custo. Link na bio.",
-   "hashtags": "#pizzaria #delivery #restaurante"
+   "hashtags": "#pizzaria #delivery #restaurante",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Como seria o site da <i>sua pizzaria?</i>"
+    },
+    {
+     "modelo": "pergunta",
+     "pergunta": "O seu negócio já tem <i>site?</i>",
+     "opcoes": [
+      "Sim, já tenho",
+      "Ainda não"
+     ],
+     "rodape": "Responda este story. Se for \"ainda não\", eu te mostro como ficaria."
+    }
+   ]
   },
   {
    "data": "2026-12-22",
@@ -57,7 +72,19 @@
     }
    },
    "legenda": "Antes de te chamar, o cliente quer saber 4 coisas. Se o seu site (ou o seu Instagram) não mostra isso rápido, ele vai para o próximo da lista. 👉 Arraste para ver.\n\nSalve este post para conferir depois e me chame se quiser ver como ficaria o site do seu negócio.",
-   "hashtags": "#dicasparanegocios #sitesprofissionais #pequenosnegocios"
+   "hashtags": "#dicasparanegocios #sitesprofissionais #pequenosnegocios",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "4 coisas que o cliente procura <i>no seu site</i>"
+    },
+    {
+     "modelo": "dica",
+     "titulo": "WhatsApp <i>à vista</i>",
+     "texto": "Quem entra no seu site pelo celular quer falar com você rápido. O botão do WhatsApp precisa aparecer sem rolar a página.",
+     "icone": "phone"
+    }
+   ]
   },
   {
    "data": "2026-12-23",
@@ -365,7 +392,19 @@
    },
    "legenda": "Todo sábado, a pizzaria da Rita ficava vazia… e ninguém sabia por quê. 🍕👀\n\nHistórias ELVANO · Ep. 1\n\nSe o seu negócio não aparece quando o cliente procura, ele pede no concorrente. Quer ver como o site do seu negócio pode ficar? Eu monto a prévia da página inicial, sem custo. Link na bio.\n\n(História ilustrativa.)",
    "hashtags": "#pizzaria #delivery #historiasdenegocio #empreendedorismo #negociolocal",
-   "substitui": "reel-dica-sinais-precisa-de-site"
+   "substitui": "reel-dica-sinais-precisa-de-site",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Histórias ELVANO · <i>Ep. 1</i>"
+    },
+    {
+     "modelo": "cta",
+     "titulo": "Quer ver como ficaria o <i>site do seu negócio?</i>",
+     "texto": "Eu monto a prévia da página inicial e te mando no WhatsApp, sem custo.",
+     "palavra": "PRÉVIA"
+    }
+   ]
   },
   {
    "data": "2026-12-24",
@@ -380,7 +419,23 @@
     "sub": "Obrigado por acompanhar a ELVANO. Que o seu negócio feche o ano com a casa cheia."
    },
    "legenda": "Feliz Natal! 🎄\n\nObrigado a cada pessoa e a cada negócio que acompanhou a ELVANO até aqui. Que o fim de ano seja de casa cheia e muito descanso.\n\nGuilherme, ELVANO",
-   "hashtags": ""
+   "hashtags": "",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Feliz <i>Natal</i>"
+    },
+    {
+     "modelo": "passos",
+     "titulo": "Como funciona <i>a prévia</i>",
+     "passos": [
+      "Você me manda o nome do seu negócio no WhatsApp.",
+      "Eu monto a página inicial do seu site.",
+      "Você vê a prévia e só depois decide. Sem custo."
+     ],
+     "etiqueta": "Como funciona"
+    }
+   ]
   },
   {
    "data": "2026-12-25",
@@ -394,7 +449,22 @@
     "gancho": "Como seria o site do *seu estúdio?*"
    },
    "legenda": "Como seria o site do seu estúdio? 💅\n\nServiços com valores, galeria de trabalhos e botão para agendar direto pelo WhatsApp.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/unhas\n\nQuer ver o do seu negócio? Peça a prévia sem custo pelo link na bio.",
-   "hashtags": "#nailsdesigner #manicure #esteticacotia #granjaviana"
+   "hashtags": "#nailsdesigner #manicure #esteticacotia #granjaviana",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Como seria o site do <i>seu estúdio?</i>"
+    },
+    {
+     "modelo": "pergunta",
+     "pergunta": "Seu cliente <i>agenda</i> por onde?",
+     "opcoes": [
+      "WhatsApp",
+      "Instagram",
+      "Telefone"
+     ]
+    }
+   ]
   },
   {
    "data": "2026-12-26",
@@ -436,7 +506,19 @@
     }
    },
    "legenda": "\"Já tenho Instagram, preciso de site?\" É a pergunta que eu mais escuto. Arraste para ver por que os dois funcionam melhor juntos. 👉\n\nSe quiser ver como ficaria o site do seu negócio, me chame no WhatsApp. A prévia não tem custo.",
-   "hashtags": "#instagramparanegocios #sitesprofissionais #marketinglocal"
+   "hashtags": "#instagramparanegocios #sitesprofissionais #marketinglocal",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Por que ter <i>site e Instagram</i>"
+    },
+    {
+     "modelo": "dica",
+     "titulo": "Confira o <i>link da bio</i>",
+     "texto": "Abra o link da sua bio agora: ele leva para onde o cliente precisa? Site, cardápio ou WhatsApp.",
+     "icone": "search"
+    }
+   ]
   },
   {
    "data": "2026-12-27",
@@ -452,7 +534,19 @@
     "tam_titulo": 96
    },
    "legenda": "Ter site é ótimo. Mas se ele demora para abrir no celular, está desatualizado ou difícil de navegar, muita gente desiste antes de te chamar.\n\nNa reformulação, o site ganha visual novo e fica mais rápido, mantendo o mesmo endereço. Me mande o link do seu site que eu te mostro como ele poderia ficar.",
-   "hashtags": "#reformulacaodesite #sitesprofissionais"
+   "hashtags": "#reformulacaodesite #sitesprofissionais",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Site lento ou antigo também <i>afasta cliente</i>"
+    },
+    {
+     "modelo": "cta",
+     "titulo": "Seu site está <i>lento ou antigo?</i>",
+     "texto": "Me mande o link e eu te mostro como ele pode ficar, com visual novo e no mesmo endereço.",
+     "palavra": "SITE"
+    }
+   ]
   },
   {
    "data": "2026-12-28",
@@ -735,7 +829,21 @@
    },
    "legenda": "A Carla tinha site… mas a agenda vivia vazia. O que estava acontecendo? 💇‍♀️\n\nHistórias ELVANO · Ep. 2\n\nSite lento no celular faz o cliente desistir antes de te chamar. Na reformulação, o site ganha visual novo e fica rápido, mantendo o mesmo endereço. Me mande o link do seu site.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.\n\n(História ilustrativa.)",
    "hashtags": "#salaodebeleza #reformulacaodesite #historiasdenegocio #empreendedorismo #negociolocal",
-   "substitui": "reel-antes-depois-negocio-site"
+   "substitui": "reel-antes-depois-negocio-site",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Histórias ELVANO · <i>Ep. 2</i>"
+    },
+    {
+     "modelo": "pergunta",
+     "pergunta": "Você já desistiu de um site que <i>demorou para abrir?</i>",
+     "opcoes": [
+      "Já, várias vezes",
+      "Nunca"
+     ]
+    }
+   ]
   },
   {
    "data": "2026-12-29",
@@ -782,7 +890,19 @@
     }
    },
    "legenda": "Checklist de fim de ano: o seu site está pronto para 2027? ✅\n\nSalve para conferir com calma. Se faltou algum item, ou se você ainda não tem site, me chame no WhatsApp.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
-   "hashtags": "#checklist #sitesprofissionais #planejamento2027"
+   "hashtags": "#checklist #sitesprofissionais #planejamento2027",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Seu site está pronto <i>para 2027?</i>"
+    },
+    {
+     "modelo": "dica",
+     "titulo": "Horário de <i>fim de ano</i>",
+     "texto": "Vai mudar o horário nas festas? Avise no perfil do Google, no Instagram e no site, para o cliente não dar com a porta fechada.",
+     "icone": "clock"
+    }
+   ]
   },
   {
    "data": "2026-12-30",
@@ -796,7 +916,19 @@
     "gancho": "Como seria o site da *sua clínica?*"
    },
    "legenda": "Como seria o site da sua clínica? 🦷\n\nTratamentos, equipe, convênios e agendamento de avaliação a um toque, com um visual claro que transmite cuidado.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/odontologia\n\nPeça a prévia do site da sua clínica, sem custo. Link na bio.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
-   "hashtags": "#odontologia #clinicaodontologica #dentista"
+   "hashtags": "#odontologia #clinicaodontologica #dentista",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Como seria o site da <i>sua clínica?</i>"
+    },
+    {
+     "modelo": "cta",
+     "titulo": "Tem clínica ou <i>consultório?</i>",
+     "texto": "Eu monto a prévia da página inicial do seu site e te mando no WhatsApp, sem custo.",
+     "palavra": "PRÉVIA"
+    }
+   ]
   },
   {
    "data": "2026-12-31",
@@ -811,7 +943,23 @@
     "sub": "Que o novo ano traga mais clientes, mais projetos e um site à altura do seu negócio."
    },
    "legenda": "Feliz 2027! ✨\n\nQue o novo ano venha com mais clientes, mais projetos e muitas conquistas para o seu negócio. A ELVANO segue por aqui para ajudar.\n\nGuilherme, ELVANO",
-   "hashtags": ""
+   "hashtags": "",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Feliz <i>2027</i>"
+    },
+    {
+     "modelo": "passos",
+     "titulo": "Para 2027: <i>fácil de encontrar</i>",
+     "passos": [
+      "Perfil no Google com horário, fotos e telefone certos.",
+      "Instagram com cara de marca.",
+      "Site com o botão do WhatsApp à vista."
+     ],
+     "etiqueta": "Para 2027"
+    }
+   ]
   },
   {
    "data": "2027-01-01",
@@ -1081,7 +1229,21 @@
    },
    "legenda": "Mesmo produto. Mesmo preço. Por que só o concorrente vendia? 🛍️\n\nHistórias ELVANO · Ep. 3\n\nNo marketplace, foto, título e vitrine fazem o cliente confiar. Na ELVANO o trabalho é completo: visual da loja, anúncios e gestão das campanhas patrocinadas. Me chame no WhatsApp.\n\n💬 Vende em marketplace? Comente LOJA que eu te chamo para conversar.\n\n(História ilustrativa.)",
    "hashtags": "#mercadolivre #shopee #lojavirtual #historiasdenegocio #empreendedorismo #negociolocal",
-   "substitui": "reel-dica-marketplace"
+   "substitui": "reel-dica-marketplace",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Histórias ELVANO · <i>Ep. 3</i>"
+    },
+    {
+     "modelo": "pergunta",
+     "pergunta": "No marketplace, você escolhe pela <i>foto ou pelo preço?</i>",
+     "opcoes": [
+      "Pela foto",
+      "Pelo preço"
+     ]
+    }
+   ]
   },
   {
    "data": "2027-01-02",
@@ -1123,7 +1285,19 @@
     }
    },
    "legenda": "Como é fazer um site com a ELVANO, do primeiro contato ao site no ar. 👉 Arraste.\n\nO primeiro passo é a prévia da página inicial, que não tem custo. Me chame no WhatsApp pelo link da bio.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
-   "hashtags": "#sitesprofissionais #empreendedorismo"
+   "hashtags": "#sitesprofissionais #empreendedorismo",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Como é fazer um site <i>com a ELVANO</i>"
+    },
+    {
+     "modelo": "dica",
+     "titulo": "Comece pela <i>página inicial</i>",
+     "texto": "Quem você é, o que faz, onde fica e o botão do WhatsApp. Com isso, o cliente já sabe se você resolve o problema dele.",
+     "icone": "layers"
+    }
+   ]
   },
   {
    "data": "2027-01-03",
@@ -1181,7 +1355,19 @@
     ]
    },
    "legenda": "POV: sua cliente procura \"manicure perto de mim\"… e quem aparece é a concorrência. 💅\n\nQuando o seu estúdio tem site próprio, com serviços, fotos e botão para agendar, ele tem mais chance de ser encontrado e escolhido.\n\n(Os nomes da busca são ilustrativos. O site do vídeo é um modelo da ELVANO.)\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
-   "hashtags": "#nailsdesigner #manicure #pov"
+   "hashtags": "#nailsdesigner #manicure #pov",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "POV: sua cliente procura <i>manicure perto de mim</i>"
+    },
+    {
+     "modelo": "cta",
+     "titulo": "Tem estúdio de unhas <i>ou salão?</i>",
+     "texto": "Eu monto a prévia do seu site e te mando no WhatsApp, sem custo.",
+     "palavra": "PRÉVIA"
+    }
+   ]
   }
  ],
  "reserva": [

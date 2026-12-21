@@ -15,7 +15,21 @@
     "gancho": "Como seria o site da *sua empresa?*"
    },
    "legenda": "Como seria o site da sua empresa? 🏢\n\nSoluções, segmentos atendidos, como vocês trabalham e contato direto com o comercial. É o que o cliente confere antes de fechar negócio.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/empresa\n\nQuer ver o da sua empresa? Eu monto a prévia da página inicial e te mando no WhatsApp, sem custo.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
-   "hashtags": "#alphaville #empresas #sitesinstitucionais"
+   "hashtags": "#alphaville #empresas #sitesinstitucionais",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Como seria o site da <i>sua empresa?</i>"
+    },
+    {
+     "modelo": "pergunta",
+     "pergunta": "Sua empresa aparece quando procuram o seu serviço <i>no Google?</i>",
+     "opcoes": [
+      "Aparece",
+      "Não sei"
+     ]
+    }
+   ]
   },
   {
    "data": "2027-01-05",
@@ -58,7 +72,19 @@
     }
    },
    "legenda": "Não tem site? Tem, mas está parado? Vende em marketplace? Cada momento pede uma solução diferente. 👉 Arraste e veja qual é a sua.\n\nMe chame no WhatsApp e conte o seu caso.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
-   "hashtags": "#sitesprofissionais #pequenosnegocios #empreendedorismo"
+   "hashtags": "#sitesprofissionais #pequenosnegocios #empreendedorismo",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Do que o seu negócio <i>precisa agora?</i>"
+    },
+    {
+     "modelo": "dica",
+     "titulo": "Domínio <i>próprio</i>",
+     "texto": "seunegocio.com.br no cartão, na bio e no e-mail passa mais confiança que um link genérico.",
+     "icone": "sparkle"
+    }
+   ]
   },
   {
    "data": "2027-01-06",
@@ -311,7 +337,19 @@
    },
    "legenda": "O site da oficina sumiu numa segunda-feira… e ninguém percebeu. 🔧\n\nHistórias ELVANO · Ep. 4\n\nDomínio vencido, informação desatualizada, site fora do ar: na Manutenção Mensal eu cuido disso por você, todo mês. Me chame no WhatsApp.\n\n💬 Comente SITE que eu te chamo para conversar sobre o seu.\n\n(História ilustrativa.)",
    "hashtags": "#oficinamecanica #manutencaodesite #historiasdenegocio #empreendedorismo #negociolocal",
-   "substitui": "reel-dica-manutencao"
+   "substitui": "reel-dica-manutencao",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Histórias ELVANO · <i>Ep. 4</i>"
+    },
+    {
+     "modelo": "cta",
+     "titulo": "O seu site está <i>no ar hoje?</i>",
+     "texto": "Na Manutenção Mensal eu acompanho o site, o domínio e as atualizações por você.",
+     "palavra": "SITE"
+    }
+   ]
   },
   {
    "data": "2027-01-07",
@@ -369,7 +407,23 @@
     ]
    },
    "legenda": "Bastidores: como eu monto a prévia da página inicial de um site. 🛠️ (vídeo acelerado)\n\nEstrutura, cores e fontes da marca, textos e fotos, e o botão do WhatsApp. Você recebe a prévia no WhatsApp e só decide depois de ver, sem custo.\n\n(O site do vídeo é um modelo da ELVANO.)\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
-   "hashtags": "#bastidores #sitesprofissionais #odontologia"
+   "hashtags": "#bastidores #sitesprofissionais #odontologia",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Como eu monto a <i>prévia</i> do seu site"
+    },
+    {
+     "modelo": "passos",
+     "titulo": "Como funciona <i>a prévia</i>",
+     "passos": [
+      "Você me manda o nome do seu negócio no WhatsApp.",
+      "Eu monto a página inicial do seu site.",
+      "Você vê a prévia e só depois decide. Sem custo."
+     ],
+     "etiqueta": "Como funciona"
+    }
+   ]
   },
   {
    "data": "2027-01-08",
@@ -396,7 +450,21 @@
     "cta_titulo": "Ainda não tem site para <i>colocar no perfil?</i>"
    },
    "legenda": "Seu perfil no Google (aquele que aparece no Maps) é uma das primeiras coisas que o cliente vê. Confira estes 3 pontos ainda hoje. ✅\n\nE se o link do perfil ainda aponta para o site antigo do Google, que saiu do ar, me chama: eu monto a prévia de um site próprio para o seu negócio.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
-   "hashtags": "#googlemeunegocio #perfildaempresa #googlemaps"
+   "hashtags": "#googlemeunegocio #perfildaempresa #googlemaps",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Seu perfil no Google em <i>3 passos</i>"
+    },
+    {
+     "modelo": "pergunta",
+     "pergunta": "Você já atualizou o seu perfil no Google <i>este ano?</i>",
+     "opcoes": [
+      "Já atualizei",
+      "Ainda não"
+     ]
+    }
+   ]
   },
   {
    "data": "2027-01-09",
@@ -444,7 +512,19 @@
     }
    },
    "legenda": "5 erros que fazem o cliente desistir antes de te chamar. 👉 Arraste e confira se o seu site tem algum.\n\nSalve para consultar depois. Se encontrou algum, me mande o link do seu site no WhatsApp.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
-   "hashtags": "#sitesprofissionais #reformulacaodesite #dicasparanegocios"
+   "hashtags": "#sitesprofissionais #reformulacaodesite #dicasparanegocios",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "5 erros que fazem o cliente <i>desistir do seu site</i>"
+    },
+    {
+     "modelo": "dica",
+     "titulo": "Teste o seu site <i>no celular</i>",
+     "texto": "Ele abre rápido? O botão do WhatsApp aparece? Dá para ler sem dar zoom? Se alguma resposta for não, vale ajustar.",
+     "icone": "smartphone"
+    }
+   ]
   },
   {
    "data": "2027-01-10",
@@ -459,7 +539,22 @@
     "tam_titulo": 104
    },
    "legenda": "Pergunta da semana: onde o seu cliente te encontra primeiro? 🤔\n\nGoogle, Instagram, indicação de amigo ou passando na frente? Me conta nos comentários. Quero entender como os negócios da região estão sendo encontrados.",
-   "hashtags": "#empreendedorismo #pequenosnegocios"
+   "hashtags": "#empreendedorismo #pequenosnegocios",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Onde o seu cliente <i>te encontra</i> primeiro?"
+    },
+    {
+     "modelo": "pergunta",
+     "pergunta": "Onde o seu cliente <i>te encontra</i> primeiro?",
+     "opcoes": [
+      "Google",
+      "Instagram",
+      "Indicação"
+     ]
+    }
+   ]
   },
   {
    "data": "2027-01-11",
@@ -696,7 +791,22 @@
    },
    "legenda": "Ela postava todo dia… mas o perfil não convencia. 💅\n\nHistórias ELVANO · Ep. 5\n\nCores, fontes e posts no mesmo padrão fazem o perfil passar confiança antes mesmo de a pessoa ler qualquer coisa. No Design para Instagram eu cuido disso por você. Me chame no WhatsApp.\n\n💬 Comente PERFIL que eu te chamo para conversar sobre o visual do seu Instagram.\n\n(História ilustrativa.)",
    "hashtags": "#designparainstagram #nailsdesigner #identidadevisual #historiasdenegocio #empreendedorismo #negociolocal",
-   "substitui": "reel-dica-instagram-marca"
+   "substitui": "reel-dica-instagram-marca",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Histórias ELVANO · <i>Ep. 5</i>"
+    },
+    {
+     "modelo": "pergunta",
+     "pergunta": "O seu Instagram tem um padrão de <i>cores e fontes?</i>",
+     "opcoes": [
+      "Tem",
+      "Ainda não"
+     ],
+     "rodape": "Responda este story. Se for \"ainda não\", responda PERFIL que eu te chamo."
+    }
+   ]
   },
   {
    "data": "2027-01-12",
@@ -740,7 +850,19 @@
     }
    },
    "legenda": "Vende no Mercado Livre ou na Shopee? 🛍️ No marketplace a ELVANO faz o trabalho completo: visual da loja, capas dos anúncios, gestão das campanhas patrocinadas e acompanhamento mensal. 👉 Arraste para ver.\n\nMe chame no WhatsApp para conversar sobre a sua loja.\n\n💬 Comente LOJA que eu te chamo para conversar sobre a sua.",
-   "hashtags": "#mercadolivre #shopee #lojavirtual #ecommerce"
+   "hashtags": "#mercadolivre #shopee #lojavirtual #ecommerce",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Sua loja no marketplace <i>com cara de marca</i>"
+    },
+    {
+     "modelo": "dica",
+     "titulo": "A primeira foto é a <i>sua vitrine</i>",
+     "texto": "No marketplace, a capa do anúncio é a primeira coisa que o cliente vê: fundo limpo, produto em destaque e pouco texto.",
+     "icone": "store"
+    }
+   ]
   },
   {
    "data": "2027-01-13",
@@ -754,7 +876,19 @@
     "gancho": "Seu cardápio no celular do cliente, *em um toque*"
    },
    "legenda": "Seu cardápio no celular do cliente, em um toque. 🍕\n\nCategorias, preços, pedido pelo WhatsApp e área de entrega, sem precisar mandar foto do cardápio a cada pedido.\n\nVeja o modelo completo: elvano-agency.com.br/exemplos/pizzaria\n\nTem restaurante, lanchonete ou delivery na região? Peça a prévia do seu site, sem custo.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
-   "hashtags": "#delivery #restaurante #lanchonete #pizzaria"
+   "hashtags": "#delivery #restaurante #lanchonete #pizzaria",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Seu cardápio no celular do cliente, <i>em um toque</i>"
+    },
+    {
+     "modelo": "cta",
+     "titulo": "Tem restaurante, lanchonete <i>ou delivery?</i>",
+     "texto": "Eu monto a prévia do seu site com cardápio e te mando no WhatsApp, sem custo.",
+     "palavra": "PRÉVIA"
+    }
+   ]
   },
   {
    "data": "2027-01-14",
@@ -794,7 +928,23 @@
     ]
    },
    "legenda": "Antes: o link do site levava para uma página de erro. Depois: site próprio, com domínio da empresa. 🔗\n\nSe o seu cartão, a sua bio ou o seu perfil no Google ainda apontam para o endereço antigo do Google (.negocio.site), quem clica não encontra nada.\n\n(O \"depois\" é um modelo da ELVANO.)\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
-   "hashtags": "#dominioproprio #sitesprofissionais #empresas"
+   "hashtags": "#dominioproprio #sitesprofissionais #empresas",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "O link do seu site <i>ainda funciona?</i>"
+    },
+    {
+     "modelo": "passos",
+     "titulo": "Trocou de link? <i>Atualize em 3 lugares</i>",
+     "passos": [
+      "Bio do Instagram.",
+      "Perfil no Google.",
+      "Cartão de visita e QR code."
+     ],
+     "etiqueta": "Checklist"
+    }
+   ]
   },
   {
    "data": "2027-01-15",
@@ -1049,7 +1199,21 @@
    },
    "legenda": "O QR code do cartão levava para uma página de erro… 📇😱\n\nHistórias ELVANO · Ep. 6\n\nOs sites grátis do Google (.negocio.site) saíram do ar em 2024. Se o seu cartão ou a sua bio ainda usam esse link, me chama: eu monto a prévia de um site próprio para o seu negócio, sem custo.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.\n\n(História ilustrativa.)",
    "hashtags": "#confeitaria #cartaodevisita #googlemeunegocio #historiasdenegocio #empreendedorismo #negociolocal",
-   "substitui": "reel-antes-depois-cartao"
+   "substitui": "reel-antes-depois-cartao",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Histórias ELVANO · <i>Ep. 6</i>"
+    },
+    {
+     "modelo": "pergunta",
+     "pergunta": "O QR code do seu cartão <i>ainda funciona?</i>",
+     "opcoes": [
+      "Funciona",
+      "Nunca testei"
+     ]
+    }
+   ]
   },
   {
    "data": "2027-01-16",
@@ -1091,7 +1255,19 @@
     }
    },
    "legenda": "O que muda no dia a dia quando o seu negócio tem site? 👉 Arraste.\n\nSe quiser ver como ficaria o do seu negócio, me chame no WhatsApp. Eu monto a prévia da página inicial sem custo.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
-   "hashtags": "#sitesprofissionais #pequenosnegocios #empreendedorismo"
+   "hashtags": "#sitesprofissionais #pequenosnegocios #empreendedorismo",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "O que muda quando o seu negócio <i>tem site</i>"
+    },
+    {
+     "modelo": "dica",
+     "titulo": "Responda antes de <i>perguntarem</i>",
+     "texto": "Coloque no site horário, endereço e formas de pagamento. Assim o cliente encontra a resposta sem precisar perguntar.",
+     "icone": "msg"
+    }
+   ]
   },
   {
    "data": "2027-01-17",
@@ -1107,7 +1283,19 @@
     "tam_titulo": 88
    },
    "legenda": "Na ELVANO, quem conversa com você no WhatsApp é quem faz o seu site. 🤝\n\nSem intermediários e sem surpresa: escopo, prazo e revisões combinados por escrito antes de começar.\n\nGuilherme, ELVANO\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
-   "hashtags": "#sitesprofissionais"
+   "hashtags": "#sitesprofissionais",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Do primeiro WhatsApp ao site no ar, <i>quem te atende sou eu</i>"
+    },
+    {
+     "modelo": "cta",
+     "titulo": "Vamos começar <i>pelo seu?</i>",
+     "texto": "Do primeiro WhatsApp ao site no ar, você fala direto comigo. A prévia da página inicial é sem custo.",
+     "palavra": "PRÉVIA"
+    }
+   ]
   }
  ],
  "reserva": [
