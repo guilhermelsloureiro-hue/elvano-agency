@@ -29,7 +29,8 @@ U.palavras(document.getElementById('gancho'), D.gancho);
 document.getElementById('nome').textContent = D.nome_segmento;
 document.getElementById('f').src = '/exemplos/' + D.segmento + '/index.html';
 document.getElementById('cta').innerHTML = CTA_HTML(D);
-const G = 3.4, S = 9.6, END = G + S + 3.8;
+const T = window.DADOS.tempos || {};  // com narração, as partes seguem o áudio
+const G = T.G ?? 3.4, S = T.S ?? 9.6, END = G + S + (T.C ?? 3.8);
 window.END = END;
 window.setT = function (t) {
   document.getElementById('c1').style.opacity = U.fade(t, -1, G, .4);

@@ -12,7 +12,28 @@
     "segmento": "pizzaria",
     "nome_segmento": "Pizzaria",
     "eyebrow": "Pizzarias e restaurantes",
-    "gancho": "Como seria o site da *sua pizzaria?*"
+    "gancho": "Como seria o site da *sua pizzaria?*",
+    "narracao": [
+     {
+      "parte": "G",
+      "texto": "Como seria o site da sua pizzaria?"
+     },
+     {
+      "parte": "S",
+      "texto": "Cardápio com preços, pedido direto pelo WhatsApp, área de entrega, horário e mapa.",
+      "em": 0.4
+     },
+     {
+      "parte": "S",
+      "texto": "Tudo em uma página que abre rápido no celular.",
+      "em": 0.4
+     },
+     {
+      "parte": "C",
+      "texto": "Quer ver como ficaria a sua? Peça a prévia, sem custo, pelo link da bio.",
+      "em": 0.4
+     }
+    ]
    },
    "legenda": "Como seria o site da sua pizzaria? 🍕\n\nCardápio com preços, pedido direto pelo WhatsApp, área de delivery, horários e mapa. Tudo em uma página que abre rápido no celular.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/pizzaria\n\nQuer ver como ficaria o da sua? Eu monto a prévia da página inicial e te mando no WhatsApp, sem custo. Link na bio.",
    "hashtags": "#pizzaria #delivery #restaurante",

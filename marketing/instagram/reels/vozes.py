@@ -92,6 +92,7 @@ PARTES = {
     'pov': [('G', 3.6), ('B', 7.0), ('S', 5.2), ('C', 3.8)],
     'bastidores': [('G', 3.4), ('P0', 2.4), ('P1', 2.4), ('P2', 2.4), ('P3', 2.4), ('R', 2.6), ('C', 3.8)],
     'antes_depois': [('G', 3.0), ('A', 3.8), ('B', 4.6), ('C', 3.8)],
+    'site': [('G', 3.4), ('S', 9.6), ('C', 3.8)],
 }
 LISTAS = {'bastidores': {'PS': ['P0', 'P1', 'P2', 'P3']}}  # partes que o modelo recebe como lista
 VELOCIDADE = 1.1  # a narração toca um pouco mais rápida, no ritmo de Reels
