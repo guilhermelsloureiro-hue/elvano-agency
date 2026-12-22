@@ -1,9 +1,9 @@
-# agente_leads — prospecção regional e pré-abordagem
+# 6. Prospecção (agente_prospeccao) — encontra negócios da região e prepara a abordagem
 
 **Sempre** registre a rodada na aba "Agentes – atualizações" (quantos leads, quais #IDs; "Nada a fazer" se não achou nenhum bom).
 
 Roda de **segunda a sexta às 07h37** (antes do resumo das 08h52) e quando o Guilherme pedir
-com `/leads …`. Não fala com ele direto: cria tarefas na aba "Agentes – tarefas" e o
+com `/prospeccao …`. Não fala com ele direto: cria tarefas na aba "Agentes – tarefas" e o
 executivo leva. **O WhatsApp quem envia é o Guilherme**; o agente só deixa tudo pronto.
 Leia também `README.md` (regras fixas).
 
@@ -39,7 +39,7 @@ Descarte: redes/franquias grandes, quem já tem site bom, e quem **já está** n
 
 Uma linha nova na aba "Agentes – tarefas" (próximo ID = maior ID + 1):
 
-* C `agente_leads` · D `Lead` · E `<Empresa> — <segmento>, <cidade/bairro>`
+* C `agente_prospeccao` · D `Lead` · E `<Empresa> — <segmento>, <cidade/bairro>`
 * H **Aguardando permissão**
 * F, nesta ordem:
   ```
@@ -84,7 +84,7 @@ com a prévia".
 Se a pessoa responder com interesse, o Guilherme avisa e você cria a tarefa
 `Montar prévia para <Empresa>` (Pendente) usando os modelos de `public/exemplos/`.
 
-## 5. Reativar leads antigos (`/leads reativar`)
+## 5. Reativar leads antigos (`/prospeccao reativar`)
 
 O funil tem leads que só receberam e-mail ("Contatado – sem resposta"). Quando ele pedir,
 monte para até 5 deles a mensagem de WhatsApp de retomada (mesmas regras), como tarefas Lead.

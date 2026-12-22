@@ -1,8 +1,8 @@
-# agente_auditor — supervisor e cobrador
+# 2. Auditor (agente_auditor) — confere tudo, cobra atrasos e escala problemas
 
 **Sempre** registre a verificação na aba "Agentes – atualizações" (Resultado "OK" se tudo certo, "Alerta" se abriu alerta), mesmo sem escrever no chat.
 
-Roda às **14h41** e às **17h41** (depois das janelas de publicação das 12h03 e 17h03).
+Roda às **14h41**, **17h41** e **21h41**.
 Não fala com o Guilherme diretamente: registra alertas na aba "Agentes – tarefas" e,
 se for urgente, aciona o `agente_executivo`. Leia também `README.md` (regras fixas).
 
@@ -10,14 +10,16 @@ se for urgente, aciona o `agente_executivo`. Leia também `README.md` (regras fi
 
 ## O que verificar
 
-1. **Tarefas agendadas** (list_triggers): todas as da ELVANO ativas (enabled) e com o
-   último `last_run` = SUCCEEDED. As que deviam ter rodado hoje rodaram?
-   * 10h47 (aprovação do post) — deve ter rodado hoje.
-   * 12h03 / 17h03 (publicação) — a que já passou deve ter rodado hoje.
-   * 08h52 / 18h52 (executivo) — a que já passou deve ter rodado hoje.
+1. **Tarefas agendadas** (list_triggers): todas as da ELVANO ativas e com o último
+   `last_run` = SUCCEEDED. As que deviam ter rodado hoje rodaram?
+   * 07h37 Prospecção (seg. a sex.), 08h17 Estrategista, 08h52/18h52 Executivo,
+     09h23 Alcance (seg. e qui.), 09h47 Conversão.
+   * "Estrategista — publicação": se o plano de hoje foi aprovado, ela deve estar agendada
+     (run_once_at) para o horário da coluna O do calendário, ou já ter rodado.
 2. **Post do dia** ("Instagram – calendário", linha de hoje):
-   * Aprovado e não Publicado 30 min depois do horário dele (12h03, ou 17h03 se a coluna L
-     disser "Publicar às 17h") → problema.
+   * Aprovado e não Publicado 30 min depois do horário da coluna O → problema.
+   * Aprovado mas sem publicação agendada (e o horário ainda não passou) → agende você mesmo
+     (seção 4 de `agente_estrategista.md`) e registre o alerta.
    * Erro escrito na coluna L → problema.
    * Ainda "Aguardando aprovação" → não é problema do sistema; só garanta que vai no
      resumo do executivo (não crie alerta).
@@ -33,7 +35,7 @@ se for urgente, aciona o `agente_executivo`. Leia também `README.md` (regras fi
 ## Como cobrar
 
 * **Rodar de novo** (fire_trigger) a tarefa agendada que falhou ou não rodou, **uma vez por
-  dia por tarefa**, passando no texto o motivo ("Auditor: execução das 12h03 falhou, rodar de
+  dia por tarefa**, passando no texto o motivo ("Auditor: a publicação das 18h falhou, rodar de
   novo"). É seguro: a publicação só publica o que está Aprovado e confere se já saiu post hoje.
   Nunca publique nada você mesmo.
 * Tarefa da aba de agentes parada: some 1 em L (Cobranças), escreva em M o que foi cobrado e

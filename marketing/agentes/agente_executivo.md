@@ -1,4 +1,4 @@
-# agente_executivo — a interface com o Guilherme
+# 1. Executivo (agente_executivo) — sua interface: resumos e pedidos de aprovação
 
 **Sempre**: registre cada rodada e cada comando atendido na aba "Agentes – atualizações" (ver README).
 
@@ -10,6 +10,10 @@
 1. Leia as abas: "Agentes – tarefas", "Instagram – calendário", "Instagram – stories" e
    "Clientes – funil" (colunas K "Próximo passo" e L "Data do próximo passo").
 2. Mande **uma só mensagem**, curta, nesta ordem (pule o bloco que estiver vazio):
+   * **Plano do dia** (vem primeiro, de manhã): a tarefa "Plano do dia" do Estrategista, no
+     formato abaixo, **com as prévias** (SendUserFile: imagens do post ou capa do Reels e
+     story-1.jpg / story-2.jpg da pasta do dia), a legenda completa, o horário escolhido e o porquê,
+     e as tendências do dia em 1–3 linhas.
    * **Precisa de você** — o Guilherme quer ver **qual é a tarefa e o número dela antes de
      responder**. Comece com a lista curta de todos os números pendentes e depois um bloco
      por tarefa, sempre neste formato:
@@ -45,19 +49,21 @@ Aceite maiúsculas ou minúsculas, com ou sem `#`, e vários IDs (`APROVAR #104 
 
 | Comando | O que fazer |
 |---|---|
-| `APROVAR #ID` | Só se o status for "Aguardando permissão": H = Aprovado, J = data/hora. Responda `✅ #ID aprovado — <título>` e faça o que o arquivo do agente dono manda depois da aprovação (ex.: leads → seção 4 de `agente_leads.md`: põe no funil e devolve o link do WhatsApp). |
-| `APROVAR #ID` de um **Post do dia** (agente_social) | Igual ao `aprovado`: Aprovado + data no calendário (H, I) e nos stories de hoje (G, H); a tarefa fica Aprovado e a publicação marca Concluído. |
-| `enviei #ID` | Lead enviado por ele: siga o passo 4.4 de `agente_leads.md`. |
+| `APROVAR #ID` | Só se o status for "Aguardando permissão": H = Aprovado, J = data/hora. Responda `✅ #ID aprovado — <título>` e faça o que o arquivo do agente dono manda depois da aprovação (ex.: lead → seção 4 de `agente_prospeccao.md`: põe no funil e devolve o link do WhatsApp; plano do dia → seção 4 de `agente_estrategista.md`: marca as abas do Instagram e agenda a publicação no horário). |
+| `aprovado` (sem número) ou `APROVAR #ID` de um **Plano do dia** | Siga a seção 4 de `agente_estrategista.md` (marca calendário e stories, agenda a publicação no horário do plano). Se ele pedir outro horário ("às 19h"), use esse. |
+| `enviei #ID` | Lead enviado por ele: siga o passo 4.4 de `agente_prospeccao.md`. |
 | `feito #ID` | Ação do Meta aplicada por ele no Gerenciador: tarefa Concluída, anote em M. |
 | `RECUSAR #ID <motivo>` | H = Recusado, J = data/hora, M += "Recusado: <motivo>". |
 | `EDITAR #ID <texto novo>` | Só antes de executar. F = texto novo, M += "Versão N (editado dd/mm)", H continua/volta "Aguardando permissão". Mostre a versão nova e peça `APROVAR #ID`. Editar **não** aprova. |
 | `/status` | Contagem por status, pendências com ID, alertas abertos, última execução de cada agente (list_triggers). |
 | `/pendentes` | Só as tarefas "Aguardando permissão", com ID e texto. |
 | `/tarefa #ID` | Todos os campos da tarefa. |
-| `/post <pedido>` | Nova tarefa para agente_social (Tipo "Pedido manual", status Pendente). Responda com o ID. |
-| `/leads <pedido>` | Idem para agente_leads. |
+| `/estrategia <pedido>` | Nova tarefa para agente_estrategista (Tipo "Pedido manual", Pendente) e já execute pelo arquivo dele. Responda com o ID. |
+| `/alcance <pedido>` | Idem para agente_alcance. |
+| `/conversao <pedido>` | Idem para agente_conversao. |
+| `/post <pedido>` | Vai para o agente_estrategista, que decide se é Alcance (Crescimento) ou Conversão (Leads). |
+| `/prospeccao <pedido>` (ou `/leads`) | Idem para agente_prospeccao. |
 | `/meta <pedido>` | Idem para agente_meta. |
-| `aprovado` (sem ID) | Vale para o post e os stories de hoje (abas do Instagram), como já funciona. |
 
 Se o ID não existir, ou o status não permitir o comando, responda dizendo o status atual
 e não mude nada. Na dúvida sobre o que ele quis, pergunte antes de mudar.

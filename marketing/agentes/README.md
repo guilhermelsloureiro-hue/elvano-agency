@@ -1,6 +1,6 @@
 # Agentes da ELVANO
 
-Cinco agentes, cada um com uma função. **A planilha "ELVANO – Prospecção"**
+Sete agentes, cada um com nome e função (lista completa também na aba **"Agentes – equipe"**). **A planilha "ELVANO – Prospecção"**
 (ID `1v5vVLIykHbH2Q8h2xlnT5QOqACMfnj5zu8u69PEK-XY`) **é o único lugar de controle**:
 nenhum agente cria outra planilha, documento ou controle paralelo. Duas abas são dos agentes:
 
@@ -14,13 +14,19 @@ O Guilherme fala com os agentes **por este chat do Claude Code** (é aqui que ch
 resumos e os pedidos de permissão). O WhatsApp continua manual: os agentes preparam as
 mensagens com link pronto e **ele mesmo envia**.
 
-| Agente | Função | Quando roda | Situação |
+| Agente | Código | O que faz | Quando roda |
 |---|---|---|---|
-| `agente_executivo` | Único que fala com o Guilherme: resumos, pedidos de permissão com ID, lê APROVAR / RECUSAR / EDITAR | 08h52 e 18h52 + sempre que ele escrever | Ativo |
-| `agente_auditor` | Confere se tudo rodou, cobra quem atrasou, roda de novo o que falhou, escala alertas | 14h41 e 17h41 | Ativo |
-| `agente_social` | Posts e stories do Instagram: geração, aprovação, publicação, ideias novas | 10h47 (aprovação), 12h03 e 17h03 (publicação) | Ativo (rotina do Instagram) |
-| `agente_leads` | Busca negócios da região, qualifica, monta a mensagem de WhatsApp (link pronto) + roteiro de ligação; o Guilherme envia | seg. a sex. 07h37 + `/leads` | Ativo |
-| `agente_meta` | Analisa os números do Meta Ads que o Guilherme mandar, sugere ações e planeja campanhas; nunca mexe no Gerenciador | quando pedir (`/meta`) + lembrete às segundas | Ativo |
+| **1. Executivo** | `agente_executivo` | Interface com o Guilherme: resumos, pedidos de aprovação com número, lê APROVAR / RECUSAR / EDITAR | 08h52 e 18h52 + sempre que ele escrever |
+| **2. Auditor** | `agente_auditor` | Confere se tudo rodou e saiu no horário, cobra quem atrasou, roda de novo o que falhou, escala alertas | 14h41, 17h41 e 21h41 |
+| **3. Estrategista** | `agente_estrategista` | Pesquisa o que está bombando, verifica os posts, equilibra Crescimento x Leads, escolhe dia e hora, orienta Alcance e Conversão, entrega o plano do dia e publica no horário aprovado | 08h17 + publicação no horário aprovado |
+| **4. Alcance** | `agente_alcance` | Cria posts de crescimento e reconhecimento da marca | seg. e qui. 09h23 |
+| **5. Conversão** | `agente_conversao` | Cria posts que trazem leads e prepara respostas a comentários com palavra-chave | todo dia 09h47 (conteúdo seg. e qui.) |
+| **6. Prospecção** | `agente_prospeccao` | Encontra negócios da região e prepara a abordagem por WhatsApp (o Guilherme envia) | seg. a sex. 07h37 |
+| **7. Meta Ads** | `agente_meta` | Analisa e planeja campanhas do Meta Ads, sem mexer no Gerenciador (começa 20/01) | sob pedido + 12/01 |
+
+Ordem de um dia: 07h37 Prospecção → 08h17 Estrategista (plano do dia) → 08h52 Executivo
+(resumo + pedidos com número) → 09h23 Alcance / 09h47 Conversão → publicação no horário
+aprovado → 14h41 / 17h41 / 21h41 Auditor → 18h52 Executivo.
 
 Instruções de cada agente: `agente_<nome>.md` nesta pasta. As tarefas agendadas leem
 esses arquivos a cada execução, então mudar o arquivo muda o comportamento do agente.
@@ -31,8 +37,8 @@ esses arquivos a cada execução, então mudar o arquivo muda o comportamento do
 |---|---|
 | A ID | Número sequencial a partir de 100 (próximo = maior ID + 1) |
 | B Criada em | dd/mm/aaaa hh:mm (horário de Brasília) |
-| C Agente | agente_social, agente_leads, agente_meta, agente_auditor, agente_executivo |
-| D Tipo | Ex.: Post, Lead, Campanha, Ajuste, Pedido manual, **Alerta** |
+| C Agente | agente_executivo, agente_auditor, agente_estrategista, agente_alcance, agente_conversao, agente_prospeccao, agente_meta |
+| D Tipo | Ex.: Plano do dia, Post novo, Ajuste de post, Resposta a comentário, Lead, Campanha, Pedido manual, **Alerta** |
 | E Título | Uma linha |
 | F Detalhe / o que precisa de você | O texto que será aprovado (mensagem, legenda, plano) ou a pergunta |
 | G Prévia / link | Link da prévia, da imagem ou do WhatsApp com texto pronto |
@@ -68,8 +74,9 @@ Pendente ──► Em execução ──► Concluído
 * Toda ação **externa ou crítica** (publicar, mandar mensagem a um lead, mexer em anúncio,
   gastar créditos) nasce como **Aguardando permissão**. Nada pula essa etapa.
 * Trabalho interno (pesquisar, gerar rascunho, montar relatório) pode nascer **Pendente**.
-* Os posts e stories diários continuam nas abas "Instagram – calendário" e
-  "Instagram – stories" (mesma regra: só saem com Aprovado).
+* Os posts e stories diários ficam nas abas "Instagram – calendário" (com as colunas
+  N **Objetivo** = Crescimento/Leads e O **Horário**) e "Instagram – stories"; só saem com
+  Aprovado. As tendências e orientações do Estrategista ficam na aba "Instagram – estratégia".
 
 ## Regras fixas do Guilherme (valem para todos os agentes)
 
