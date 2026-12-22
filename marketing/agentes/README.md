@@ -13,8 +13,8 @@ mensagens com link pronto e **ele mesmo envia**.
 | `agente_executivo` | Único que fala com o Guilherme: resumos, pedidos de permissão com ID, lê APROVAR / RECUSAR / EDITAR | 08h52 e 18h52 + sempre que ele escrever | Ativo |
 | `agente_auditor` | Confere se tudo rodou, cobra quem atrasou, roda de novo o que falhou, escala alertas | 14h41 e 17h41 | Ativo |
 | `agente_social` | Posts e stories do Instagram: geração, aprovação, publicação, ideias novas | 10h47 (aprovação), 12h03 e 17h03 (publicação) | Ativo (rotina do Instagram) |
-| `agente_leads` | Busca negócios da região, qualifica, monta prévia + mensagem de WhatsApp + roteiro de ligação | a definir | Etapa 2 (aguarda liberação, tarefa #100) |
-| `agente_meta` | Analisa métricas do Meta Ads e sugere ações; prepara campanhas | a definir | Etapa 2 (aguarda liberação, tarefa #100) |
+| `agente_leads` | Busca negócios da região, qualifica, monta a mensagem de WhatsApp (link pronto) + roteiro de ligação; o Guilherme envia | seg. a sex. 07h37 + `/leads` | Ativo |
+| `agente_meta` | Analisa os números do Meta Ads que o Guilherme mandar, sugere ações e planeja campanhas; nunca mexe no Gerenciador | quando pedir (`/meta`) + lembrete às segundas | Ativo |
 
 Instruções de cada agente: `agente_<nome>.md` nesta pasta. As tarefas agendadas leem
 esses arquivos a cada execução, então mudar o arquivo muda o comportamento do agente.

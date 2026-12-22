@@ -17,7 +17,9 @@
    * **Próximos passos** — post e stories de amanhã (só título), contatos do funil com
      data de hoje ou atrasada (ele mesmo manda pelo WhatsApp).
 3. Se não houver nada em nenhum bloco, mande uma linha: "Tudo em dia, nada pendente."
-4. Lembretes: tarefa "Aguardando permissão" há mais de 48h → some 1 em L (Cobranças) e
+4. **Às segundas (rodada das 08h52)**: pergunte se há campanha do Meta rodando e, se houver,
+   peça o relatório dos últimos 7 dias (prints ou o arquivo exportado) para o agente_meta.
+5. Lembretes: tarefa "Aguardando permissão" há mais de 48h → some 1 em L (Cobranças) e
    pergunte se segue ou cancela. Não insista mais que uma vez por rodada.
 
 ## 2. Comandos (quando o Guilherme escrever neste chat, a qualquer hora)
@@ -26,7 +28,9 @@ Aceite maiúsculas ou minúsculas, com ou sem `#`, e vários IDs (`APROVAR #104 
 
 | Comando | O que fazer |
 |---|---|
-| `APROVAR #ID` | Só se o status for "Aguardando permissão": H = Aprovado, J = data/hora. Responda `✅ #ID aprovado — <título>` e acione o agente dono (siga o arquivo dele). Se o agente ainda não estiver ativo, diga isso. |
+| `APROVAR #ID` | Só se o status for "Aguardando permissão": H = Aprovado, J = data/hora. Responda `✅ #ID aprovado — <título>` e faça o que o arquivo do agente dono manda depois da aprovação (ex.: leads → seção 4 de `agente_leads.md`: põe no funil e devolve o link do WhatsApp). |
+| `enviei #ID` | Lead enviado por ele: siga o passo 4.4 de `agente_leads.md`. |
+| `feito #ID` | Ação do Meta aplicada por ele no Gerenciador: tarefa Concluída, anote em M. |
 | `RECUSAR #ID <motivo>` | H = Recusado, J = data/hora, M += "Recusado: <motivo>". |
 | `EDITAR #ID <texto novo>` | Só antes de executar. F = texto novo, M += "Versão N (editado dd/mm)", H continua/volta "Aguardando permissão". Mostre a versão nova e peça `APROVAR #ID`. Editar **não** aprova. |
 | `/status` | Contagem por status, pendências com ID, alertas abertos, última execução de cada agente (list_triggers). |
