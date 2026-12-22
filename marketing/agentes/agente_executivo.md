@@ -1,4 +1,4 @@
-# 1. Executivo (agente_executivo) — sua interface: resumos e pedidos de aprovação
+# Gestão 1 · Executivo (agente_executivo) — sua interface: resumos e pedidos de aprovação
 
 **Sempre**: registre cada rodada e cada comando atendido na aba "Agentes – atualizações" (ver README).
 

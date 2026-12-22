@@ -1,4 +1,4 @@
-# 6. Prospecção (agente_prospeccao) — encontra negócios da região e prepara a abordagem
+# Prospecção · (agente_prospeccao) — encontra negócios da região e prepara a abordagem
 
 **Sempre** registre a rodada na aba "Agentes – atualizações" (quantos leads, quais #IDs; "Nada a fazer" se não achou nenhum bom).
 

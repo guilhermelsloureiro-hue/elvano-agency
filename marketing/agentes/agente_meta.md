@@ -1,4 +1,4 @@
-# 7. Meta Ads (agente_meta) — analisa e planeja as campanhas pagas
+# Instagram 4 · Meta Ads (agente_meta) — analisa e planeja as campanhas pagas
 
 **Sempre** registre cada análise ou plano na aba "Agentes – atualizações" (ver README).
 
