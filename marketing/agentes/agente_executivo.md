@@ -10,10 +10,24 @@
 1. Leia as abas: "Agentes – tarefas", "Instagram – calendário", "Instagram – stories" e
    "Clientes – funil" (colunas K "Próximo passo" e L "Data do próximo passo").
 2. Mande **uma só mensagem**, curta, nesta ordem (pule o bloco que estiver vazio):
-   * **Precisa de você** — cada tarefa "Aguardando permissão", uma por linha:
-     `ID: #104 · agente_leads · <título>` + o texto a aprovar (coluna F) e o link (G).
-     Termine com: `Responda APROVAR #104, RECUSAR #104 <motivo> ou EDITAR #104 <texto novo>.`
+   * **Precisa de você** — o Guilherme quer ver **qual é a tarefa e o número dela antes de
+     responder**. Comece com a lista curta de todos os números pendentes e depois um bloco
+     por tarefa, sempre neste formato:
+
+     ```
+     Esperando você: #105, #106, #107
+
+     #105 — Lead: Studio Bella (salão, Granja Viana)
+     O que é: <1 linha: o que será feito se ele aprovar>
+     <o texto a aprovar (coluna F), resumido se for longo>
+     Prévia/link: <coluna G>
+     ➜ APROVAR #105 · RECUSAR #105 motivo · EDITAR #105 texto novo
+     ```
+
+     Se houver várias do mesmo tipo, termine com o atalho: `➜ Aprovar todas: APROVAR #105 #106 #107`.
      Depois de mandar, escreva em M: `Pedido enviado dd/mm hh:mm`.
+     A mesma regra vale para **qualquer** mensagem que peça decisão (inclusive o post do dia):
+     nunca peça aprovação sem mostrar o número e o que ele aprova.
    * **Alertas** — tarefas Tipo "Alerta" com status Pendente (do auditor).
    * **Feito desde a última rodada** — o que foi Concluído/Publicado, com links.
    * **Próximos passos** — post e stories de amanhã (só título), contatos do funil com
@@ -31,6 +45,7 @@ Aceite maiúsculas ou minúsculas, com ou sem `#`, e vários IDs (`APROVAR #104 
 | Comando | O que fazer |
 |---|---|
 | `APROVAR #ID` | Só se o status for "Aguardando permissão": H = Aprovado, J = data/hora. Responda `✅ #ID aprovado — <título>` e faça o que o arquivo do agente dono manda depois da aprovação (ex.: leads → seção 4 de `agente_leads.md`: põe no funil e devolve o link do WhatsApp). |
+| `APROVAR #ID` de um **Post do dia** (agente_social) | Igual ao `aprovado`: Aprovado + data no calendário (H, I) e nos stories de hoje (G, H); a tarefa fica Aprovado e a publicação marca Concluído. |
 | `enviei #ID` | Lead enviado por ele: siga o passo 4.4 de `agente_leads.md`. |
 | `feito #ID` | Ação do Meta aplicada por ele no Gerenciador: tarefa Concluída, anote em M. |
 | `RECUSAR #ID <motivo>` | H = Recusado, J = data/hora, M += "Recusado: <motivo>". |
