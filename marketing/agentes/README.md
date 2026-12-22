@@ -18,23 +18,26 @@ mensagens com link pronto e **ele mesmo envia**.
 
 | Agente | Código | O que faz | Quando roda |
 |---|---|---|---|
-| **Instagram 1 · Estrategista** | `agente_estrategista` | Pesquisa o que está bombando, verifica os posts, equilibra Crescimento x Leads, escolhe dia e hora, orienta o 2 e o 3, entrega o plano do dia e publica no horário aprovado | 08h17 + publicação no horário aprovado |
-| **Instagram 2 · Alcance** | `agente_alcance` | Posts de crescimento e reconhecimento da marca | seg. e qui. 09h23 |
-| **Instagram 3 · Conversão** | `agente_conversao` | Posts que trazem leads + respostas a comentários com palavra-chave | todo dia 09h47 (conteúdo seg. e qui.) |
-| **Instagram 4 · Meta Ads** | `agente_meta` | Parte paga: analisa e planeja as campanhas, sem mexer no Gerenciador (começa 20/01) | sob pedido + 12/01 |
+| **Helena** — Instagram 1 · Estrategista | `agente_estrategista` | Pesquisa o que está bombando, verifica os posts, equilibra Crescimento x Leads, escolhe dia e hora, orienta o 2 e o 3, entrega o plano do dia e publica no horário aprovado | 08h17 + publicação no horário aprovado |
+| **Lucas** — Instagram 2 · Alcance | `agente_alcance` | Posts de crescimento e reconhecimento da marca | seg. e qui. 09h23 |
+| **Marina** — Instagram 3 · Conversão | `agente_conversao` | Posts que trazem leads + respostas a comentários com palavra-chave | todo dia 09h47 (conteúdo seg. e qui.) |
+| **Rafael** — Instagram 4 · Meta Ads | `agente_meta` | Parte paga: analisa e planeja as campanhas, sem mexer no Gerenciador (começa 20/01) | sob pedido + 12/01 |
 
 **Prospecção — 1 agente**
 
 | Agente | Código | O que faz | Quando roda |
 |---|---|---|---|
-| **Prospecção · Leads da região** | `agente_prospeccao` | Encontra negócios da região e prepara a abordagem por WhatsApp (o Guilherme envia) | seg. a sex. 07h37 |
+| **Bruno** — Prospecção · Leads da região | `agente_prospeccao` | Encontra negócios da região e prepara a abordagem por WhatsApp (o Guilherme envia) | seg. a sex. 07h37 |
 
 **Gestão — 2 agentes** (cuidam de todos os outros)
 
 | Agente | Código | O que faz | Quando roda |
 |---|---|---|---|
-| **Gestão 1 · Executivo** | `agente_executivo` | Interface com o Guilherme: resumos, pedidos de aprovação com número, lê APROVAR / RECUSAR / EDITAR | 08h52 e 18h52 + sempre que ele escrever |
-| **Gestão 2 · Auditor** | `agente_auditor` | Confere se tudo rodou e saiu no horário, cobra atrasos, roda de novo o que falhou, escala alertas | 14h41, 17h41 e 21h41 |
+| **Sofia** — Gestão 1 · Executivo | `agente_executivo` | Interface com o Guilherme: resumos, pedidos de aprovação com número, lê APROVAR / RECUSAR / EDITAR | 08h52 e 18h52 + sempre que ele escrever |
+| **Otávio** — Gestão 2 · Auditor | `agente_auditor` | Confere se tudo rodou e saiu no horário, cobra atrasos, roda de novo o que falhou, escala alertas | 14h41, 17h41 e 21h41 |
+
+Nas mensagens ao Guilherme, cada agente aparece pelo nome humano e a função
+(ex.: "Helena (Estrategista) preparou o plano de hoje"); nas abas, use o código.
 
 Ordem de um dia: 07h37 Prospecção → 08h17 Estrategista (plano do dia) → 08h52 Executivo
 (resumo + pedidos com número) → 09h23 Alcance / 09h47 Conversão → publicação no horário

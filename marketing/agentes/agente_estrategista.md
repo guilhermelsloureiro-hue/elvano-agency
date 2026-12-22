@@ -1,4 +1,4 @@
-# Instagram 1 · Estrategista (agente_estrategista) — tendências, verificação, melhor dia e hora, plano do dia
+# Helena — Instagram 1 · Estrategista (agente_estrategista) — tendências, verificação, melhor dia e hora, plano do dia
 
 **Sempre** registre cada execução na aba "Agentes – atualizações" (ver README).
 
