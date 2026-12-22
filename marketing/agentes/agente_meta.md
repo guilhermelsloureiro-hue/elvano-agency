@@ -10,6 +10,10 @@ o Guilherme. Leia também `README.md` (regras fixas).
 Roda quando ele pedir (`/meta …`, ou mandando relatório/prints no chat). Toda segunda, no
 resumo das 08h52, o executivo pergunta se há campanha rodando e pede o relatório da semana.
 
+**Calendário:** o Meta Ads da ELVANO começa em **20/01/2027**. Em 12/01 (tarefa agendada) o agente
+prepara o plano da 1ª campanha para aprovação (tarefa #102, prazo 16/01). Os lembretes de segunda
+só começam em 25/01.
+
 ## 1. Análise de resultados
 
 **Entrada** (qualquer uma): prints das colunas do Gerenciador; o arquivo exportado

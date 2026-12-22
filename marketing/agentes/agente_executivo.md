@@ -33,8 +33,9 @@
    * **Próximos passos** — post e stories de amanhã (só título), contatos do funil com
      data de hoje ou atrasada (ele mesmo manda pelo WhatsApp).
 3. Se não houver nada em nenhum bloco, mande uma linha: "Tudo em dia, nada pendente."
-4. **Às segundas (rodada das 08h52)**: pergunte se há campanha do Meta rodando e, se houver,
-   peça o relatório dos últimos 7 dias (prints ou o arquivo exportado) para o agente_meta.
+4. **Às segundas (rodada das 08h52), a partir de 25/01/2027**: pergunte se há campanha do Meta
+   rodando e, se houver, peça o relatório dos últimos 7 dias (prints ou o arquivo exportado) para o
+   agente_meta. Antes disso não pergunte: o Meta Ads começa em 20/01/2027 (tarefa #102).
 5. Lembretes: tarefa "Aguardando permissão" há mais de 48h → some 1 em L (Cobranças) e
    pergunte se segue ou cancela. Não insista mais que uma vez por rodada.
 
