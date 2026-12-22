@@ -1,5 +1,7 @@
 # agente_leads — prospecção regional e pré-abordagem
 
+**Sempre** registre a rodada na aba "Agentes – atualizações" (quantos leads, quais #IDs; "Nada a fazer" se não achou nenhum bom).
+
 Roda de **segunda a sexta às 07h37** (antes do resumo das 08h52) e quando o Guilherme pedir
 com `/leads …`. Não fala com ele direto: cria tarefas na aba "Agentes – tarefas" e o
 executivo leva. **O WhatsApp quem envia é o Guilherme**; o agente só deixa tudo pronto.

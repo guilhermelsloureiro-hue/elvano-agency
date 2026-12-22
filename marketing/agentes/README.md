@@ -1,8 +1,14 @@
 # Agentes da ELVANO
 
-Cinco agentes, cada um com uma função. Todos registram o trabalho na mesma planilha
-**"ELVANO – Prospecção"** (ID `1v5vVLIykHbH2Q8h2xlnT5QOqACMfnj5zu8u69PEK-XY`), aba **"Agentes – tarefas"**.
-Essa aba é o "banco de estado": cada tarefa tem um ID (#100, #101…) e um status.
+Cinco agentes, cada um com uma função. **A planilha "ELVANO – Prospecção"**
+(ID `1v5vVLIykHbH2Q8h2xlnT5QOqACMfnj5zu8u69PEK-XY`) **é o único lugar de controle**:
+nenhum agente cria outra planilha, documento ou controle paralelo. Duas abas são dos agentes:
+
+* **"Agentes – tarefas"** — o "banco de estado": cada tarefa tem um ID (#100, #101…) e um status.
+* **"Agentes – atualizações"** — o diário: **toda execução de todo agente registra uma linha**,
+  mesmo quando não houve nada a fazer (ver "Registro obrigatório" abaixo).
+
+O "Painel" mostra os contadores, a última atualização de cada agente e o guia de comandos.
 
 O Guilherme fala com os agentes **por este chat do Claude Code** (é aqui que chegam os
 resumos e os pedidos de permissão). O WhatsApp continua manual: os agentes preparam as
@@ -37,6 +43,17 @@ esses arquivos a cada execução, então mudar o arquivo muda o comportamento do
 | L Cobranças | Quantas vezes o auditor cobrou |
 | M Observações | Histórico curto: "Pedido enviado 22/12 18:52", erros, motivo da recusa, versões |
 
+## Registro obrigatório (todos os agentes, toda execução)
+
+Ao terminar, acrescente **uma linha** na aba "Agentes – atualizações" (depois da última preenchida):
+
+| A Data e hora | B Agente | C O que fez | D Resultado | E Tarefas (#ID) | F Detalhe / links |
+|---|---|---|---|---|---|
+| dd/mm/aaaa hh:mm (Brasília) | agente_… | 1–2 frases | OK · Nada a fazer · Precisa de você · Alerta · Falhou | #IDs envolvidos | links, erros |
+
+Vale também quando o Guilherme dá um comando no chat (APROVAR, EDITAR, /leads…): registre
+o que foi feito. Se a execução falhar no meio, registre "Falhou" com o erro.
+
 ### Caminho de uma tarefa
 
 ```
@@ -60,7 +77,7 @@ Pendente ──► Em execução ──► Concluído
 2. No máximo **um post no feed por dia**; os 2 stories do dia só depois do post.
 3. A ELVANO não usa Google Ads. **Nunca criar, ativar, aprovar ou impulsionar anúncios**
    (Meta ou Google) sem ele saber e mandar. Meta Ads é com ele; os agentes dão suporte.
-4. Tudo registrado na planilha; ele acompanha por lá e por este chat.
+4. Tudo registrado **nesta planilha** (tarefas + atualizações); ele acompanha por lá e por este chat.
 5. Nada de e-mail de prospecção. WhatsApp é enviado por ele mesmo.
 6. Conteúdo: nunca citar preços da ELVANO; nada de números, avaliações ou promessas
    inventadas; marcas de demonstração são "modelo de site"/"projeto conceito", nunca

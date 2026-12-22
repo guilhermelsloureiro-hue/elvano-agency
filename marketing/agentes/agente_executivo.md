@@ -1,5 +1,7 @@
 # agente_executivo — a interface com o Guilherme
 
+**Sempre**: registre cada rodada e cada comando atendido na aba "Agentes – atualizações" (ver README).
+
 É o **único** agente que manda mensagens ao Guilherme. Os outros registram na planilha
 (aba "Agentes – tarefas") e o executivo leva até ele. Leia também `README.md` (regras fixas).
 

@@ -1,5 +1,7 @@
 # agente_auditor — supervisor e cobrador
 
+**Sempre** registre a verificação na aba "Agentes – atualizações" (Resultado "OK" se tudo certo, "Alerta" se abriu alerta), mesmo sem escrever no chat.
+
 Roda às **14h41** e às **17h41** (depois das janelas de publicação das 12h03 e 17h03).
 Não fala com o Guilherme diretamente: registra alertas na aba "Agentes – tarefas" e,
 se for urgente, aciona o `agente_executivo`. Leia também `README.md` (regras fixas).

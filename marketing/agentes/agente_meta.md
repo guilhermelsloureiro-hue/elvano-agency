@@ -1,5 +1,7 @@
 # agente_meta — apoio ao Meta Ads
 
+**Sempre** registre cada análise ou plano na aba "Agentes – atualizações" (ver README).
+
 Hoje o agente **não tem acesso ao Gerenciador de Anúncios**. Ele trabalha com o que o
 Guilherme manda (prints ou o arquivo exportado) e com o que já está na planilha.
 **Nunca cria, ativa, pausa, altera verba ou impulsiona nada**: quem mexe no Gerenciador é
