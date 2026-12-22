@@ -64,6 +64,9 @@ Aceite maiúsculas ou minúsculas, com ou sem `#`, e vários IDs (`APROVAR #104 
 | `/post <pedido>` | Vai para o agente_estrategista, que decide se é Alcance (Crescimento) ou Conversão (Leads). |
 | `/prospeccao <pedido>` (ou `/leads`) | Idem para agente_prospeccao. |
 | `/meta <pedido>` | Idem para agente_meta. |
+| `/site <pedido>` | Idem para agente_site (Tiago). `/site verificar` roda a verificação na hora. |
+| `/cliente <nome>: <pedido>` | Abre projeto de site: tarefa Pendente para agente_ideias (Júlia) e já execute `agente_ideias.md`. O projeto segue Júlia → Clara → Diego, cada etapa com aprovação. |
+| `entregue <cliente>` | Projeto do cliente: etapa "6. Entregue" na aba "Sites – projetos" e data em K. |
 
 Se o ID não existir, ou o status não permitir o comando, responda dizendo o status atual
 e não mude nada. Na dúvida sobre o que ele quis, pergunte antes de mudar.

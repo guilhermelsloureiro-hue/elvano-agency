@@ -1,6 +1,6 @@
 # Agentes da ELVANO
 
-Sete agentes em três áreas (Instagram 4, Prospecção 1, Gestão 2), cada um com nome e função (lista completa também na aba **"Agentes – equipe"**). **A planilha "ELVANO – Prospecção"**
+Onze agentes em quatro áreas (Instagram 4, Sites 4, Prospecção 1, Gestão 2), cada um com nome e função (lista completa também na aba **"Agentes – equipe"**). **A planilha "ELVANO – Prospecção"**
 (ID `1v5vVLIykHbH2Q8h2xlnT5QOqACMfnj5zu8u69PEK-XY`) **é o único lugar de controle**:
 nenhum agente cria outra planilha, documento ou controle paralelo. Duas abas são dos agentes:
 
@@ -22,6 +22,18 @@ mensagens com link pronto e **ele mesmo envia**.
 | **Lucas** — Instagram 2 · Alcance | `agente_alcance` | Posts de crescimento e reconhecimento da marca | seg. e qui. 09h23 |
 | **Marina** — Instagram 3 · Conversão | `agente_conversao` | Posts que trazem leads + respostas a comentários com palavra-chave | todo dia 09h47 (conteúdo seg. e qui.) |
 | **Rafael** — Instagram 4 · Meta Ads | `agente_meta` | Parte paga: analisa e planeja as campanhas, sem mexer no Gerenciador (começa 20/01) | sob pedido + 12/01 |
+
+**Sites — 4 agentes** (1 cuida do site da ELVANO + 3 para sites de clientes)
+
+| Agente | Código | O que faz | Quando roda |
+|---|---|---|---|
+| **Tiago** — Sites 1 · Site ELVANO | `agente_site` | Verifica o nosso site (páginas, botões, WhatsApp, celular, velocidade, Google), propõe e aplica melhorias aprovadas e entrega o .zip para o Guilherme subir | quarta 10h23 + `/site` |
+| **Júlia** — Sites 2 · Ideias | `agente_ideias` | Entende o cliente, pesquisa referências e monta o briefing | `/cliente` |
+| **Clara** — Sites 3 · Design | `agente_design` | Cria o visual (cores, fontes, layout, celular e computador) com prévia | depois do briefing aprovado |
+| **Diego** — Sites 4 · Desenvolvimento | `agente_dev` | Constrói o site funcionando (botões, WhatsApp, formulário, mapa, downloads), testa e entrega o .zip | depois do design aprovado |
+
+Projetos de clientes: aba **"Sites – projetos"** (uma linha por projeto, com a etapa) e pasta
+`projetos-clientes/<slug>/` (sem dados pessoais: o repositório é público).
 
 **Prospecção — 1 agente**
 
@@ -52,7 +64,7 @@ esses arquivos a cada execução, então mudar o arquivo muda o comportamento do
 |---|---|
 | A ID | Número sequencial a partir de 100 (próximo = maior ID + 1) |
 | B Criada em | dd/mm/aaaa hh:mm (horário de Brasília) |
-| C Agente | agente_executivo, agente_auditor, agente_estrategista, agente_alcance, agente_conversao, agente_prospeccao, agente_meta |
+| C Agente | agente_executivo, agente_auditor, agente_estrategista, agente_alcance, agente_conversao, agente_meta, agente_site, agente_ideias, agente_design, agente_dev, agente_prospeccao |
 | D Tipo | Ex.: Plano do dia, Post novo, Ajuste de post, Resposta a comentário, Lead, Campanha, Pedido manual, **Alerta** |
 | E Título | Uma linha |
 | F Detalhe / o que precisa de você | O texto que será aprovado (mensagem, legenda, plano) ou a pergunta |

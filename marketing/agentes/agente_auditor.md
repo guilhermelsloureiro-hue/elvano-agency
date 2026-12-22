@@ -13,7 +13,9 @@ se for urgente, aciona o `agente_executivo`. Leia também `README.md` (regras fi
 1. **Tarefas agendadas** (list_triggers): todas as da ELVANO ativas e com o último
    `last_run` = SUCCEEDED. As que deviam ter rodado hoje rodaram?
    * 07h37 Prospecção (seg. a sex.), 08h17 Estrategista, 08h52/18h52 Executivo,
-     09h23 Alcance (seg. e qui.), 09h47 Conversão.
+     09h23 Alcance (seg. e qui.), 09h47 Conversão, 10h23 Site ELVANO (quarta).
+   * Aba "Sites – projetos": projeto parado na mesma etapa há mais de 3 dias úteis (sem
+     esperar o Guilherme ou o cliente) → cobre o agente da etapa.
    * "Estrategista — publicação": se o plano de hoje foi aprovado, ela deve estar agendada
      (run_once_at) para o horário da coluna O do calendário, ou já ter rodado.
 2. **Post do dia** ("Instagram – calendário", linha de hoje):
