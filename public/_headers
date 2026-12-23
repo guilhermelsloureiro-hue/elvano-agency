@@ -20,5 +20,5 @@
 /exemplos/*
   Cache-Control: public, max-age=86400
 
-/.well-known/security.txt
+/security.txt
   Content-Type: text/plain; charset=utf-8

@@ -5,4 +5,5 @@
 /sobre         /index.html   200
 /contato       /index.html   200
 /privacidade   /index.html   200
+/.well-known/security.txt   /security.txt   200
 /*             /index.html   404

@@ -35,7 +35,8 @@ Abra o site publicado (Playwright/Chromium já instalado; celular 390px e comput
      `xi-api-key`, `PRIVATE KEY`, senhas), e-mails e telefones que não sejam os da ELVANO em
      `git grep` e no que entrou na semana (`git log --since="8 days ago" -p`). Achou → avise na
      hora (tarefa `Alerta`): a chave precisa ser trocada no serviço, apagar do Git não basta.
-   * `/.well-known/security.txt` responde 200 e a data `Expires` ainda está no futuro.
+   * `/.well-known/security.txt` responde 200 (arquivo em `public/security.txt` + regra no
+     `_redirects`: a Netlify ignora pastas com ponto no .zip) e a data `Expires` ainda está no futuro.
    * HTTPS: `http://` redireciona para `https://` e o certificado vale por mais de 15 dias.
 
 Problema encontrado → linha na aba **"Melhorias"** (Data, Área "Site", O que vimos, O que fazer,
