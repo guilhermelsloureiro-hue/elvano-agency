@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Phone, MessageCircle, ArrowRight, CheckCircle, AlertCircle } from 'lucide-react';
+import { Phone, MessageCircle, ArrowRight, CheckCircle, AlertCircle, Instagram } from 'lucide-react';
 import { siteConfig } from '../config/siteConfig';
 import { servicesData } from '../data/servicesData';
 
@@ -234,6 +234,16 @@ export const ContactFormSection: React.FC<ContactFormProps> = ({ initialServiceI
                 >
                   <Phone className="w-4 h-4 text-[#E3C8B2]" />
                   <span>{siteConfig.phoneDisplay}</span>
+                </a>
+
+                <a
+                  href={siteConfig.instagramUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-[#141210] hover:bg-[#1C1814] border border-[#E3C8B2]/20 text-xs font-medium text-[#F7F5F2] transition-colors"
+                >
+                  <Instagram className="w-4 h-4 text-[#E3C8B2]" />
+                  <span>Instagram {siteConfig.instagramHandle}</span>
                 </a>
               </div>
             </div>

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Phone, MessageCircle, Play, Pause, ShieldCheck } from 'lucide-react';
+import { Phone, MessageCircle, Play, Pause, ShieldCheck, Instagram } from 'lucide-react';
 import { siteConfig } from '../config/siteConfig';
 import { useAnimation } from '../context/AnimationContext';
 
@@ -79,6 +79,15 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               >
                 <MessageCircle className="w-4 h-4 text-[#E3C8B2]" />
                 <span>Conversar no WhatsApp</span>
+              </a>
+              <a
+                href={siteConfig.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 hover:text-[#E3C8B2] transition-colors"
+              >
+                <Instagram className="w-4 h-4 text-[#E3C8B2]" />
+                <span>Instagram {siteConfig.instagramHandle}</span>
               </a>
             </div>
           </div>

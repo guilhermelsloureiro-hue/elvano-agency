@@ -37,7 +37,7 @@ export default function App() {
   // Update document title dynamically per route
   useEffect(() => {
     const titles: Record<string, string> = {
-      '/': 'ELVANO Agency | Sites para negócios de Jandira, Barueri e região',
+      '/': 'ELVANO Agency | Sites para negócios de Cotia, Granja Viana, Embu das Artes e região',
       '/exemplos': 'Exemplos de sites por segmento | ELVANO Agency',
       '/servicos': 'Catálogo de Serviços | ELVANO Agency',
       '/resultados': 'Experiência | ELVANO Agency',

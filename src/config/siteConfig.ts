@@ -13,6 +13,8 @@ export const siteConfig = {
   phoneInternational: '5511912022007',
   phoneTelLink: 'tel:+5511912022007',
   whatsappBaseUrl: 'https://wa.me/5511912022007',
+  instagramHandle: '@elvano.agency',
+  instagramUrl: 'https://www.instagram.com/elvano.agency/',
 
   // Mensagem padrão institucional
   defaultWhatsAppMessage:
