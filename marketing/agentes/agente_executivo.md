@@ -14,6 +14,9 @@
      formato abaixo, **com as prévias** (SendUserFile: imagens do post ou capa do Reels e
      story-1.jpg / story-2.jpg da pasta do dia), a legenda completa, o horário escolhido e o porquê,
      e as tendências do dia em 1–3 linhas.
+   * **Ligações pendentes** (resumo da manhã): tarefas `Lead` ainda "Aguardando permissão"
+     com prazo (coluna I) vencido, junto com os leads novos do dia: nome, telefone, melhor
+     horário e o roteiro em 1 linha. O Guilherme deixa em aguardo quando vai ligar antes de aprovar.
    * **Precisa de você** — o Guilherme quer ver **qual é a tarefa e o número dela antes de
      responder**. Comece com a lista curta de todos os números pendentes e depois um bloco
      por tarefa, sempre neste formato:
