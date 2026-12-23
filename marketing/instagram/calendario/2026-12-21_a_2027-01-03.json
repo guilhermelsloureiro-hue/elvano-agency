@@ -1,7 +1,7 @@
 {
  "periodo": "21/12/2026 a 03/01/2027",
  "regra": "Reels na segunda, quarta e sexta (e também no domingo, 03/01). Posts nos outros dias.",
- "hashtags_base": "#jandira #barueri #itapevi #cotia #carapicuiba #osasco #negociolocal",
+ "hashtags_base": "#cotia #granjaviana #embudasartes #negociolocal",
  "itens": [
   {
    "data": "2026-12-21",
@@ -428,64 +428,315 @@
    ]
   },
   {
-   "data": "2026-12-24",
-   "tipo": "post",
-   "modelo": "data",
-   "id": "post-natal",
-   "dados": {
-    "etiqueta": "Boas festas",
-    "icone": "gift",
-    "eyebrow": "24 de dezembro",
-    "titulo": "Feliz <i>Natal</i>",
-    "sub": "Obrigado por acompanhar a ELVANO. Que o seu negócio feche o ano com a casa cheia."
-   },
-   "legenda": "Feliz Natal! 🎄\n\nObrigado a cada pessoa e a cada negócio que acompanhou a ELVANO até aqui. Que o fim de ano seja de casa cheia e muito descanso.\n\nGuilherme, ELVANO",
-   "hashtags": "",
-   "stories": [
-    {
-     "modelo": "novo",
-     "titulo": "Feliz <i>Natal</i>"
-    },
-    {
-     "modelo": "passos",
-     "titulo": "Como funciona <i>a prévia</i>",
-     "passos": [
-      "Você me manda o nome do seu negócio no WhatsApp.",
-      "Eu monto a página inicial do seu site.",
-      "Você vê a prévia e só depois decide. Sem custo."
-     ],
-     "etiqueta": "Como funciona"
-    }
-   ]
-  },
-  {
    "data": "2026-12-25",
    "tipo": "reel",
-   "modelo": "site",
-   "id": "reel-site-unhas",
-   "dados": {
-    "segmento": "unhas",
-    "nome_segmento": "Estúdio de unhas",
-    "eyebrow": "Estúdios de beleza",
-    "gancho": "Como seria o site do *seu estúdio?*"
-   },
-   "legenda": "Como seria o site do seu estúdio? 💅\n\nServiços com valores, galeria de trabalhos e botão para agendar direto pelo WhatsApp.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/unhas\n\nQuer ver o do seu negócio? A prévia não tem custo.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu estúdio.",
-   "hashtags": "#nailsdesigner #manicure #esteticacotia #granjaviana",
+   "modelo": "historia",
+   "id": "historia-natal-amigo-secreto",
+   "tema": "Especial de Natal: o amigo secreto do estúdio de unhas",
+   "narracao": "Vozes da ElevenLabs (narrador: Brian; Ju: Celina; Bia: Alice; Carla: Sofia), já mixadas no vídeo.",
+   "legenda": "Amigo secreto no estúdio de unhas: uma ganhou meia… e a outra ganhou o presente que fez ela chorar. 🎁😭\n\nHistórias ELVANO · Especial de Natal\n\nMarca aquela amiga que merece um presente desses 👇\n\nFeliz Natal! Que 2027 chegue com a agenda cheia. Quer ver como ficaria o site do seu negócio? A prévia não tem custo.\n\n💬 Comente PRÉVIA que eu te mostro.\n\n(História ilustrativa.)",
+   "hashtags": "#amigosecreto #feliznatal #nails #nailsdesigner #manicure #historiasdenegocio",
+   "obs": "Pedido do Guilherme em 23/12: sem post em 24/12; em 25/12 um Reels de Natal sobre presentes, mundo feminino, com diálogos e reações bem marcados (estilo novelinha de IA). Substitui o Reels de unhas, que foi para a reserva.",
    "stories": [
     {
      "modelo": "novo",
-     "titulo": "Como seria o site do <i>seu estúdio?</i>"
+     "titulo": "Histórias ELVANO · <i>Especial de Natal</i>"
     },
     {
-     "modelo": "pergunta",
-     "pergunta": "Seu cliente <i>agenda</i> por onde?",
-     "opcoes": [
-      "WhatsApp",
-      "Instagram",
-      "Telefone"
-     ]
+     "modelo": "cta",
+     "titulo": "Que presente o <i>seu negócio</i> vai ganhar em 2027?",
+     "texto": "Eu monto a prévia da página inicial do seu negócio, sem custo.",
+     "palavra": "PRÉVIA"
     }
-   ]
+   ],
+   "dados": {
+    "episodio": "Histórias ELVANO · Especial de Natal",
+    "personagens": {
+     "JU": {
+      "pele": "#e0ac69",
+      "camisa": "#f06292",
+      "calca": "#3a2a4a",
+      "cabelo": "#2b1d14",
+      "tipo": "longo",
+      "nome": "JU",
+      "cor": "#FF8FC7"
+     },
+     "BIA": {
+      "pele": "#f1c27d",
+      "camisa": "#7e57c2",
+      "calca": "#26324a",
+      "cabelo": "#c98b3a",
+      "tipo": "longo",
+      "nome": "BIA",
+      "cor": "#C3B1FF"
+     },
+     "CARLA": {
+      "pele": "#8d5524",
+      "camisa": "#26a69a",
+      "calca": "#1f3b2c",
+      "cabelo": "#111111",
+      "tipo": "coque",
+      "nome": "CARLA",
+      "cor": "#7CF0A0"
+     },
+     "NARRADOR": {
+      "nome": "",
+      "cor": "#FFFFFF"
+     }
+    },
+    "vozes": {
+     "NARRADOR": "vQCPlzZ469uqVHAX36TF",
+     "JU": "oOGHmureaquK8vYEBdgu",
+     "BIA": "xMGbstDe7gGBMg3DqxOc",
+     "CARLA": "n2a9VtkZLl8j1FSXHsL7",
+     "modelo": "eleven_v4"
+    },
+    "cenas": [
+     {
+      "fundo": "estudio",
+      "natal": true,
+      "placa": "ESTÚDIO DA JU",
+      "etiqueta": "AMIGO SECRETO",
+      "arvore": {
+       "x": 960,
+       "y": 1230,
+       "esc": 0.8
+      },
+      "pessoas": [
+       {
+        "ref": "BIA",
+        "x": 260,
+        "y": 1250,
+        "esc": 0.9,
+        "humor": "feliz",
+        "bracos": "segura",
+        "segura": "presente"
+       },
+       {
+        "ref": "JU",
+        "x": 600,
+        "y": 1250,
+        "esc": 0.9,
+        "humor": "feliz",
+        "bracos": "baixo"
+       }
+      ],
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "[suspenseful] Amigo secreto no estúdio da Ju... e a Bia já chegou avisando."
+       },
+       {
+        "quem": "BIA",
+        "texto": "[sassy] Gente, se eu ganhar meia de novo esse ano... eu vou embora!",
+        "reacao": {
+         "texto": "😂😂",
+         "x": 400,
+         "y": 560,
+         "rot": 8
+        }
+       }
+      ]
+     },
+     {
+      "fundo": "estudio",
+      "natal": true,
+      "placa": "ESTÚDIO DA JU",
+      "arvore": {
+       "x": 960,
+       "y": 1230,
+       "esc": 0.8
+      },
+      "pessoas": [
+       {
+        "ref": "BIA",
+        "x": 260,
+        "y": 1250,
+        "esc": 0.9,
+        "humor": "brava",
+        "bracos": "segura",
+        "segura": "meia"
+       },
+       {
+        "ref": "JU",
+        "x": 600,
+        "y": 1250,
+        "esc": 0.9,
+        "humor": "feliz",
+        "bracos": "cima"
+       }
+      ],
+      "linhas": [
+       {
+        "quem": "BIA",
+        "texto": "[shocked] Não. Acredito. Meia?! De novo?!",
+        "reacao": {
+         "texto": "MEIA?!",
+         "x": 80,
+         "y": 250,
+         "rot": -10,
+         "cor": "#FF5A5A"
+        }
+       },
+       {
+        "quem": "JU",
+        "texto": "[laughs] Amiga, pelo menos essa tem rena!",
+        "reacao": {
+         "texto": "KKKKK",
+         "x": 520,
+         "y": 430,
+         "rot": 8
+        }
+       }
+      ]
+     },
+     {
+      "fundo": "estudio",
+      "natal": true,
+      "placa": "ESTÚDIO DA JU",
+      "escuro": 0.45,
+      "titulo": "MAS O PRESENTE<br>DA JU...",
+      "pessoas": [
+       {
+        "ref": "JU",
+        "x": 540,
+        "y": 1250,
+        "esc": 1,
+        "humor": "neutro",
+        "bracos": "baixo"
+       }
+      ],
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "[whispering] Mas o presente da Ju... ninguém esperava."
+       }
+      ]
+     },
+     {
+      "fundo": "estudio",
+      "natal": true,
+      "placa": "ESTÚDIO DA JU",
+      "arvore": false,
+      "pessoas": [
+       {
+        "ref": "CARLA",
+        "x": 190,
+        "y": 1250,
+        "esc": 0.85,
+        "humor": "feliz",
+        "bracos": "baixo"
+       },
+       {
+        "ref": "JU",
+        "x": 440,
+        "y": 1250,
+        "esc": 0.9,
+        "humor": "surpreso",
+        "bracos": "cima"
+       }
+      ],
+      "fone": {
+       "x": 620,
+       "y": 330,
+       "w": 400,
+       "h": 800,
+       "tipo": "site",
+       "segmento": "unhas",
+       "atraso": 0.6
+      },
+      "linhas": [
+       {
+        "quem": "CARLA",
+        "texto": "[excited] Eu pedi a prévia do site do seu estúdio! Serviços, fotos... e o botão do WhatsApp!"
+       },
+       {
+        "quem": "JU",
+        "texto": "[gasps] O quê?! Para tudo! Esse é o meu estúdio?!",
+        "reacao": {
+         "texto": "O QUÊ?!",
+         "x": 60,
+         "y": 250,
+         "rot": -8
+        }
+       }
+      ]
+     },
+     {
+      "fundo": "estudio",
+      "natal": true,
+      "placa": "ESTÚDIO DA JU",
+      "arvore": false,
+      "coracoes": true,
+      "pessoas": [
+       {
+        "ref": "BIA",
+        "x": 190,
+        "y": 1250,
+        "esc": 0.8,
+        "humor": "brava",
+        "bracos": "segura",
+        "segura": "meia"
+       },
+       {
+        "ref": "JU",
+        "x": 540,
+        "y": 1250,
+        "esc": 0.9,
+        "humor": "chorando",
+        "bracos": "cima"
+       },
+       {
+        "ref": "CARLA",
+        "x": 880,
+        "y": 1250,
+        "esc": 0.8,
+        "humor": "feliz",
+        "bracos": "baixo"
+       }
+      ],
+      "linhas": [
+       {
+        "quem": "JU",
+        "texto": "[crying] Gente... eu tô chorando! É o melhor presente do ano!",
+        "reacao": {
+         "texto": "😭💅",
+         "x": 640,
+         "y": 560,
+         "rot": 0
+        }
+       },
+       {
+        "quem": "BIA",
+        "texto": "[sarcastic] Ah, que lindo. Ela ganha site... e eu ganho meia.",
+        "reacao": {
+         "texto": "E EU?!",
+         "x": 70,
+         "y": 420,
+         "rot": -6,
+         "cor": "#C3B1FF"
+        }
+       }
+      ]
+     },
+     {
+      "fim": true,
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "[warmly] E você? Que presente vai dar pro seu negócio em 2027? Feliz Natal!"
+       }
+      ]
+     }
+    ],
+    "fim": {
+     "ep": "Especial de Natal",
+     "titulo": "Que presente o <i>seu negócio</i> vai ganhar em 2027?",
+     "sub": "Feliz Natal! Eu monto a prévia da página inicial do seu negócio, sem custo e sem compromisso.",
+     "botao": "Peça a sua prévia",
+     "obs": "História ilustrativa, criada pela ELVANO."
+    }
+   }
   },
   {
    "data": "2026-12-26",
@@ -1408,6 +1659,35 @@
    "legenda": "Um feed organizado, com cores e fontes da sua marca, passa mais confiança antes mesmo de a pessoa ler qualquer coisa.\n\nNo design para Instagram eu cuido da direção visual do perfil, crio modelos de posts e stories para você usar no dia a dia e as artes nos formatos certos para anúncios no Meta e no Google. Me chame no WhatsApp.",
    "hashtags": "#designparainstagram #identidadevisual #socialmedia",
    "motivo": "Trocado por Reels sem rosto em 21/12 (plano de crescimento)"
+  },
+  {
+   "tipo": "reel",
+   "modelo": "site",
+   "id": "reel-site-unhas",
+   "dados": {
+    "segmento": "unhas",
+    "nome_segmento": "Estúdio de unhas",
+    "eyebrow": "Estúdios de beleza",
+    "gancho": "Como seria o site do *seu estúdio?*"
+   },
+   "legenda": "Como seria o site do seu estúdio? 💅\n\nServiços com valores, galeria de trabalhos e botão para agendar direto pelo WhatsApp.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/unhas\n\nQuer ver o do seu negócio? A prévia não tem custo.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu estúdio.",
+   "hashtags": "#nailsdesigner #manicure #esteticacotia #granjaviana",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Como seria o site do <i>seu estúdio?</i>"
+    },
+    {
+     "modelo": "pergunta",
+     "pergunta": "Seu cliente <i>agenda</i> por onde?",
+     "opcoes": [
+      "WhatsApp",
+      "Instagram",
+      "Telefone"
+     ]
+    }
+   ],
+   "obs_reserva": "Saiu do dia 25/12 (Natal) em 23/12, a pedido do Guilherme. Usar numa data de janeiro."
   }
  ]
 }
