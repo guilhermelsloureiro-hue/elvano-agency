@@ -1,5 +1,11 @@
 # Agentes da ELVANO
 
+> **PAUSA DE FESTAS (23/12/2026 a 04/01/2027), pedida pelo Guilherme:** nenhuma abordagem
+> nova a negócios (WhatsApp, ligação, Direct de prospecção) até 05/01/2027. O Bruno está pausado
+> e volta em 05/01; leads em aguardo voltam no resumo das 08h52 de 05/01. Instagram (posts,
+> stories e respostas a comentários de quem nos procurou) continua normal, sempre com aprovação.
+> Remover este aviso em 05/01.
+
 Onze agentes em quatro áreas (Instagram 4, Sites 4, Prospecção 1, Gestão 2), cada um com nome e função (lista completa também na aba **"Agentes – equipe"**). **A planilha "ELVANO – Prospecção"**
 (ID `1v5vVLIykHbH2Q8h2xlnT5QOqACMfnj5zu8u69PEK-XY`) **é o único lugar de controle**:
 nenhum agente cria outra planilha, documento ou controle paralelo. Duas abas são dos agentes:
