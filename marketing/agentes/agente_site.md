@@ -22,6 +22,21 @@ Abra o site publicado (Playwright/Chromium já instalado; celular 390px e comput
    não foi ao ar, lembre o Guilherme de subir o `.zip` (com o número da tarefa).
 6. Conteúdo: preços não aparecem, nada de números/depoimentos inventados, modelos chamados de
    "modelo de site"/"projeto conceito", e-mail de contato `elvanoagencycontato@gmail.com`.
+7. **Segurança** (problema aqui é sempre **Alta**, tipo `Alerta`):
+   * `curl -sI https://elvano-agency.com.br/` traz os cabeçalhos de `public/_headers`
+     (Content-Security-Policy, Strict-Transport-Security, X-Frame-Options DENY, nosniff,
+     Referrer-Policy, Permissions-Policy, Cross-Origin-Opener-Policy). Se sumirem, o último
+     .zip saiu sem o `_headers`: peça para subir de novo.
+   * Nenhum erro "Content Security Policy" / "Refused" no console em nenhuma página
+     (se um recurso novo for bloqueado, ajuste o `_headers` só para aquele endereço).
+   * `npm audit` sem vulnerabilidade alta/crítica (se houver: `npm audit fix` sem `--force`,
+     testar e mandar novo .zip, com tarefa).
+   * Repositório público sem segredo nem dado de cliente: procure chaves (`sk-`, `AIza`, `ghp_`,
+     `xi-api-key`, `PRIVATE KEY`, senhas), e-mails e telefones que não sejam os da ELVANO em
+     `git grep` e no que entrou na semana (`git log --since="8 days ago" -p`). Achou → avise na
+     hora (tarefa `Alerta`): a chave precisa ser trocada no serviço, apagar do Git não basta.
+   * `/.well-known/security.txt` responde 200 e a data `Expires` ainda está no futuro.
+   * HTTPS: `http://` redireciona para `https://` e o certificado vale por mais de 15 dias.
 
 Problema encontrado → linha na aba **"Melhorias"** (Data, Área "Site", O que vimos, O que fazer,
 Prioridade, Situação "A fazer") e, se for para corrigir, uma tarefa (D `Ajuste do site`,

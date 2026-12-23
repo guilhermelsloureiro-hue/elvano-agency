@@ -5,20 +5,4 @@
 # Rotas do site (as regras de rewrite ficam em public/_redirects).
 # Rotas desconhecidas recebem status 404 para o Google não indexar páginas inexistentes.
 
-[[headers]]
-  for = "/*"
-  [headers.values]
-    X-Frame-Options = "SAMEORIGIN"
-    X-Content-Type-Options = "nosniff"
-    Referrer-Policy = "strict-origin-when-cross-origin"
-    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
-
-[[headers]]
-  for = "/assets/*"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
-
-[[headers]]
-  for = "/index.html"
-  [headers.values]
-    Cache-Control = "public, max-age=0, must-revalidate"
+# Cabeçalhos de segurança e cache ficam em public/_headers (vão junto no .zip da Netlify).

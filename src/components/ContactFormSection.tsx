@@ -101,6 +101,8 @@ export const ContactFormSection: React.FC<ContactFormProps> = ({ initialServiceI
                 <input
                   id="contact-name"
                   type="text"
+                  maxLength={80}
+                  autoComplete="name"
                   value={name}
                   onChange={(e) => {
                     setName(e.target.value);
@@ -127,6 +129,8 @@ export const ContactFormSection: React.FC<ContactFormProps> = ({ initialServiceI
                 <input
                   id="contact-company"
                   type="text"
+                  maxLength={120}
+                  autoComplete="organization"
                   value={company}
                   onChange={(e) => {
                     setCompany(e.target.value);
@@ -171,6 +175,7 @@ export const ContactFormSection: React.FC<ContactFormProps> = ({ initialServiceI
                   O que você deseja melhorar? <span className="text-[#DDD4CB]/60 text-[11px] font-normal lowercase">(opcional)</span>
                 </label>
                 <textarea
+                  maxLength={600}
                   id="contact-notes"
                   rows={3}
                   value={notes}
