@@ -96,7 +96,7 @@ def dica(s, item, pasta):
 
 
 def cta(s, item, pasta):
-    corpo = f'''<div class="wrap">{topo("Prévia sem custo")}
+    corpo = f'''<div class="wrap">{topo(s.get("topo", "Prévia sem custo"))}
 <div class="meio"><div class="eyebrow">{s.get("eyebrow", "Prévia sem custo")}</div>
 <h1 style="font-size:104px;margin-top:32px">{s["titulo"]}</h1>
 <p class="sub" style="font-size:44px;margin-top:44px">{s["texto"]}</p>
