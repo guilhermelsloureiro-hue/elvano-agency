@@ -1,1868 +1,1721 @@
 {
- "periodo": "21/12/2026 a 03/01/2027",
- "regra": "Reels na segunda, quarta e sexta (e também no domingo, 03/01). Posts nos outros dias.",
- "hashtags_base": "#cotia #granjaviana #embudasartes #negociolocal",
- "itens": [
-  {
-   "data": "2026-12-21",
-   "tipo": "reel",
-   "modelo": "site",
-   "id": "reel-site-pizzaria",
-   "dados": {
-    "segmento": "pizzaria",
-    "nome_segmento": "Pizzaria",
-    "eyebrow": "Pizzarias e restaurantes",
-    "gancho": "Como seria o site da *sua pizzaria?*",
-    "narracao": [
-     {
-      "parte": "G",
-      "texto": "Como seria o site da sua pizzaria?"
-     },
-     {
-      "parte": "S",
-      "texto": "Cardápio com preços, pedido direto pelo WhatsApp, área de entrega, horário e mapa.",
-      "em": 0.4
-     },
-     {
-      "parte": "S",
-      "texto": "Tudo em uma página que abre rápido no celular.",
-      "em": 0.4
-     },
-     {
-      "parte": "C",
-      "texto": "Quer ver como ficaria a sua? Peça a prévia, sem custo, pelo link da bio.",
-      "em": 0.4
-     }
-    ]
-   },
-   "legenda": "Como seria o site da sua pizzaria? 🍕\n\nCardápio com preços, pedido direto pelo WhatsApp, área de delivery, horários e mapa. Tudo em uma página que abre rápido no celular.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/pizzaria\n\nQuer ver como ficaria o da sua? Eu monto a prévia da página inicial e te mando no WhatsApp, sem custo. Link na bio.",
-   "hashtags": "#pizzaria #delivery #restaurante",
-   "stories": [
+  "periodo": "21/12/2026 a 03/01/2027",
+  "regra": "Reels na segunda, quarta e sexta (e também no domingo, 03/01). Posts nos outros dias.",
+  "hashtags_base": "#cotia #granjaviana #embudasartes #negociolocal",
+  "itens": [
     {
-     "modelo": "novo",
-     "titulo": "Como seria o site da <i>sua pizzaria?</i>"
-    },
-    {
-     "modelo": "pergunta",
-     "pergunta": "O seu negócio já tem <i>site?</i>",
-     "opcoes": [
-      "Sim, já tenho",
-      "Ainda não"
-     ],
-     "rodape": "Responda este story. Se for \"ainda não\", eu te mostro como ficaria."
-    }
-   ]
-  },
-  {
-   "data": "2026-12-22",
-   "tipo": "post",
-   "modelo": "carrossel",
-   "id": "carrossel-o-que-o-cliente-procura",
-   "dados": {
-    "etiqueta": "Dica",
-    "capa": {
-     "eyebrow": "Antes de te chamar",
-     "titulo": "4 coisas que o cliente procura <i>no seu site</i>",
-     "sub": "Se ele não encontra rápido, ele chama o próximo da lista."
-    },
-    "slides": [
-     {
-      "icone": "pin",
-      "titulo": "Endereço, horário e como chegar",
-      "texto": "Parece básico, mas é a primeira coisa que muita gente procura. Com mapa, de preferência."
-     },
-     {
-      "icone": "layers",
-      "titulo": "O que você faz",
-      "texto": "Seus serviços ou produtos explicados de um jeito simples, com fotos. Se fizer sentido no seu ramo, com preços ou faixas de valor."
-     },
-     {
-      "icone": "msg",
-      "titulo": "Um botão para chamar no WhatsApp",
-      "texto": "Em todas as páginas, visível no celular. Quanto menos passos, mais gente chama."
-     },
-     {
-      "icone": "image",
-      "titulo": "Fotos reais",
-      "texto": "Do espaço, da equipe e do trabalho pronto. Foto real passa mais confiança do que qualquer imagem de banco."
-     }
-    ],
-    "final": {
-     "titulo": "O seu site tem as quatro?",
-     "sub": "Se não tem site ainda, eu monto a prévia da sua página inicial e te mando no WhatsApp."
-    }
-   },
-   "legenda": "Antes de te chamar, o cliente quer saber 4 coisas. Se o seu site (ou o seu Instagram) não mostra isso rápido, ele vai para o próximo da lista. 👉 Arraste para ver.\n\nSalve este post para conferir depois e me chame se quiser ver como ficaria o site do seu negócio.",
-   "hashtags": "#dicasparanegocios #sitesprofissionais #pequenosnegocios",
-   "stories": [
-    {
-     "modelo": "novo",
-     "titulo": "4 coisas que o cliente procura <i>no seu site</i>"
-    },
-    {
-     "modelo": "dica",
-     "titulo": "WhatsApp <i>à vista</i>",
-     "texto": "Quem entra no seu site pelo celular quer falar com você rápido. O botão do WhatsApp precisa aparecer sem rolar a página.",
-     "icone": "phone"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-23",
-   "tipo": "reel",
-   "modelo": "historia",
-   "id": "historia-ep1-pizzaria",
-   "tema": "A pizzaria que ninguém achava no Google",
-   "narracao": "Vozes geradas na ElevenLabs (narrador, dona Rita e Davi), já mixadas no vídeo. Roteiro: ver dados.cenas[].linhas.",
-   "dados": {
-    "episodio": "Histórias ELVANO · Ep. 1",
-    "personagens": {
-     "RITA": {
-      "pele": "#f1c27d",
-      "camisa": "#ffffff",
-      "calca": "#2d2d44",
-      "cabelo": "#5a3218",
-      "tipo": "coque",
-      "avental": "#E2552F",
-      "nome": "DONA RITA",
-      "cor": "#FFC56B"
-     },
-     "DAVI": {
-      "pele": "#e0ac69",
-      "camisa": "#2e9d5a",
-      "calca": "#26324a",
-      "cabelo": "#2b1d14",
-      "tipo": "curto",
-      "nome": "DAVI",
-      "cor": "#7CF0A0"
-     },
-     "NARRADOR": {
-      "nome": "",
-      "cor": "#FFFFFF"
-     }
-    },
-    "cenas": [
-     {
-      "dur": 4.4,
-      "fundo": "pizzaria",
-      "escuro": 0.45,
-      "etiqueta": "SÁBADO, 20H",
-      "pessoas": [
-       {
-        "ref": "RITA",
-        "x": 540,
-        "y": 1240,
-        "esc": 1.05,
-        "humor": "triste",
-        "bracos": "baixo"
-       }
-      ],
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "[suspenseful] Sábado, oito da noite. A pizzaria da dona Rita... estava vazia. De novo."
-       },
-       {
-        "quem": "RITA",
-        "texto": "[sighs] Forno quente, massa pronta... e nenhum pedido. Onde foi parar todo mundo?"
-       }
-      ]
-     },
-     {
-      "dur": 2.2,
-      "fundo": "pizzaria",
-      "escuro": 0.45,
-      "titulo": "E NINGUÉM<br>SABIA POR QUÊ",
-      "pessoas": [
-       {
-        "ref": "RITA",
-        "x": 540,
-        "y": 1240,
-        "esc": 1.05,
-        "humor": "triste",
-        "bracos": "baixo"
-       }
-      ],
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "[whispering] O pior é que ninguém sabia por quê."
-       }
-      ]
-     },
-     {
-      "dur": 4.4,
-      "fundo": "sala",
-      "noite": true,
-      "etiqueta": "NAQUELA NOITE...",
-      "pessoas": [
-       {
-        "ref": "DAVI",
-        "x": 330,
-        "y": 1560,
-        "esc": 0.95,
-        "humor": "neutro",
-        "bracos": "segura",
-        "celular": true
-       }
-      ],
-      "fone": {
-       "x": 560,
-       "y": 300,
-       "w": 450,
-       "h": 900,
-       "tipo": "busca",
-       "consulta": "pizzaria perto de mim",
-       "atraso": 1,
-       "resultados": [
-        [
-         "Pizzaria Concorrente",
-         "★★★★☆ 4,3 · Delivery"
-        ],
-        [
-         "Pizza Express Centro",
-         "★★★★☆ 4,1 · Aberto"
-        ],
-        [
-         "Rede de Pizzas",
-         "★★★★★ 4,6 · Site"
+      "data": "2026-12-21",
+      "tipo": "reel",
+      "modelo": "site",
+      "id": "reel-site-pizzaria",
+      "dados": {
+        "segmento": "pizzaria",
+        "nome_segmento": "Pizzaria",
+        "eyebrow": "Pizzarias e restaurantes",
+        "gancho": "Como seria o site da *sua pizzaria?*",
+        "narracao": [
+          {
+            "parte": "G",
+            "texto": "Como seria o site da sua pizzaria?"
+          },
+          {
+            "parte": "S",
+            "texto": "Cardápio com preços, pedido direto pelo WhatsApp, área de entrega, horário e mapa.",
+            "em": 0.4
+          },
+          {
+            "parte": "S",
+            "texto": "Tudo em uma página que abre rápido no celular.",
+            "em": 0.4
+          },
+          {
+            "parte": "C",
+            "texto": "Quer ver como ficaria a sua? Peça a prévia, sem custo, pelo link da bio.",
+            "em": 0.4
+          }
         ]
-       ]
       },
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "Até que o neto dela, o Davi, resolveu fazer um teste."
-       },
-       {
-        "quem": "DAVI",
-        "texto": "[curious] Deixa eu ver... pizzaria perto de mim."
-       }
+      "legenda": "Como seria o site da sua pizzaria? 🍕\n\nCardápio com preços, pedido direto pelo WhatsApp, área de delivery, horários e mapa. Tudo em uma página que abre rápido no celular.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/pizzaria\n\nQuer ver como ficaria o da sua? Eu monto a prévia da página inicial e te mando no WhatsApp, sem custo. Link na bio.",
+      "hashtags": "#pizzaria #delivery #restaurante",
+      "stories": [
+        {
+          "modelo": "novo",
+          "titulo": "Como seria o site da <i>sua pizzaria?</i>"
+        },
+        {
+          "modelo": "pergunta",
+          "pergunta": "O seu negócio já tem <i>site?</i>",
+          "opcoes": [
+            "Sim, já tenho",
+            "Ainda não"
+          ],
+          "rodape": "Responda este story. Se for \"ainda não\", eu te mostro como ficaria."
+        }
       ]
-     },
-     {
-      "dur": 2.8,
-      "fundo": "sala",
-      "noite": true,
-      "escuro": 0.55,
-      "fone": {
-       "x": 180,
-       "y": 160,
-       "w": 720,
-       "h": 1100,
-       "tipo": "busca",
-       "consulta": "pizzaria perto de mim",
-       "resultados": [
-        [
-         "Pizzaria Concorrente",
-         "★★★★☆ 4,3 · Site · Delivery"
+    },
+    {
+      "data": "2026-12-22",
+      "tipo": "post",
+      "modelo": "carrossel",
+      "id": "carrossel-o-que-o-cliente-procura",
+      "dados": {
+        "etiqueta": "Dica",
+        "capa": {
+          "eyebrow": "Antes de te chamar",
+          "titulo": "4 coisas que o cliente procura <i>no seu site</i>",
+          "sub": "Se ele não encontra rápido, ele chama o próximo da lista."
+        },
+        "slides": [
+          {
+            "icone": "pin",
+            "titulo": "Endereço, horário e como chegar",
+            "texto": "Parece básico, mas é a primeira coisa que muita gente procura. Com mapa, de preferência."
+          },
+          {
+            "icone": "layers",
+            "titulo": "O que você faz",
+            "texto": "Seus serviços ou produtos explicados de um jeito simples, com fotos. Se fizer sentido no seu ramo, com preços ou faixas de valor."
+          },
+          {
+            "icone": "msg",
+            "titulo": "Um botão para chamar no WhatsApp",
+            "texto": "Em todas as páginas, visível no celular. Quanto menos passos, mais gente chama."
+          },
+          {
+            "icone": "image",
+            "titulo": "Fotos reais",
+            "texto": "Do espaço, da equipe e do trabalho pronto. Foto real passa mais confiança do que qualquer imagem de banco."
+          }
         ],
-        [
-         "Rede de Pizzas",
-         "★★★★★ 4,6 · Site · Cardápio"
+        "final": {
+          "titulo": "O seu site tem as quatro?",
+          "sub": "Se não tem site ainda, eu monto a prévia da sua página inicial e te mando no WhatsApp."
+        }
+      },
+      "legenda": "Antes de te chamar, o cliente quer saber 4 coisas. Se o seu site (ou o seu Instagram) não mostra isso rápido, ele vai para o próximo da lista. 👉 Arraste para ver.\n\nSalve este post para conferir depois e me chame se quiser ver como ficaria o site do seu negócio.",
+      "hashtags": "#dicasparanegocios #sitesprofissionais #pequenosnegocios",
+      "stories": [
+        {
+          "modelo": "novo",
+          "titulo": "4 coisas que o cliente procura <i>no seu site</i>"
+        },
+        {
+          "modelo": "dica",
+          "titulo": "WhatsApp <i>à vista</i>",
+          "texto": "Quem entra no seu site pelo celular quer falar com você rápido. O botão do WhatsApp precisa aparecer sem rolar a página.",
+          "icone": "phone"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-23",
+      "tipo": "reel",
+      "modelo": "historia",
+      "id": "historia-ep1-pizzaria",
+      "tema": "A pizzaria que ninguém achava no Google",
+      "narracao": "Vozes geradas na ElevenLabs (narrador, dona Rita e Davi), já mixadas no vídeo. Roteiro: ver dados.cenas[].linhas.",
+      "dados": {
+        "episodio": "Histórias ELVANO · Ep. 1",
+        "personagens": {
+          "RITA": {
+            "pele": "#f1c27d",
+            "camisa": "#ffffff",
+            "calca": "#2d2d44",
+            "cabelo": "#5a3218",
+            "tipo": "coque",
+            "avental": "#E2552F",
+            "nome": "DONA RITA",
+            "cor": "#FFC56B"
+          },
+          "DAVI": {
+            "pele": "#e0ac69",
+            "camisa": "#2e9d5a",
+            "calca": "#26324a",
+            "cabelo": "#2b1d14",
+            "tipo": "curto",
+            "nome": "DAVI",
+            "cor": "#7CF0A0"
+          },
+          "NARRADOR": {
+            "nome": "",
+            "cor": "#FFFFFF"
+          }
+        },
+        "cenas": [
+          {
+            "dur": 4.4,
+            "fundo": "pizzaria",
+            "escuro": 0.45,
+            "etiqueta": "SÁBADO, 20H",
+            "pessoas": [
+              {
+                "ref": "RITA",
+                "x": 540,
+                "y": 1240,
+                "esc": 1.05,
+                "humor": "triste",
+                "bracos": "baixo"
+              }
+            ],
+            "linhas": [
+              {
+                "quem": "NARRADOR",
+                "texto": "[suspenseful] Sábado, oito da noite. A pizzaria da dona Rita... estava vazia. De novo."
+              },
+              {
+                "quem": "RITA",
+                "texto": "[sighs] Forno quente, massa pronta... e nenhum pedido. Onde foi parar todo mundo?"
+              }
+            ]
+          },
+          {
+            "dur": 2.2,
+            "fundo": "pizzaria",
+            "escuro": 0.45,
+            "titulo": "E NINGUÉM<br>SABIA POR QUÊ",
+            "pessoas": [
+              {
+                "ref": "RITA",
+                "x": 540,
+                "y": 1240,
+                "esc": 1.05,
+                "humor": "triste",
+                "bracos": "baixo"
+              }
+            ],
+            "linhas": [
+              {
+                "quem": "NARRADOR",
+                "texto": "[whispering] O pior é que ninguém sabia por quê."
+              }
+            ]
+          },
+          {
+            "dur": 4.4,
+            "fundo": "sala",
+            "noite": true,
+            "etiqueta": "NAQUELA NOITE...",
+            "pessoas": [
+              {
+                "ref": "DAVI",
+                "x": 330,
+                "y": 1560,
+                "esc": 0.95,
+                "humor": "neutro",
+                "bracos": "segura",
+                "celular": true
+              }
+            ],
+            "fone": {
+              "x": 560,
+              "y": 300,
+              "w": 450,
+              "h": 900,
+              "tipo": "busca",
+              "consulta": "pizzaria perto de mim",
+              "atraso": 1,
+              "resultados": [
+                [
+                  "Pizzaria Concorrente",
+                  "★★★★☆ 4,3 · Delivery"
+                ],
+                [
+                  "Pizza Express Centro",
+                  "★★★★☆ 4,1 · Aberto"
+                ],
+                [
+                  "Rede de Pizzas",
+                  "★★★★★ 4,6 · Site"
+                ]
+              ]
+            },
+            "linhas": [
+              {
+                "quem": "NARRADOR",
+                "texto": "Até que o neto dela, o Davi, resolveu fazer um teste."
+              },
+              {
+                "quem": "DAVI",
+                "texto": "[curious] Deixa eu ver... pizzaria perto de mim."
+              }
+            ]
+          },
+          {
+            "dur": 2.8,
+            "fundo": "sala",
+            "noite": true,
+            "escuro": 0.55,
+            "fone": {
+              "x": 180,
+              "y": 160,
+              "w": 720,
+              "h": 1100,
+              "tipo": "busca",
+              "consulta": "pizzaria perto de mim",
+              "resultados": [
+                [
+                  "Pizzaria Concorrente",
+                  "★★★★☆ 4,3 · Site · Delivery"
+                ],
+                [
+                  "Rede de Pizzas",
+                  "★★★★★ 4,6 · Site · Cardápio"
+                ]
+              ],
+              "destaque": [
+                "Forno da Vila",
+                "Nenhum site encontrado"
+              ]
+            },
+            "linhas": [
+              {
+                "quem": "DAVI",
+                "texto": "[shocked] Vó... a sua pizzaria nem aparece no Google!"
+              },
+              {
+                "quem": "RITA",
+                "texto": "[surprised] Como assim, não aparece?!"
+              }
+            ]
+          },
+          {
+            "fundo": "pizzaria",
+            "escuro": 0.3,
+            "pessoas": [
+              {
+                "ref": "RITA",
+                "x": 300,
+                "y": 1240,
+                "esc": 0.95,
+                "humor": "surpreso",
+                "bracos": "baixo"
+              },
+              {
+                "ref": "DAVI",
+                "x": 780,
+                "y": 1240,
+                "esc": 0.95,
+                "humor": "neutro",
+                "bracos": "segura",
+                "celular": true
+              }
+            ],
+            "linhas": [
+              {
+                "quem": "DAVI",
+                "texto": "[serious] O cliente procura, não te acha... e pede no concorrente."
+              }
+            ]
+          },
+          {
+            "dur": 4.4,
+            "fundo": "pizzaria",
+            "etiqueta": "DIAS DEPOIS",
+            "pessoas": [
+              {
+                "ref": "RITA",
+                "x": 300,
+                "y": 1240,
+                "esc": 0.95,
+                "humor": "feliz",
+                "bracos": "segura",
+                "celular": true
+              }
+            ],
+            "bolha": {
+              "texto": "Oi! Quero ver uma prévia do site da minha pizzaria 🍕"
+            },
+            "fone": {
+              "x": 560,
+              "y": 420,
+              "w": 440,
+              "h": 880,
+              "tipo": "site",
+              "segmento": "pizzaria",
+              "atraso": 0.9
+            },
+            "linhas": [
+              {
+                "quem": "NARRADOR",
+                "texto": "Então a Rita pediu uma prévia do site da pizzaria."
+              },
+              {
+                "quem": "RITA",
+                "texto": "[excited] Olha só, Davi! Cardápio, endereço... e o botão do WhatsApp!"
+              }
+            ]
+          },
+          {
+            "dur": 4.2,
+            "fundo": "pizzaria",
+            "cheio": true,
+            "coracoes": true,
+            "pessoas": [
+              {
+                "ref": "RITA",
+                "x": 600,
+                "y": 1240,
+                "esc": 1.0,
+                "humor": "feliz",
+                "bracos": "cima"
+              },
+              {
+                "ref": "DAVI",
+                "x": 900,
+                "y": 1240,
+                "esc": 0.85,
+                "humor": "feliz",
+                "bracos": "baixo"
+              }
+            ],
+            "fone": {
+              "x": 60,
+              "y": 300,
+              "w": 360,
+              "h": 720,
+              "tipo": "site",
+              "segmento": "pizzaria",
+              "atraso": 0.2
+            },
+            "linhas": [
+              {
+                "quem": "NARRADOR",
+                "texto": "[warmly] E no sábado seguinte..."
+              },
+              {
+                "quem": "RITA",
+                "texto": "[laughs] Chegou pedido pelo WhatsApp! Davi, vem me ajudar!"
+              }
+            ],
+            "etiqueta": "SÁBADO SEGUINTE"
+          },
+          {
+            "dur": 4.6,
+            "fim": true,
+            "linhas": [
+              {
+                "quem": "NARRADOR",
+                "texto": "E o seu negócio... aparece quando o cliente procura?"
+              }
+            ]
+          }
+        ],
+        "fim": {
+          "obs": "História ilustrativa. Forno da Vila é um modelo de site da ELVANO.",
+          "titulo": "E o seu negócio <i>aparece</i> quando o cliente procura?"
+        },
+        "vozes": {
+          "NARRADOR": "Brian – Warm & Emotional Storyteller (vQCPlzZ469uqVHAX36TF)",
+          "RITA": "Ester – Natural e envolvente (tafm7ExcoJRarAhYvRDv)",
+          "DAVI": "Pedro – Expressive Brazilian Portuguese (nttpiX4gdPfWKzBEKOzX)",
+          "modelo": "eleven_v4"
+        }
+      },
+      "legenda": "Todo sábado, a pizzaria da Rita ficava vazia… e ninguém sabia por quê. 🍕👀\n\nHistórias ELVANO · Ep. 1\n\nSe o seu negócio não aparece quando o cliente procura, ele pede no concorrente. Quer ver como o site do seu negócio pode ficar? Eu monto a prévia da página inicial, sem custo. Link na bio.\n\n(História ilustrativa.)",
+      "hashtags": "#pizzaria #delivery #historiasdenegocio #empreendedorismo #negociolocal",
+      "substitui": "reel-dica-sinais-precisa-de-site",
+      "stories": [
+        {
+          "modelo": "novo",
+          "titulo": "Histórias ELVANO · <i>Ep. 1</i>"
+        },
+        {
+          "modelo": "cta",
+          "titulo": "Quer ver como ficaria o <i>site do seu negócio?</i>",
+          "texto": "Eu monto a prévia da página inicial e te mando no WhatsApp, sem custo.",
+          "palavra": "PRÉVIA"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-25",
+      "tipo": "reel",
+      "modelo": "video_pronto",
+      "id": "historia-natal-frutas-animado",
+      "tema": "Especial de Natal: amigo secreto das frutas no estúdio de unhas (animação 3D com IA, foco em engajamento)",
+      "narracao": "Animação, vozes e boca gerados juntos no Veo 3.1 Lite (ElevenLabs). Sem legenda na tela.",
+      "legenda": "Todo amigo secreto tem aquela pessoa que dá meia. 🧦😂\nE toda agenda de papel tem aquela cliente marcada em março… e atendida em agosto. 📒😅\n\nMarca aqui a amiga que SEMPRE dá meia 👇\nE conta: qual foi o pior presente que você já ganhou no amigo secreto?\n\nFeliz Natal! 🎄 Com carinho, ELVANO.\n\n(História ilustrativa.)",
+      "hashtags": "#amigosecreto #feliznatal #natal #humor #nails #manicure",
+      "obs": "Versão animada pedida pelo Guilherme em 24/12: desenho animado com boca sincronizada, sem legenda, sem cara de propaganda (foco em engajamento; ligação com a ELVANO só na piada da agenda de papel). 4 trechos de 8 s no Veo 3.1 Lite a partir das cenas de reels/imagens/historia-natal-frutas, montados com ffmpeg + assinatura ELVANO no fim. O vídeo final já está na pasta do dia: NÃO re-renderizar com gerar.py.",
+      "stories": [
+        {
+          "modelo": "novo",
+          "titulo": "Amigo secreto das frutas · <i>Especial de Natal</i>"
+        },
+        {
+          "modelo": "pergunta",
+          "pergunta": "Pior presente de amigo secreto?",
+          "opcoes": [
+            "Meia 🧦",
+            "Agenda de papel 📒",
+            "Caneca de novo ☕"
+          ],
+          "rodape": "Responde aqui que eu conto o meu 😂"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-26",
+      "tipo": "post",
+      "modelo": "carrossel",
+      "id": "carrossel-instagram-e-site",
+      "dados": {
+        "etiqueta": "Dica",
+        "capa": {
+          "eyebrow": "Já tenho Instagram",
+          "titulo": "Por que ter <i>site e Instagram</i>",
+          "sub": "Os dois não competem. Cada um faz uma parte do trabalho."
+        },
+        "slides": [
+          {
+            "icone": "smartphone",
+            "titulo": "O Instagram mostra o dia a dia",
+            "texto": "Posts e stories aproximam você de quem já te segue e mostram o seu trabalho acontecendo."
+          },
+          {
+            "icone": "search",
+            "titulo": "O site aparece no Google",
+            "texto": "Quem ainda não te conhece procura no Google. É lá que o site trabalha por você."
+          },
+          {
+            "icone": "check",
+            "titulo": "O site é seu",
+            "texto": "Algoritmo muda e conta pode ser bloqueada. O site e o endereço continuam sendo do seu negócio."
+          },
+          {
+            "icone": "layers",
+            "titulo": "Um leva ao outro",
+            "texto": "Link do site na bio, botão do Instagram no site. Os dois juntos passam mais confiança."
+          }
+        ],
+        "final": {
+          "titulo": "Quer ver como ficaria o seu site?",
+          "sub": "Eu monto a prévia da página inicial com as cores e o jeito do seu Instagram."
+        }
+      },
+      "legenda": "\"Já tenho Instagram, preciso de site?\" É a pergunta que eu mais escuto. Arraste para ver por que os dois funcionam melhor juntos. 👉\n\nSe quiser ver como ficaria o site do seu negócio, me chame no WhatsApp. A prévia não tem custo.",
+      "hashtags": "#instagramparanegocios #sitesprofissionais #marketinglocal",
+      "stories": [
+        {
+          "modelo": "novo",
+          "titulo": "Por que ter <i>site e Instagram</i>"
+        },
+        {
+          "modelo": "dica",
+          "titulo": "Confira o <i>link da bio</i>",
+          "texto": "Abra o link da sua bio agora: ele leva para onde o cliente precisa? Site, cardápio ou WhatsApp.",
+          "icone": "search"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-27",
+      "tipo": "post",
+      "modelo": "unico",
+      "id": "post-reformulacao",
+      "dados": {
+        "etiqueta": "Reformulação",
+        "eyebrow": "Já tem site?",
+        "titulo": "Site lento ou antigo também <i>afasta cliente.</i>",
+        "sub": "Se o seu site demora para abrir no celular ou está com cara de antigo, eu reformulo mantendo o endereço e o que já funciona.",
+        "cta": "Peça a prévia do novo visual",
+        "tam_titulo": 96
+      },
+      "legenda": "Ter site é ótimo. Mas se ele demora para abrir no celular, está desatualizado ou difícil de navegar, muita gente desiste antes de te chamar.\n\nNa reformulação, o site ganha visual novo e fica mais rápido, mantendo o mesmo endereço. Me mande o link do seu site que eu te mostro como ele poderia ficar.",
+      "hashtags": "#reformulacaodesite #sitesprofissionais",
+      "stories": [
+        {
+          "modelo": "novo",
+          "titulo": "Site lento ou antigo também <i>afasta cliente</i>"
+        },
+        {
+          "modelo": "cta",
+          "titulo": "Seu site está <i>lento ou antigo?</i>",
+          "texto": "Me mande o link e eu te mostro como ele pode ficar, com visual novo e no mesmo endereço.",
+          "palavra": "SITE"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-28",
+      "tipo": "reel",
+      "modelo": "historia",
+      "id": "historia-ep2-salao",
+      "tema": "Os clientes entravam no site… e saíam em 3 segundos",
+      "narracao": "Vozes geradas na ElevenLabs (narrador e personagens), já mixadas no vídeo. Roteiro: ver dados.cenas[].linhas.",
+      "dados": {
+        "episodio": "Histórias ELVANO · Ep. 2",
+        "personagens": {
+          "CARLA": {
+            "pele": "#c68642",
+            "camisa": "#3b2230",
+            "calca": "#3b2230",
+            "cabelo": "#1b1b1b",
+            "tipo": "longo",
+            "avental": "#b76e79",
+            "cor": "#FF9FC8",
+            "nome": "CARLA"
+          },
+          "BIA": {
+            "pele": "#f1c27d",
+            "camisa": "#ff9800",
+            "calca": "#26324a",
+            "cabelo": "#8d5524",
+            "tipo": "longo",
+            "cor": "#7CF0A0",
+            "nome": "BIA"
+          },
+          "NARRADOR": {
+            "nome": "",
+            "cor": "#FFFFFF"
+          }
+        },
+        "cenas": [
+          {
+            "dur": 4.4,
+            "fundo": "salao",
+            "placa": "STUDIO CARLA",
+            "etiqueta": "SEGUNDA, 10H",
+            "pessoas": [
+              {
+                "ref": "CARLA",
+                "x": 540,
+                "y": 1260,
+                "esc": 1.05,
+                "humor": "neutro",
+                "bracos": "baixo"
+              }
+            ],
+            "linhas": [
+              {
+                "quem": "NARRADOR",
+                "texto": "[suspenseful] O salão da Carla tinha tudo: cadeira boa, produto bom... e até site."
+              },
+              {
+                "quem": "CARLA",
+                "texto": "[sighs] Então por que a minha agenda tá vazia de novo?"
+              }
+            ]
+          },
+          {
+            "dur": 2.2,
+            "fundo": "salao",
+            "placa": "STUDIO CARLA",
+            "escuro": 0.45,
+            "titulo": "O QUE ESTAVA<br>ACONTECENDO?",
+            "pessoas": [
+              {
+                "ref": "CARLA",
+                "x": 540,
+                "y": 1260,
+                "esc": 1.05,
+                "humor": "neutro",
+                "bracos": "baixo"
+              }
+            ],
+            "linhas": [
+              {
+                "quem": "NARRADOR",
+                "texto": "[whispering] O problema estava no celular das clientes."
+              }
+            ]
+          },
+          {
+            "dur": 4.4,
+            "fundo": "sala",
+            "etiqueta": "NO CELULAR DA CLIENTE",
+            "pessoas": [
+              {
+                "ref": "BIA",
+                "x": 330,
+                "y": 1560,
+                "esc": 0.95,
+                "humor": "neutro",
+                "bracos": "segura",
+                "celular": true
+              }
+            ],
+            "fone": {
+              "x": 560,
+              "y": 300,
+              "w": 450,
+              "h": 900,
+              "tipo": "lento",
+              "texto": "Carregando...",
+              "atraso": 0.6
+            },
+            "linhas": [
+              {
+                "quem": "NARRADOR",
+                "texto": "Do outro lado da cidade, a Bia procurava um salão."
+              },
+              {
+                "quem": "BIA",
+                "texto": "[impatient] Vai, abre... abre logo..."
+              }
+            ]
+          },
+          {
+            "dur": 2.8,
+            "fundo": "sala",
+            "escuro": 0.55,
+            "pessoas": [
+              {
+                "ref": "BIA",
+                "x": 540,
+                "y": 1560,
+                "esc": 0.95,
+                "humor": "triste",
+                "bracos": "baixo"
+              }
+            ],
+            "linhas": [
+              {
+                "quem": "BIA",
+                "texto": "[annoyed] Ah, desisto. Vou no outro, que abre rapidinho."
+              },
+              {
+                "quem": "NARRADOR",
+                "texto": "[serious] Três segundos. Foi o tempo que ela esperou."
+              }
+            ]
+          },
+          {
+            "fundo": "salao",
+            "placa": "STUDIO CARLA",
+            "escuro": 0.25,
+            "pessoas": [
+              {
+                "ref": "CARLA",
+                "x": 300,
+                "y": 1260,
+                "esc": 0.95,
+                "humor": "surpreso",
+                "bracos": "segura",
+                "celular": true
+              }
+            ],
+            "fone": {
+              "x": 560,
+              "y": 300,
+              "w": 450,
+              "h": 900,
+              "tipo": "lento",
+              "texto": "Carregando..."
+            },
+            "linhas": [
+              {
+                "quem": "CARLA",
+                "texto": "[shocked] Gente... o meu site demora tudo isso pra abrir?!"
+              }
+            ]
+          },
+          {
+            "dur": 4.4,
+            "fundo": "salao",
+            "placa": "STUDIO CARLA",
+            "etiqueta": "DIAS DEPOIS",
+            "pessoas": [
+              {
+                "ref": "CARLA",
+                "x": 300,
+                "y": 1260,
+                "esc": 0.95,
+                "humor": "feliz",
+                "bracos": "segura",
+                "celular": true
+              }
+            ],
+            "bolha": {
+              "texto": "Meu site está lento. Dá pra deixar ele novo e rápido?"
+            },
+            "fone": {
+              "x": 560,
+              "y": 420,
+              "w": 440,
+              "h": 880,
+              "tipo": "minisite",
+              "atraso": 0.9,
+              "marca": "Studio Carla",
+              "fundo": "#FBF4F1",
+              "texto": "#3B2230",
+              "cor": "#B76E79",
+              "etiqueta": "Cabelo · Cotia",
+              "titulo": "Seu cabelo do jeito que você imaginou",
+              "sub": "Corte, cor e escova com hora marcada.",
+              "botao": "Agendar horário"
+            },
+            "linhas": [
+              {
+                "quem": "NARRADOR",
+                "texto": "Então a Carla reformulou o site. Mesmo endereço, visual novo."
+              },
+              {
+                "quem": "CARLA",
+                "texto": "[excited] Abriu na hora! E o botão de agendar vai direto pro WhatsApp!"
+              }
+            ]
+          },
+          {
+            "dur": 4.2,
+            "fundo": "salao",
+            "placa": "STUDIO CARLA",
+            "cheio": true,
+            "coracoes": true,
+            "pessoas": [
+              {
+                "ref": "CARLA",
+                "x": 380,
+                "y": 1260,
+                "esc": 1.0,
+                "humor": "feliz",
+                "bracos": "cima"
+              },
+              {
+                "ref": "BIA",
+                "x": 780,
+                "y": 1260,
+                "esc": 0.92,
+                "humor": "feliz",
+                "bracos": "baixo"
+              }
+            ],
+            "linhas": [
+              {
+                "quem": "BIA",
+                "texto": "[happy] Oi, Carla! Vi seu site. Tem horário amanhã?"
+              },
+              {
+                "quem": "CARLA",
+                "texto": "[laughs] Tenho sim! Pode vir!"
+              }
+            ]
+          },
+          {
+            "dur": 4.6,
+            "fim": true,
+            "linhas": [
+              {
+                "quem": "NARRADOR",
+                "texto": "E o seu site... abre rápido no celular do cliente?"
+              }
+            ]
+          }
+        ],
+        "fim": {
+          "titulo": "Seu site abre <i>rápido</i> no celular?",
+          "sub": "Eu reformulo mantendo o endereço e o que já funciona. Me mande o link.",
+          "botao": "Peça a prévia do novo visual",
+          "obs": "História ilustrativa, criada pela ELVANO."
+        },
+        "vozes": {
+          "NARRADOR": "Brian – Warm & Emotional Storyteller (vQCPlzZ469uqVHAX36TF)",
+          "CARLA": "Rafaella – Deep & Natural (J7YJHN3HA03m6jg4lzBk)",
+          "BIA": "Teresinha – Energetic Teacher (zgJtwLCCTv9gwvuazaOj)",
+          "modelo": "eleven_v4"
+        }
+      },
+      "legenda": "A Carla tinha site… mas a agenda vivia vazia. O que estava acontecendo? 💇‍♀️\n\nHistórias ELVANO · Ep. 2\n\nSite lento no celular faz o cliente desistir antes de te chamar. Na reformulação, o site ganha visual novo e fica rápido, mantendo o mesmo endereço. Me mande o link do seu site.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.\n\n(História ilustrativa.)",
+      "hashtags": "#salaodebeleza #reformulacaodesite #historiasdenegocio #empreendedorismo #negociolocal",
+      "substitui": "reel-antes-depois-negocio-site",
+      "stories": [
+        {
+          "modelo": "novo",
+          "titulo": "Histórias ELVANO · <i>Ep. 2</i>"
+        },
+        {
+          "modelo": "pergunta",
+          "pergunta": "Você já desistiu de um site que <i>demorou para abrir?</i>",
+          "opcoes": [
+            "Já, várias vezes",
+            "Nunca"
+          ]
+        }
+      ]
+    },
+    {
+      "data": "2026-12-29",
+      "tipo": "post",
+      "modelo": "carrossel",
+      "id": "carrossel-checklist-2027",
+      "dados": {
+        "etiqueta": "Checklist",
+        "capa": {
+          "eyebrow": "Fim de ano",
+          "titulo": "Seu site está pronto <i>para 2027?</i>",
+          "sub": "Cinco pontos para conferir em 2 minutos."
+        },
+        "slides": [
+          {
+            "icone": "smartphone",
+            "titulo": "Abre rápido no celular",
+            "texto": "A maioria das visitas vem do celular. Se demora, a pessoa volta para o Google."
+          },
+          {
+            "icone": "msg",
+            "titulo": "Tem botão de WhatsApp em todas as páginas",
+            "texto": "Quem quer falar com você não deveria precisar procurar o número."
+          },
+          {
+            "icone": "pin",
+            "titulo": "Mostra endereço, horário e mapa",
+            "texto": "Atualizados, incluindo os horários de feriado."
+          },
+          {
+            "icone": "image",
+            "titulo": "Tem fotos reais e recentes",
+            "texto": "Do espaço, da equipe e do trabalho. Foto antiga passa a impressão de negócio parado."
+          },
+          {
+            "icone": "search",
+            "titulo": "Aparece quando buscam o seu nome",
+            "texto": "Pesquise o nome do seu negócio no Google e veja o que aparece primeiro."
+          }
+        ],
+        "final": {
+          "titulo": "Faltou algum item?",
+          "sub": "Eu te ajudo a resolver. Se ainda não tem site, peça a prévia da sua página inicial."
+        }
+      },
+      "legenda": "Checklist de fim de ano: o seu site está pronto para 2027? ✅\n\nSalve para conferir com calma. Se faltou algum item, ou se você ainda não tem site, me chame no WhatsApp.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
+      "hashtags": "#checklist #sitesprofissionais #planejamento2027",
+      "stories": [
+        {
+          "modelo": "novo",
+          "titulo": "Seu site está pronto <i>para 2027?</i>"
+        },
+        {
+          "modelo": "dica",
+          "titulo": "Horário de <i>fim de ano</i>",
+          "texto": "Vai mudar o horário nas festas? Avise no perfil do Google, no Instagram e no site, para o cliente não dar com a porta fechada.",
+          "icone": "clock"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-30",
+      "tipo": "reel",
+      "modelo": "site",
+      "id": "reel-site-dentista",
+      "dados": {
+        "segmento": "odontologia",
+        "nome_segmento": "Clínica odontológica",
+        "eyebrow": "Clínicas e consultórios",
+        "gancho": "Como seria o site da *sua clínica?*"
+      },
+      "legenda": "Como seria o site da sua clínica? 🦷\n\nTratamentos, equipe, convênios e agendamento de avaliação a um toque, com um visual claro que transmite cuidado.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/odontologia\n\nPeça a prévia do site da sua clínica, sem custo. Link na bio.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
+      "hashtags": "#odontologia #clinicaodontologica #dentista",
+      "stories": [
+        {
+          "modelo": "novo",
+          "titulo": "Como seria o site da <i>sua clínica?</i>"
+        },
+        {
+          "modelo": "cta",
+          "titulo": "Tem clínica ou <i>consultório?</i>",
+          "texto": "Eu monto a prévia da página inicial do seu site e te mando no WhatsApp, sem custo.",
+          "palavra": "PRÉVIA"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-31",
+      "tipo": "post",
+      "modelo": "data",
+      "id": "post-ano-novo",
+      "dados": {
+        "etiqueta": "Boas festas",
+        "icone": "sparkle",
+        "eyebrow": "31 de dezembro",
+        "titulo": "Feliz <i>2027</i>",
+        "sub": "Que o novo ano traga mais clientes, mais projetos e um site à altura do seu negócio."
+      },
+      "legenda": "Feliz 2027! ✨\n\nQue o novo ano venha com mais clientes, mais projetos e muitas conquistas para o seu negócio. A ELVANO segue por aqui para ajudar.\n\nGuilherme, ELVANO",
+      "hashtags": "",
+      "stories": [
+        {
+          "modelo": "novo",
+          "titulo": "Feliz <i>2027</i>"
+        },
+        {
+          "modelo": "passos",
+          "titulo": "Para 2027: <i>fácil de encontrar</i>",
+          "passos": [
+            "Perfil no Google com horário, fotos e telefone certos.",
+            "Instagram com cara de marca.",
+            "Site com o botão do WhatsApp à vista."
+          ],
+          "etiqueta": "Para 2027"
+        }
+      ]
+    },
+    {
+      "data": "2027-01-01",
+      "tipo": "reel",
+      "modelo": "historia",
+      "id": "historia-ep3-marketplace",
+      "tema": "Mesmo produto, mesmo preço… por que só o concorrente vendia?",
+      "narracao": "Vozes geradas na ElevenLabs (narrador e personagens), já mixadas no vídeo. Roteiro: ver dados.cenas[].linhas.",
+      "dados": {
+        "episodio": "Histórias ELVANO · Ep. 3",
+        "personagens": {
+          "BRUNO": {
+            "pele": "#e0ac69",
+            "camisa": "#3483fa",
+            "calca": "#24324a",
+            "cabelo": "#2b1d14",
+            "tipo": "curto",
+            "cor": "#7FB2FF",
+            "nome": "BRUNO"
+          },
+          "PAULA": {
+            "pele": "#c68642",
+            "camisa": "#22a06b",
+            "calca": "#24324a",
+            "cabelo": "#1b1b1b",
+            "tipo": "longo",
+            "cor": "#7CF0A0",
+            "nome": "PAULA"
+          },
+          "NARRADOR": {
+            "nome": "",
+            "cor": "#FFFFFF"
+          }
+        },
+        "cenas": [
+          {
+            "dur": 4.4,
+            "fundo": "estoque",
+            "placa": "LOJA DO BRUNO",
+            "etiqueta": "MERCADO LIVRE",
+            "pessoas": [
+              {
+                "ref": "BRUNO",
+                "x": 330,
+                "y": 1300,
+                "esc": 1.0,
+                "humor": "neutro",
+                "bracos": "segura",
+                "segura": "caixa"
+              }
+            ],
+            "linhas": [
+              {
+                "quem": "NARRADOR",
+                "texto": "[suspenseful] O Bruno vendia no marketplace. Mesmo produto do concorrente. Mesmo preço."
+              },
+              {
+                "quem": "BRUNO",
+                "texto": "[frustrated] Então me explica... por que só ele vende?"
+              }
+            ]
+          },
+          {
+            "dur": 2.4,
+            "fundo": "estoque",
+            "placa": "LOJA DO BRUNO",
+            "escuro": 0.45,
+            "titulo": "MAS SÓ O<br>CONCORRENTE<br>VENDIA",
+            "pessoas": [
+              {
+                "ref": "BRUNO",
+                "x": 330,
+                "y": 1300,
+                "esc": 1.0,
+                "humor": "triste",
+                "bracos": "baixo"
+              }
+            ],
+            "linhas": [
+              {
+                "quem": "NARRADOR",
+                "texto": "[whispering] A resposta estava bem na frente dele."
+              }
+            ]
+          },
+          {
+            "dur": 4.4,
+            "fundo": "sala",
+            "escuro": 0.55,
+            "fone": {
+              "x": 180,
+              "y": 160,
+              "w": 720,
+              "h": 1100,
+              "tipo": "anuncios",
+              "itens": [
+                {
+                  "titulo": "fone bluetooth bom barato",
+                  "preco": "R$ 89",
+                  "pro": false,
+                  "destaque": true
+                },
+                {
+                  "titulo": "Fone Bluetooth X10 Preto com Estojo de Carga",
+                  "preco": "R$ 89",
+                  "pro": true
+                }
+              ]
+            },
+            "linhas": [
+              {
+                "quem": "PAULA",
+                "texto": "[thoughtful] Bruno, olha os dois anúncios lado a lado."
+              },
+              {
+                "quem": "PAULA",
+                "texto": "[serious] O seu tem foto escura e um título que ninguém entende."
+              }
+            ]
+          },
+          {
+            "dur": 2.8,
+            "fundo": "estoque",
+            "placa": "LOJA DO BRUNO",
+            "pessoas": [
+              {
+                "ref": "BRUNO",
+                "x": 330,
+                "y": 1300,
+                "esc": 1.0,
+                "humor": "surpreso",
+                "bracos": "baixo"
+              },
+              {
+                "ref": "PAULA",
+                "x": 780,
+                "y": 1300,
+                "esc": 0.95,
+                "humor": "neutro",
+                "bracos": "baixo"
+              }
+            ],
+            "linhas": [
+              {
+                "quem": "BRUNO",
+                "texto": "[surprised] Nossa... olhando assim, nem eu compraria de mim."
+              },
+              {
+                "quem": "NARRADOR",
+                "texto": "O cliente confia em quem parece profissional."
+              }
+            ]
+          },
+          {
+            "dur": 4.4,
+            "fundo": "estoque",
+            "placa": "LOJA DO BRUNO",
+            "etiqueta": "DIAS DEPOIS",
+            "pessoas": [
+              {
+                "ref": "BRUNO",
+                "x": 300,
+                "y": 1300,
+                "esc": 0.95,
+                "humor": "feliz",
+                "bracos": "segura",
+                "celular": true
+              }
+            ],
+            "bolha": {
+              "texto": "Quero deixar minha loja no marketplace profissional"
+            },
+            "fone": {
+              "x": 560,
+              "y": 420,
+              "w": 440,
+              "h": 880,
+              "tipo": "anuncios",
+              "atraso": 0.9,
+              "itens": [
+                {
+                  "titulo": "Fone Bluetooth X10 Preto com Estojo",
+                  "preco": "R$ 89",
+                  "pro": true
+                },
+                {
+                  "titulo": "Fone Bluetooth X10 Branco com Estojo",
+                  "preco": "R$ 89",
+                  "pro": true
+                },
+                {
+                  "titulo": "Caixa de Som Portátil S2 À Prova d’Água",
+                  "preco": "R$ 129",
+                  "pro": true
+                }
+              ]
+            },
+            "linhas": [
+              {
+                "quem": "NARRADOR",
+                "texto": "Então o Bruno arrumou a vitrine, as fotos e os anúncios."
+              },
+              {
+                "quem": "BRUNO",
+                "texto": "[excited] Agora sim! Foto clara, título certo... parece loja de verdade!"
+              }
+            ]
+          },
+          {
+            "dur": 4.2,
+            "fundo": "estoque",
+            "placa": "LOJA DO BRUNO",
+            "coracoes": true,
+            "pessoas": [
+              {
+                "ref": "BRUNO",
+                "x": 380,
+                "y": 1300,
+                "esc": 1.0,
+                "humor": "feliz",
+                "bracos": "cima"
+              },
+              {
+                "ref": "PAULA",
+                "x": 790,
+                "y": 1300,
+                "esc": 0.95,
+                "humor": "feliz",
+                "bracos": "segura",
+                "celular": true
+              }
+            ],
+            "linhas": [
+              {
+                "quem": "PAULA",
+                "texto": "[happy] Bruno! Caiu mais uma venda!"
+              },
+              {
+                "quem": "BRUNO",
+                "texto": "[laughs] Separa que eu embalo!"
+              }
+            ]
+          },
+          {
+            "dur": 4.6,
+            "fim": true,
+            "linhas": [
+              {
+                "quem": "NARRADOR",
+                "texto": "E a sua loja... passa confiança pra quem compra?"
+              }
+            ]
+          }
+        ],
+        "fim": {
+          "titulo": "Vende no <i>Mercado Livre</i> ou na Shopee?",
+          "sub": "Vitrine, anúncios e gestão das campanhas dentro do marketplace.",
+          "botao": "Fale com a ELVANO",
+          "obs": "História ilustrativa, criada pela ELVANO."
+        },
+        "vozes": {
+          "NARRADOR": "Brian – Warm & Emotional Storyteller (vQCPlzZ469uqVHAX36TF)",
+          "BRUNO": "kleiton (ufKbp6DQTjFs6HQiL3T2)",
+          "PAULA": "Tatiana – Velvet Deep (l5wTjEH1vxiX3OmxRV3i)",
+          "modelo": "eleven_v4"
+        }
+      },
+      "legenda": "Mesmo produto. Mesmo preço. Por que só o concorrente vendia? 🛍️\n\nHistórias ELVANO · Ep. 3\n\nNo marketplace, foto, título e vitrine fazem o cliente confiar. Na ELVANO o trabalho é completo: visual da loja, anúncios e gestão das campanhas patrocinadas. Me chame no WhatsApp.\n\n💬 Vende em marketplace? Comente LOJA que eu te chamo para conversar.\n\n(História ilustrativa.)",
+      "hashtags": "#mercadolivre #shopee #lojavirtual #historiasdenegocio #empreendedorismo #negociolocal",
+      "substitui": "reel-dica-marketplace",
+      "stories": [
+        {
+          "modelo": "novo",
+          "titulo": "Histórias ELVANO · <i>Ep. 3</i>"
+        },
+        {
+          "modelo": "pergunta",
+          "pergunta": "No marketplace, você escolhe pela <i>foto ou pelo preço?</i>",
+          "opcoes": [
+            "Pela foto",
+            "Pelo preço"
+          ]
+        }
+      ]
+    },
+    {
+      "data": "2027-01-02",
+      "tipo": "post",
+      "modelo": "carrossel",
+      "id": "carrossel-como-funciona",
+      "dados": {
+        "etiqueta": "Como funciona",
+        "capa": {
+          "eyebrow": "Do primeiro contato ao site no ar",
+          "titulo": "Como é fazer um site <i>com a ELVANO</i>",
+          "sub": "Tudo direto comigo, pelo WhatsApp."
+        },
+        "slides": [
+          {
+            "icone": "msg",
+            "titulo": "Conversa pelo WhatsApp",
+            "texto": "Você me conta o que faz, onde atende e o que quer destacar."
+          },
+          {
+            "icone": "eye",
+            "titulo": "Prévia da página inicial",
+            "texto": "Eu monto a prévia com as cores e o jeito do seu negócio. Sem custo e sem compromisso."
+          },
+          {
+            "icone": "calendar",
+            "titulo": "Proposta por escrito",
+            "texto": "Se gostar, combinamos escopo, prazo e revisões por escrito antes de começar."
+          },
+          {
+            "icone": "check",
+            "titulo": "Site no ar",
+            "texto": "Você aprova, o site vai ao ar e eu te explico como usar. Se quiser, sigo cuidando dele todo mês."
+          }
+        ],
+        "final": {
+          "titulo": "Começamos pela prévia?",
+          "sub": "Me mande o nome e o segmento do seu negócio."
+        }
+      },
+      "legenda": "Como é fazer um site com a ELVANO, do primeiro contato ao site no ar. 👉 Arraste.\n\nO primeiro passo é a prévia da página inicial, que não tem custo. Me chame no WhatsApp pelo link da bio.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
+      "hashtags": "#sitesprofissionais #empreendedorismo",
+      "stories": [
+        {
+          "modelo": "novo",
+          "titulo": "Como é fazer um site <i>com a ELVANO</i>"
+        },
+        {
+          "modelo": "dica",
+          "titulo": "Comece pela <i>página inicial</i>",
+          "texto": "Quem você é, o que faz, onde fica e o botão do WhatsApp. Com isso, o cliente já sabe se você resolve o problema dele.",
+          "icone": "layers"
+        }
+      ]
+    },
+    {
+      "data": "2027-01-03",
+      "tipo": "reel",
+      "modelo": "pov",
+      "id": "reel-pov-unhas",
+      "dados": {
+        "gancho": "sua cliente procura *manicure perto de mim…*",
+        "busca": "manicure perto de mim",
+        "resultados": [
+          {
+            "nome": "Studio Bella Unhas",
+            "info": "4,8 · Site · Agendar"
+          },
+          {
+            "nome": "Espaço Nail Design",
+            "info": "4,7 · Site · WhatsApp"
+          },
+          {
+            "nome": "Unhas & Cia",
+            "info": "4,6 · Site · Agendar"
+          }
+        ],
+        "aviso": "E o seu estúdio? <b>Não apareceu.</b>",
+        "frase_sem": "Ela agendou <i>com outra.</i>",
+        "frase_com": "Com site próprio, <i>você aparece.</i>",
+        "segmento": "unhas",
+        "nome_segmento": "Estúdio de unhas",
+        "cta_titulo": "Quer ver como ficaria o <i>site do seu estúdio?</i>",
+        "cta_sub": "Comente PRÉVIA ou me chame no WhatsApp.",
+        "narracao": [
+          {
+            "parte": "G",
+            "texto": "Imagina: a sua cliente procura manicure perto de mim..."
+          },
+          {
+            "parte": "B",
+            "texto": "E aparecem outros estúdios, com avaliações e botão para agendar."
+          },
+          {
+            "parte": "B",
+            "texto": "O seu não aparece. E ela agenda com outra.",
+            "em": 4.2
+          },
+          {
+            "parte": "S",
+            "texto": "Com site próprio, o seu estúdio tem mais chance de ser encontrado... e escolhido.",
+            "em": 0.5
+          },
+          {
+            "parte": "C",
+            "texto": "Quer ver como ficaria o seu? Comente prévia, ou chame a ELVANO no WhatsApp.",
+            "em": 0.4
+          }
         ]
-       ],
-       "destaque": [
-        "Forno da Vila",
-        "Nenhum site encontrado"
-       ]
       },
-      "linhas": [
-       {
-        "quem": "DAVI",
-        "texto": "[shocked] Vó... a sua pizzaria nem aparece no Google!"
-       },
-       {
-        "quem": "RITA",
-        "texto": "[surprised] Como assim, não aparece?!"
-       }
-      ]
-     },
-     {
-      "fundo": "pizzaria",
-      "escuro": 0.3,
-      "pessoas": [
-       {
-        "ref": "RITA",
-        "x": 300,
-        "y": 1240,
-        "esc": 0.95,
-        "humor": "surpreso",
-        "bracos": "baixo"
-       },
-       {
-        "ref": "DAVI",
-        "x": 780,
-        "y": 1240,
-        "esc": 0.95,
-        "humor": "neutro",
-        "bracos": "segura",
-        "celular": true
-       }
-      ],
-      "linhas": [
-       {
-        "quem": "DAVI",
-        "texto": "[serious] O cliente procura, não te acha... e pede no concorrente."
-       }
-      ]
-     },
-     {
-      "dur": 4.4,
-      "fundo": "pizzaria",
-      "etiqueta": "DIAS DEPOIS",
-      "pessoas": [
-       {
-        "ref": "RITA",
-        "x": 300,
-        "y": 1240,
-        "esc": 0.95,
-        "humor": "feliz",
-        "bracos": "segura",
-        "celular": true
-       }
-      ],
-      "bolha": {
-       "texto": "Oi! Quero ver uma prévia do site da minha pizzaria 🍕"
-      },
-      "fone": {
-       "x": 560,
-       "y": 420,
-       "w": 440,
-       "h": 880,
-       "tipo": "site",
-       "segmento": "pizzaria",
-       "atraso": 0.9
-      },
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "Então a Rita pediu uma prévia do site da pizzaria."
-       },
-       {
-        "quem": "RITA",
-        "texto": "[excited] Olha só, Davi! Cardápio, endereço... e o botão do WhatsApp!"
-       }
-      ]
-     },
-     {
-      "dur": 4.2,
-      "fundo": "pizzaria",
-      "cheio": true,
-      "coracoes": true,
-      "pessoas": [
-       {
-        "ref": "RITA",
-        "x": 600,
-        "y": 1240,
-        "esc": 1.0,
-        "humor": "feliz",
-        "bracos": "cima"
-       },
-       {
-        "ref": "DAVI",
-        "x": 900,
-        "y": 1240,
-        "esc": 0.85,
-        "humor": "feliz",
-        "bracos": "baixo"
-       }
-      ],
-      "fone": {
-       "x": 60,
-       "y": 300,
-       "w": 360,
-       "h": 720,
-       "tipo": "site",
-       "segmento": "pizzaria",
-       "atraso": 0.2
-      },
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "[warmly] E no sábado seguinte..."
-       },
-       {
-        "quem": "RITA",
-        "texto": "[laughs] Chegou pedido pelo WhatsApp! Davi, vem me ajudar!"
-       }
-      ],
-      "etiqueta": "SÁBADO SEGUINTE"
-     },
-     {
-      "dur": 4.6,
-      "fim": true,
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "E o seu negócio... aparece quando o cliente procura?"
-       }
-      ]
-     }
-    ],
-    "fim": {
-     "obs": "História ilustrativa. Forno da Vila é um modelo de site da ELVANO.",
-     "titulo": "E o seu negócio <i>aparece</i> quando o cliente procura?"
-    },
-    "vozes": {
-     "NARRADOR": "Brian – Warm & Emotional Storyteller (vQCPlzZ469uqVHAX36TF)",
-     "RITA": "Ester – Natural e envolvente (tafm7ExcoJRarAhYvRDv)",
-     "DAVI": "Pedro – Expressive Brazilian Portuguese (nttpiX4gdPfWKzBEKOzX)",
-     "modelo": "eleven_v4"
-    }
-   },
-   "legenda": "Todo sábado, a pizzaria da Rita ficava vazia… e ninguém sabia por quê. 🍕👀\n\nHistórias ELVANO · Ep. 1\n\nSe o seu negócio não aparece quando o cliente procura, ele pede no concorrente. Quer ver como o site do seu negócio pode ficar? Eu monto a prévia da página inicial, sem custo. Link na bio.\n\n(História ilustrativa.)",
-   "hashtags": "#pizzaria #delivery #historiasdenegocio #empreendedorismo #negociolocal",
-   "substitui": "reel-dica-sinais-precisa-de-site",
-   "stories": [
-    {
-     "modelo": "novo",
-     "titulo": "Histórias ELVANO · <i>Ep. 1</i>"
-    },
-    {
-     "modelo": "cta",
-     "titulo": "Quer ver como ficaria o <i>site do seu negócio?</i>",
-     "texto": "Eu monto a prévia da página inicial e te mando no WhatsApp, sem custo.",
-     "palavra": "PRÉVIA"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-25",
-   "tipo": "reel",
-   "modelo": "historia",
-   "id": "historia-natal-frutas",
-   "tema": "Especial de Natal: amigo secreto no estúdio de unhas (versão frutas, 3D com IA)",
-   "narracao": "Vozes da ElevenLabs (Bia: Alice; Ju: Celina), já mixadas no vídeo.",
-   "legenda": "Amigo secreto no estúdio de unhas: uma ganhou meia… e a outra ganhou o presente que fez ela chorar. 🎁😭\n\nHistórias ELVANO · Especial de Natal\n\nMarca aquela amiga que merece um presente desses 👇\n\nFeliz Natal! Que 2027 chegue com a agenda cheia. Quer ver como ficaria o site do seu negócio? A prévia não tem custo.\n\n💬 Comente PRÉVIA que eu te mostro.\n\n(História ilustrativa.)",
-   "hashtags": "#amigosecreto #feliznatal #nails #nailsdesigner #manicure #historiasdenegocio",
-   "obs": "Versão curta (~30 s) no estilo das novelinhas de frutas, pedida pelo Guilherme em 24/12 (a de 51 s estava longa). Cenas geradas com IA (ElevenLabs, gemini-nano-banana-3); vozes reaproveitadas da versão anterior.",
-   "stories": [
-    {
-     "modelo": "novo",
-     "titulo": "Histórias ELVANO · <i>Especial de Natal</i>"
-    },
-    {
-     "modelo": "cta",
-     "titulo": "Que presente o <i>seu negócio</i> vai ganhar em 2027?",
-     "texto": "Eu monto a prévia da página inicial do seu negócio, sem custo.",
-     "palavra": "PRÉVIA"
-    }
-   ],
-   "dados": {
-    "episodio": "Histórias ELVANO · Especial de Natal",
-    "personagens": {
-     "JU": {
-      "pele": "#e0ac69",
-      "camisa": "#f06292",
-      "calca": "#3a2a4a",
-      "cabelo": "#2b1d14",
-      "tipo": "longo",
-      "nome": "JU",
-      "cor": "#FF8FC7"
-     },
-     "BIA": {
-      "pele": "#f1c27d",
-      "camisa": "#7e57c2",
-      "calca": "#26324a",
-      "cabelo": "#c98b3a",
-      "tipo": "longo",
-      "nome": "BIA",
-      "cor": "#C3B1FF"
-     },
-     "CARLA": {
-      "pele": "#8d5524",
-      "camisa": "#26a69a",
-      "calca": "#1f3b2c",
-      "cabelo": "#111111",
-      "tipo": "coque",
-      "nome": "CARLA",
-      "cor": "#7CF0A0"
-     },
-     "NARRADOR": {
-      "nome": "",
-      "cor": "#FFFFFF"
-     }
-    },
-    "vozes": {
-     "NARRADOR": "vQCPlzZ469uqVHAX36TF",
-     "JU": "oOGHmureaquK8vYEBdgu",
-     "BIA": "xMGbstDe7gGBMg3DqxOc",
-     "CARLA": "n2a9VtkZLl8j1FSXHsL7",
-     "modelo": "eleven_v4"
-    },
-    "cenas": [
-     {
-      "img": "/reels/imagens/historia-natal-frutas/c1.jpg",
-      "etiqueta": "AMIGO SECRETO",
-      "linhas": [
-       {
-        "quem": "BIA",
-        "texto": "[sassy] Gente, se eu ganhar meia de novo esse ano... eu vou embora!",
-        "reacao": {
-         "texto": "👀",
-         "x": 470,
-         "y": 380,
-         "rot": 0
-        }
-       }
-      ]
-     },
-     {
-      "img": "/reels/imagens/historia-natal-frutas/c2.jpg",
-      "linhas": [
-       {
-        "quem": "BIA",
-        "texto": "[shocked] Não. Acredito. Meia?! De novo?!",
-        "reacao": {
-         "texto": "MEIA?!",
-         "x": 60,
-         "y": 360,
-         "rot": -10,
-         "cor": "#FF5A5A"
-        }
-       },
-       {
-        "quem": "JU",
-        "texto": "[laughs] Amiga, pelo menos essa tem rena!",
-        "reacao": {
-         "texto": "KKKKK",
-         "x": 560,
-         "y": 400,
-         "rot": 8
-        }
-       }
-      ]
-     },
-     {
-      "img": "/reels/imagens/historia-natal-frutas/c3.jpg",
-      "etiqueta": "O PRESENTE DA CARLA",
-      "fone": {
-       "x": 730,
-       "y": 430,
-       "w": 320,
-       "h": 640,
-       "tipo": "site",
-       "segmento": "unhas",
-       "atraso": 0.2
-      },
-      "linhas": [
-       {
-        "quem": "JU",
-        "texto": "[gasps] O quê?! Para tudo! Esse é o meu estúdio?!",
-        "reacao": {
-         "texto": "O QUÊ?!",
-         "x": 50,
-         "y": 330,
-         "rot": -8
-        }
-       }
-      ]
-     },
-     {
-      "img": "/reels/imagens/historia-natal-frutas/c4.jpg",
-      "linhas": [
-       {
-        "quem": "JU",
-        "texto": "[crying] Gente... eu tô chorando! É o melhor presente do ano!",
-        "reacao": {
-         "texto": "😭💅",
-         "x": 600,
-         "y": 330,
-         "rot": 0
-        }
-       },
-       {
-        "quem": "BIA",
-        "texto": "[sarcastic] Ah, que lindo. Ela ganha site... e eu ganho meia.",
-        "reacao": {
-         "texto": "E EU?!",
-         "x": 50,
-         "y": 430,
-         "rot": -6,
-         "cor": "#C3B1FF"
-        }
-       }
-      ]
-     },
-     {
-      "fim": true,
-      "dur": 3.2,
-      "linhas": []
-     }
-    ],
-    "fim": {
-     "ep": "Especial de Natal",
-     "titulo": "Que presente o <i>seu negócio</i> vai ganhar em 2027?",
-     "sub": "Feliz Natal! Eu monto a prévia da página inicial do seu negócio, sem custo e sem compromisso.",
-     "botao": "Peça a sua prévia",
-     "obs": "História ilustrativa, criada pela ELVANO."
-    },
-    "legenda_y": 1560
-   }
-  },
-  {
-   "data": "2026-12-26",
-   "tipo": "post",
-   "modelo": "carrossel",
-   "id": "carrossel-instagram-e-site",
-   "dados": {
-    "etiqueta": "Dica",
-    "capa": {
-     "eyebrow": "Já tenho Instagram",
-     "titulo": "Por que ter <i>site e Instagram</i>",
-     "sub": "Os dois não competem. Cada um faz uma parte do trabalho."
-    },
-    "slides": [
-     {
-      "icone": "smartphone",
-      "titulo": "O Instagram mostra o dia a dia",
-      "texto": "Posts e stories aproximam você de quem já te segue e mostram o seu trabalho acontecendo."
-     },
-     {
-      "icone": "search",
-      "titulo": "O site aparece no Google",
-      "texto": "Quem ainda não te conhece procura no Google. É lá que o site trabalha por você."
-     },
-     {
-      "icone": "check",
-      "titulo": "O site é seu",
-      "texto": "Algoritmo muda e conta pode ser bloqueada. O site e o endereço continuam sendo do seu negócio."
-     },
-     {
-      "icone": "layers",
-      "titulo": "Um leva ao outro",
-      "texto": "Link do site na bio, botão do Instagram no site. Os dois juntos passam mais confiança."
-     }
-    ],
-    "final": {
-     "titulo": "Quer ver como ficaria o seu site?",
-     "sub": "Eu monto a prévia da página inicial com as cores e o jeito do seu Instagram."
-    }
-   },
-   "legenda": "\"Já tenho Instagram, preciso de site?\" É a pergunta que eu mais escuto. Arraste para ver por que os dois funcionam melhor juntos. 👉\n\nSe quiser ver como ficaria o site do seu negócio, me chame no WhatsApp. A prévia não tem custo.",
-   "hashtags": "#instagramparanegocios #sitesprofissionais #marketinglocal",
-   "stories": [
-    {
-     "modelo": "novo",
-     "titulo": "Por que ter <i>site e Instagram</i>"
-    },
-    {
-     "modelo": "dica",
-     "titulo": "Confira o <i>link da bio</i>",
-     "texto": "Abra o link da sua bio agora: ele leva para onde o cliente precisa? Site, cardápio ou WhatsApp.",
-     "icone": "search"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-27",
-   "tipo": "post",
-   "modelo": "unico",
-   "id": "post-reformulacao",
-   "dados": {
-    "etiqueta": "Reformulação",
-    "eyebrow": "Já tem site?",
-    "titulo": "Site lento ou antigo também <i>afasta cliente.</i>",
-    "sub": "Se o seu site demora para abrir no celular ou está com cara de antigo, eu reformulo mantendo o endereço e o que já funciona.",
-    "cta": "Peça a prévia do novo visual",
-    "tam_titulo": 96
-   },
-   "legenda": "Ter site é ótimo. Mas se ele demora para abrir no celular, está desatualizado ou difícil de navegar, muita gente desiste antes de te chamar.\n\nNa reformulação, o site ganha visual novo e fica mais rápido, mantendo o mesmo endereço. Me mande o link do seu site que eu te mostro como ele poderia ficar.",
-   "hashtags": "#reformulacaodesite #sitesprofissionais",
-   "stories": [
-    {
-     "modelo": "novo",
-     "titulo": "Site lento ou antigo também <i>afasta cliente</i>"
-    },
-    {
-     "modelo": "cta",
-     "titulo": "Seu site está <i>lento ou antigo?</i>",
-     "texto": "Me mande o link e eu te mostro como ele pode ficar, com visual novo e no mesmo endereço.",
-     "palavra": "SITE"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-28",
-   "tipo": "reel",
-   "modelo": "historia",
-   "id": "historia-ep2-salao",
-   "tema": "Os clientes entravam no site… e saíam em 3 segundos",
-   "narracao": "Vozes geradas na ElevenLabs (narrador e personagens), já mixadas no vídeo. Roteiro: ver dados.cenas[].linhas.",
-   "dados": {
-    "episodio": "Histórias ELVANO · Ep. 2",
-    "personagens": {
-     "CARLA": {
-      "pele": "#c68642",
-      "camisa": "#3b2230",
-      "calca": "#3b2230",
-      "cabelo": "#1b1b1b",
-      "tipo": "longo",
-      "avental": "#b76e79",
-      "cor": "#FF9FC8",
-      "nome": "CARLA"
-     },
-     "BIA": {
-      "pele": "#f1c27d",
-      "camisa": "#ff9800",
-      "calca": "#26324a",
-      "cabelo": "#8d5524",
-      "tipo": "longo",
-      "cor": "#7CF0A0",
-      "nome": "BIA"
-     },
-     "NARRADOR": {
-      "nome": "",
-      "cor": "#FFFFFF"
-     }
-    },
-    "cenas": [
-     {
-      "dur": 4.4,
-      "fundo": "salao",
-      "placa": "STUDIO CARLA",
-      "etiqueta": "SEGUNDA, 10H",
-      "pessoas": [
-       {
-        "ref": "CARLA",
-        "x": 540,
-        "y": 1260,
-        "esc": 1.05,
-        "humor": "neutro",
-        "bracos": "baixo"
-       }
-      ],
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "[suspenseful] O salão da Carla tinha tudo: cadeira boa, produto bom... e até site."
-       },
-       {
-        "quem": "CARLA",
-        "texto": "[sighs] Então por que a minha agenda tá vazia de novo?"
-       }
-      ]
-     },
-     {
-      "dur": 2.2,
-      "fundo": "salao",
-      "placa": "STUDIO CARLA",
-      "escuro": 0.45,
-      "titulo": "O QUE ESTAVA<br>ACONTECENDO?",
-      "pessoas": [
-       {
-        "ref": "CARLA",
-        "x": 540,
-        "y": 1260,
-        "esc": 1.05,
-        "humor": "neutro",
-        "bracos": "baixo"
-       }
-      ],
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "[whispering] O problema estava no celular das clientes."
-       }
-      ]
-     },
-     {
-      "dur": 4.4,
-      "fundo": "sala",
-      "etiqueta": "NO CELULAR DA CLIENTE",
-      "pessoas": [
-       {
-        "ref": "BIA",
-        "x": 330,
-        "y": 1560,
-        "esc": 0.95,
-        "humor": "neutro",
-        "bracos": "segura",
-        "celular": true
-       }
-      ],
-      "fone": {
-       "x": 560,
-       "y": 300,
-       "w": 450,
-       "h": 900,
-       "tipo": "lento",
-       "texto": "Carregando...",
-       "atraso": 0.6
-      },
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "Do outro lado da cidade, a Bia procurava um salão."
-       },
-       {
-        "quem": "BIA",
-        "texto": "[impatient] Vai, abre... abre logo..."
-       }
-      ]
-     },
-     {
-      "dur": 2.8,
-      "fundo": "sala",
-      "escuro": 0.55,
-      "pessoas": [
-       {
-        "ref": "BIA",
-        "x": 540,
-        "y": 1560,
-        "esc": 0.95,
-        "humor": "triste",
-        "bracos": "baixo"
-       }
-      ],
-      "linhas": [
-       {
-        "quem": "BIA",
-        "texto": "[annoyed] Ah, desisto. Vou no outro, que abre rapidinho."
-       },
-       {
-        "quem": "NARRADOR",
-        "texto": "[serious] Três segundos. Foi o tempo que ela esperou."
-       }
-      ]
-     },
-     {
-      "fundo": "salao",
-      "placa": "STUDIO CARLA",
-      "escuro": 0.25,
-      "pessoas": [
-       {
-        "ref": "CARLA",
-        "x": 300,
-        "y": 1260,
-        "esc": 0.95,
-        "humor": "surpreso",
-        "bracos": "segura",
-        "celular": true
-       }
-      ],
-      "fone": {
-       "x": 560,
-       "y": 300,
-       "w": 450,
-       "h": 900,
-       "tipo": "lento",
-       "texto": "Carregando..."
-      },
-      "linhas": [
-       {
-        "quem": "CARLA",
-        "texto": "[shocked] Gente... o meu site demora tudo isso pra abrir?!"
-       }
-      ]
-     },
-     {
-      "dur": 4.4,
-      "fundo": "salao",
-      "placa": "STUDIO CARLA",
-      "etiqueta": "DIAS DEPOIS",
-      "pessoas": [
-       {
-        "ref": "CARLA",
-        "x": 300,
-        "y": 1260,
-        "esc": 0.95,
-        "humor": "feliz",
-        "bracos": "segura",
-        "celular": true
-       }
-      ],
-      "bolha": {
-       "texto": "Meu site está lento. Dá pra deixar ele novo e rápido?"
-      },
-      "fone": {
-       "x": 560,
-       "y": 420,
-       "w": 440,
-       "h": 880,
-       "tipo": "minisite",
-       "atraso": 0.9,
-       "marca": "Studio Carla",
-       "fundo": "#FBF4F1",
-       "texto": "#3B2230",
-       "cor": "#B76E79",
-       "etiqueta": "Cabelo · Cotia",
-       "titulo": "Seu cabelo do jeito que você imaginou",
-       "sub": "Corte, cor e escova com hora marcada.",
-       "botao": "Agendar horário"
-      },
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "Então a Carla reformulou o site. Mesmo endereço, visual novo."
-       },
-       {
-        "quem": "CARLA",
-        "texto": "[excited] Abriu na hora! E o botão de agendar vai direto pro WhatsApp!"
-       }
-      ]
-     },
-     {
-      "dur": 4.2,
-      "fundo": "salao",
-      "placa": "STUDIO CARLA",
-      "cheio": true,
-      "coracoes": true,
-      "pessoas": [
-       {
-        "ref": "CARLA",
-        "x": 380,
-        "y": 1260,
-        "esc": 1.0,
-        "humor": "feliz",
-        "bracos": "cima"
-       },
-       {
-        "ref": "BIA",
-        "x": 780,
-        "y": 1260,
-        "esc": 0.92,
-        "humor": "feliz",
-        "bracos": "baixo"
-       }
-      ],
-      "linhas": [
-       {
-        "quem": "BIA",
-        "texto": "[happy] Oi, Carla! Vi seu site. Tem horário amanhã?"
-       },
-       {
-        "quem": "CARLA",
-        "texto": "[laughs] Tenho sim! Pode vir!"
-       }
-      ]
-     },
-     {
-      "dur": 4.6,
-      "fim": true,
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "E o seu site... abre rápido no celular do cliente?"
-       }
-      ]
-     }
-    ],
-    "fim": {
-     "titulo": "Seu site abre <i>rápido</i> no celular?",
-     "sub": "Eu reformulo mantendo o endereço e o que já funciona. Me mande o link.",
-     "botao": "Peça a prévia do novo visual",
-     "obs": "História ilustrativa, criada pela ELVANO."
-    },
-    "vozes": {
-     "NARRADOR": "Brian – Warm & Emotional Storyteller (vQCPlzZ469uqVHAX36TF)",
-     "CARLA": "Rafaella – Deep & Natural (J7YJHN3HA03m6jg4lzBk)",
-     "BIA": "Teresinha – Energetic Teacher (zgJtwLCCTv9gwvuazaOj)",
-     "modelo": "eleven_v4"
-    }
-   },
-   "legenda": "A Carla tinha site… mas a agenda vivia vazia. O que estava acontecendo? 💇‍♀️\n\nHistórias ELVANO · Ep. 2\n\nSite lento no celular faz o cliente desistir antes de te chamar. Na reformulação, o site ganha visual novo e fica rápido, mantendo o mesmo endereço. Me mande o link do seu site.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.\n\n(História ilustrativa.)",
-   "hashtags": "#salaodebeleza #reformulacaodesite #historiasdenegocio #empreendedorismo #negociolocal",
-   "substitui": "reel-antes-depois-negocio-site",
-   "stories": [
-    {
-     "modelo": "novo",
-     "titulo": "Histórias ELVANO · <i>Ep. 2</i>"
-    },
-    {
-     "modelo": "pergunta",
-     "pergunta": "Você já desistiu de um site que <i>demorou para abrir?</i>",
-     "opcoes": [
-      "Já, várias vezes",
-      "Nunca"
-     ]
-    }
-   ]
-  },
-  {
-   "data": "2026-12-29",
-   "tipo": "post",
-   "modelo": "carrossel",
-   "id": "carrossel-checklist-2027",
-   "dados": {
-    "etiqueta": "Checklist",
-    "capa": {
-     "eyebrow": "Fim de ano",
-     "titulo": "Seu site está pronto <i>para 2027?</i>",
-     "sub": "Cinco pontos para conferir em 2 minutos."
-    },
-    "slides": [
-     {
-      "icone": "smartphone",
-      "titulo": "Abre rápido no celular",
-      "texto": "A maioria das visitas vem do celular. Se demora, a pessoa volta para o Google."
-     },
-     {
-      "icone": "msg",
-      "titulo": "Tem botão de WhatsApp em todas as páginas",
-      "texto": "Quem quer falar com você não deveria precisar procurar o número."
-     },
-     {
-      "icone": "pin",
-      "titulo": "Mostra endereço, horário e mapa",
-      "texto": "Atualizados, incluindo os horários de feriado."
-     },
-     {
-      "icone": "image",
-      "titulo": "Tem fotos reais e recentes",
-      "texto": "Do espaço, da equipe e do trabalho. Foto antiga passa a impressão de negócio parado."
-     },
-     {
-      "icone": "search",
-      "titulo": "Aparece quando buscam o seu nome",
-      "texto": "Pesquise o nome do seu negócio no Google e veja o que aparece primeiro."
-     }
-    ],
-    "final": {
-     "titulo": "Faltou algum item?",
-     "sub": "Eu te ajudo a resolver. Se ainda não tem site, peça a prévia da sua página inicial."
-    }
-   },
-   "legenda": "Checklist de fim de ano: o seu site está pronto para 2027? ✅\n\nSalve para conferir com calma. Se faltou algum item, ou se você ainda não tem site, me chame no WhatsApp.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
-   "hashtags": "#checklist #sitesprofissionais #planejamento2027",
-   "stories": [
-    {
-     "modelo": "novo",
-     "titulo": "Seu site está pronto <i>para 2027?</i>"
-    },
-    {
-     "modelo": "dica",
-     "titulo": "Horário de <i>fim de ano</i>",
-     "texto": "Vai mudar o horário nas festas? Avise no perfil do Google, no Instagram e no site, para o cliente não dar com a porta fechada.",
-     "icone": "clock"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-30",
-   "tipo": "reel",
-   "modelo": "site",
-   "id": "reel-site-dentista",
-   "dados": {
-    "segmento": "odontologia",
-    "nome_segmento": "Clínica odontológica",
-    "eyebrow": "Clínicas e consultórios",
-    "gancho": "Como seria o site da *sua clínica?*"
-   },
-   "legenda": "Como seria o site da sua clínica? 🦷\n\nTratamentos, equipe, convênios e agendamento de avaliação a um toque, com um visual claro que transmite cuidado.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/odontologia\n\nPeça a prévia do site da sua clínica, sem custo. Link na bio.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
-   "hashtags": "#odontologia #clinicaodontologica #dentista",
-   "stories": [
-    {
-     "modelo": "novo",
-     "titulo": "Como seria o site da <i>sua clínica?</i>"
-    },
-    {
-     "modelo": "cta",
-     "titulo": "Tem clínica ou <i>consultório?</i>",
-     "texto": "Eu monto a prévia da página inicial do seu site e te mando no WhatsApp, sem custo.",
-     "palavra": "PRÉVIA"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-31",
-   "tipo": "post",
-   "modelo": "data",
-   "id": "post-ano-novo",
-   "dados": {
-    "etiqueta": "Boas festas",
-    "icone": "sparkle",
-    "eyebrow": "31 de dezembro",
-    "titulo": "Feliz <i>2027</i>",
-    "sub": "Que o novo ano traga mais clientes, mais projetos e um site à altura do seu negócio."
-   },
-   "legenda": "Feliz 2027! ✨\n\nQue o novo ano venha com mais clientes, mais projetos e muitas conquistas para o seu negócio. A ELVANO segue por aqui para ajudar.\n\nGuilherme, ELVANO",
-   "hashtags": "",
-   "stories": [
-    {
-     "modelo": "novo",
-     "titulo": "Feliz <i>2027</i>"
-    },
-    {
-     "modelo": "passos",
-     "titulo": "Para 2027: <i>fácil de encontrar</i>",
-     "passos": [
-      "Perfil no Google com horário, fotos e telefone certos.",
-      "Instagram com cara de marca.",
-      "Site com o botão do WhatsApp à vista."
-     ],
-     "etiqueta": "Para 2027"
-    }
-   ]
-  },
-  {
-   "data": "2027-01-01",
-   "tipo": "reel",
-   "modelo": "historia",
-   "id": "historia-ep3-marketplace",
-   "tema": "Mesmo produto, mesmo preço… por que só o concorrente vendia?",
-   "narracao": "Vozes geradas na ElevenLabs (narrador e personagens), já mixadas no vídeo. Roteiro: ver dados.cenas[].linhas.",
-   "dados": {
-    "episodio": "Histórias ELVANO · Ep. 3",
-    "personagens": {
-     "BRUNO": {
-      "pele": "#e0ac69",
-      "camisa": "#3483fa",
-      "calca": "#24324a",
-      "cabelo": "#2b1d14",
-      "tipo": "curto",
-      "cor": "#7FB2FF",
-      "nome": "BRUNO"
-     },
-     "PAULA": {
-      "pele": "#c68642",
-      "camisa": "#22a06b",
-      "calca": "#24324a",
-      "cabelo": "#1b1b1b",
-      "tipo": "longo",
-      "cor": "#7CF0A0",
-      "nome": "PAULA"
-     },
-     "NARRADOR": {
-      "nome": "",
-      "cor": "#FFFFFF"
-     }
-    },
-    "cenas": [
-     {
-      "dur": 4.4,
-      "fundo": "estoque",
-      "placa": "LOJA DO BRUNO",
-      "etiqueta": "MERCADO LIVRE",
-      "pessoas": [
-       {
-        "ref": "BRUNO",
-        "x": 330,
-        "y": 1300,
-        "esc": 1.0,
-        "humor": "neutro",
-        "bracos": "segura",
-        "segura": "caixa"
-       }
-      ],
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "[suspenseful] O Bruno vendia no marketplace. Mesmo produto do concorrente. Mesmo preço."
-       },
-       {
-        "quem": "BRUNO",
-        "texto": "[frustrated] Então me explica... por que só ele vende?"
-       }
-      ]
-     },
-     {
-      "dur": 2.4,
-      "fundo": "estoque",
-      "placa": "LOJA DO BRUNO",
-      "escuro": 0.45,
-      "titulo": "MAS SÓ O<br>CONCORRENTE<br>VENDIA",
-      "pessoas": [
-       {
-        "ref": "BRUNO",
-        "x": 330,
-        "y": 1300,
-        "esc": 1.0,
-        "humor": "triste",
-        "bracos": "baixo"
-       }
-      ],
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "[whispering] A resposta estava bem na frente dele."
-       }
-      ]
-     },
-     {
-      "dur": 4.4,
-      "fundo": "sala",
-      "escuro": 0.55,
-      "fone": {
-       "x": 180,
-       "y": 160,
-       "w": 720,
-       "h": 1100,
-       "tipo": "anuncios",
-       "itens": [
+      "legenda": "POV: sua cliente procura \"manicure perto de mim\"… e quem aparece é a concorrência. 💅\n\nQuando o seu estúdio tem site próprio, com serviços, fotos e botão para agendar, ele tem mais chance de ser encontrado e escolhido.\n\n(Os nomes da busca são ilustrativos. O site do vídeo é um modelo da ELVANO.)\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
+      "hashtags": "#nailsdesigner #manicure #pov",
+      "stories": [
         {
-         "titulo": "fone bluetooth bom barato",
-         "preco": "R$ 89",
-         "pro": false,
-         "destaque": true
+          "modelo": "novo",
+          "titulo": "POV: sua cliente procura <i>manicure perto de mim</i>"
         },
         {
-         "titulo": "Fone Bluetooth X10 Preto com Estojo de Carga",
-         "preco": "R$ 89",
-         "pro": true
+          "modelo": "cta",
+          "titulo": "Tem estúdio de unhas <i>ou salão?</i>",
+          "texto": "Eu monto a prévia do seu site e te mando no WhatsApp, sem custo.",
+          "palavra": "PRÉVIA"
         }
-       ]
-      },
-      "linhas": [
-       {
-        "quem": "PAULA",
-        "texto": "[thoughtful] Bruno, olha os dois anúncios lado a lado."
-       },
-       {
-        "quem": "PAULA",
-        "texto": "[serious] O seu tem foto escura e um título que ninguém entende."
-       }
       ]
-     },
-     {
-      "dur": 2.8,
-      "fundo": "estoque",
-      "placa": "LOJA DO BRUNO",
-      "pessoas": [
-       {
-        "ref": "BRUNO",
-        "x": 330,
-        "y": 1300,
-        "esc": 1.0,
-        "humor": "surpreso",
-        "bracos": "baixo"
-       },
-       {
-        "ref": "PAULA",
-        "x": 780,
-        "y": 1300,
-        "esc": 0.95,
-        "humor": "neutro",
-        "bracos": "baixo"
-       }
-      ],
-      "linhas": [
-       {
-        "quem": "BRUNO",
-        "texto": "[surprised] Nossa... olhando assim, nem eu compraria de mim."
-       },
-       {
-        "quem": "NARRADOR",
-        "texto": "O cliente confia em quem parece profissional."
-       }
-      ]
-     },
-     {
-      "dur": 4.4,
-      "fundo": "estoque",
-      "placa": "LOJA DO BRUNO",
-      "etiqueta": "DIAS DEPOIS",
-      "pessoas": [
-       {
-        "ref": "BRUNO",
-        "x": 300,
-        "y": 1300,
-        "esc": 0.95,
-        "humor": "feliz",
-        "bracos": "segura",
-        "celular": true
-       }
-      ],
-      "bolha": {
-       "texto": "Quero deixar minha loja no marketplace profissional"
+    }
+  ],
+  "reserva": [
+    {
+      "data": "2027-01-03",
+      "tipo": "post",
+      "modelo": "unico",
+      "id": "post-design-instagram",
+      "dados": {
+        "etiqueta": "Design",
+        "eyebrow": "Design para Instagram e anúncios",
+        "titulo": "Seu Instagram também pode ter <i>cara de marca.</i>",
+        "sub": "Organizo o visual do feed, crio modelos de posts e stories e as artes para os seus anúncios no Meta e no Google.",
+        "cta": "Fale comigo",
+        "tam_titulo": 96
       },
-      "fone": {
-       "x": 560,
-       "y": 420,
-       "w": 440,
-       "h": 880,
-       "tipo": "anuncios",
-       "atraso": 0.9,
-       "itens": [
+      "legenda": "Um feed organizado, com cores e fontes da sua marca, passa mais confiança antes mesmo de a pessoa ler qualquer coisa.\n\nNo design para Instagram eu cuido da direção visual do perfil, crio modelos de posts e stories para você usar no dia a dia e as artes nos formatos certos para anúncios no Meta e no Google. Me chame no WhatsApp.",
+      "hashtags": "#designparainstagram #identidadevisual #socialmedia",
+      "motivo": "Trocado por Reels sem rosto em 21/12 (plano de crescimento)"
+    },
+    {
+      "tipo": "reel",
+      "modelo": "site",
+      "id": "reel-site-unhas",
+      "dados": {
+        "segmento": "unhas",
+        "nome_segmento": "Estúdio de unhas",
+        "eyebrow": "Estúdios de beleza",
+        "gancho": "Como seria o site do *seu estúdio?*"
+      },
+      "legenda": "Como seria o site do seu estúdio? 💅\n\nServiços com valores, galeria de trabalhos e botão para agendar direto pelo WhatsApp.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/unhas\n\nQuer ver o do seu negócio? A prévia não tem custo.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu estúdio.",
+      "hashtags": "#nailsdesigner #manicure #esteticacotia #granjaviana",
+      "stories": [
         {
-         "titulo": "Fone Bluetooth X10 Preto com Estojo",
-         "preco": "R$ 89",
-         "pro": true
+          "modelo": "novo",
+          "titulo": "Como seria o site do <i>seu estúdio?</i>"
         },
         {
-         "titulo": "Fone Bluetooth X10 Branco com Estojo",
-         "preco": "R$ 89",
-         "pro": true
+          "modelo": "pergunta",
+          "pergunta": "Seu cliente <i>agenda</i> por onde?",
+          "opcoes": [
+            "WhatsApp",
+            "Instagram",
+            "Telefone"
+          ]
+        }
+      ],
+      "obs_reserva": "Saiu do dia 25/12 (Natal) em 23/12, a pedido do Guilherme. Usar numa data de janeiro."
+    },
+    {
+      "data": "2026-12-25",
+      "tipo": "reel",
+      "modelo": "historia",
+      "id": "historia-natal-amigo-secreto",
+      "tema": "Especial de Natal: o amigo secreto do estúdio de unhas",
+      "narracao": "Vozes da ElevenLabs (narrador: Brian; Ju: Celina; Bia: Alice; Carla: Sofia), já mixadas no vídeo.",
+      "legenda": "Amigo secreto no estúdio de unhas: uma ganhou meia… e a outra ganhou o presente que fez ela chorar. 🎁😭\n\nHistórias ELVANO · Especial de Natal\n\nMarca aquela amiga que merece um presente desses 👇\n\nFeliz Natal! Que 2027 chegue com a agenda cheia. Quer ver como ficaria o site do seu negócio? A prévia não tem custo.\n\n💬 Comente PRÉVIA que eu te mostro.\n\n(História ilustrativa.)",
+      "hashtags": "#amigosecreto #feliznatal #nails #nailsdesigner #manicure #historiasdenegocio",
+      "obs": "Pedido do Guilherme em 23/12: sem post em 24/12; em 25/12 um Reels de Natal sobre presentes, mundo feminino, com diálogos e reações bem marcados (estilo novelinha de IA). Substitui o Reels de unhas, que foi para a reserva.",
+      "stories": [
+        {
+          "modelo": "novo",
+          "titulo": "Histórias ELVANO · <i>Especial de Natal</i>"
         },
         {
-         "titulo": "Caixa de Som Portátil S2 À Prova d’Água",
-         "preco": "R$ 129",
-         "pro": true
+          "modelo": "cta",
+          "titulo": "Que presente o <i>seu negócio</i> vai ganhar em 2027?",
+          "texto": "Eu monto a prévia da página inicial do seu negócio, sem custo.",
+          "palavra": "PRÉVIA"
         }
-       ]
+      ],
+      "dados": {
+        "episodio": "Histórias ELVANO · Especial de Natal",
+        "personagens": {
+          "JU": {
+            "pele": "#e0ac69",
+            "camisa": "#f06292",
+            "calca": "#3a2a4a",
+            "cabelo": "#2b1d14",
+            "tipo": "longo",
+            "nome": "JU",
+            "cor": "#FF8FC7"
+          },
+          "BIA": {
+            "pele": "#f1c27d",
+            "camisa": "#7e57c2",
+            "calca": "#26324a",
+            "cabelo": "#c98b3a",
+            "tipo": "longo",
+            "nome": "BIA",
+            "cor": "#C3B1FF"
+          },
+          "CARLA": {
+            "pele": "#8d5524",
+            "camisa": "#26a69a",
+            "calca": "#1f3b2c",
+            "cabelo": "#111111",
+            "tipo": "coque",
+            "nome": "CARLA",
+            "cor": "#7CF0A0"
+          },
+          "NARRADOR": {
+            "nome": "",
+            "cor": "#FFFFFF"
+          }
+        },
+        "vozes": {
+          "NARRADOR": "vQCPlzZ469uqVHAX36TF",
+          "JU": "oOGHmureaquK8vYEBdgu",
+          "BIA": "xMGbstDe7gGBMg3DqxOc",
+          "CARLA": "n2a9VtkZLl8j1FSXHsL7",
+          "modelo": "eleven_v4"
+        },
+        "cenas": [
+          {
+            "fundo": "estudio",
+            "natal": true,
+            "placa": "ESTÚDIO DA JU",
+            "etiqueta": "AMIGO SECRETO",
+            "arvore": {
+              "x": 960,
+              "y": 1230,
+              "esc": 0.8
+            },
+            "pessoas": [
+              {
+                "ref": "BIA",
+                "x": 260,
+                "y": 1250,
+                "esc": 0.9,
+                "humor": "feliz",
+                "bracos": "segura",
+                "segura": "presente"
+              },
+              {
+                "ref": "JU",
+                "x": 600,
+                "y": 1250,
+                "esc": 0.9,
+                "humor": "feliz",
+                "bracos": "baixo"
+              }
+            ],
+            "linhas": [
+              {
+                "quem": "NARRADOR",
+                "texto": "[suspenseful] Amigo secreto no estúdio da Ju... e a Bia já chegou avisando."
+              },
+              {
+                "quem": "BIA",
+                "texto": "[sassy] Gente, se eu ganhar meia de novo esse ano... eu vou embora!",
+                "reacao": {
+                  "texto": "😂😂",
+                  "x": 400,
+                  "y": 560,
+                  "rot": 8
+                }
+              }
+            ]
+          },
+          {
+            "fundo": "estudio",
+            "natal": true,
+            "placa": "ESTÚDIO DA JU",
+            "arvore": {
+              "x": 960,
+              "y": 1230,
+              "esc": 0.8
+            },
+            "pessoas": [
+              {
+                "ref": "BIA",
+                "x": 260,
+                "y": 1250,
+                "esc": 0.9,
+                "humor": "brava",
+                "bracos": "segura",
+                "segura": "meia"
+              },
+              {
+                "ref": "JU",
+                "x": 600,
+                "y": 1250,
+                "esc": 0.9,
+                "humor": "feliz",
+                "bracos": "cima"
+              }
+            ],
+            "linhas": [
+              {
+                "quem": "BIA",
+                "texto": "[shocked] Não. Acredito. Meia?! De novo?!",
+                "reacao": {
+                  "texto": "MEIA?!",
+                  "x": 80,
+                  "y": 250,
+                  "rot": -10,
+                  "cor": "#FF5A5A"
+                }
+              },
+              {
+                "quem": "JU",
+                "texto": "[laughs] Amiga, pelo menos essa tem rena!",
+                "reacao": {
+                  "texto": "KKKKK",
+                  "x": 520,
+                  "y": 430,
+                  "rot": 8
+                }
+              }
+            ]
+          },
+          {
+            "fundo": "estudio",
+            "natal": true,
+            "placa": "ESTÚDIO DA JU",
+            "escuro": 0.45,
+            "titulo": "MAS O PRESENTE<br>DA JU...",
+            "pessoas": [
+              {
+                "ref": "JU",
+                "x": 540,
+                "y": 1250,
+                "esc": 1,
+                "humor": "neutro",
+                "bracos": "baixo"
+              }
+            ],
+            "linhas": [
+              {
+                "quem": "NARRADOR",
+                "texto": "[whispering] Mas o presente da Ju... ninguém esperava."
+              }
+            ]
+          },
+          {
+            "fundo": "estudio",
+            "natal": true,
+            "placa": "ESTÚDIO DA JU",
+            "arvore": false,
+            "pessoas": [
+              {
+                "ref": "CARLA",
+                "x": 190,
+                "y": 1250,
+                "esc": 0.85,
+                "humor": "feliz",
+                "bracos": "baixo"
+              },
+              {
+                "ref": "JU",
+                "x": 440,
+                "y": 1250,
+                "esc": 0.9,
+                "humor": "surpreso",
+                "bracos": "cima"
+              }
+            ],
+            "fone": {
+              "x": 620,
+              "y": 330,
+              "w": 400,
+              "h": 800,
+              "tipo": "site",
+              "segmento": "unhas",
+              "atraso": 0.6
+            },
+            "linhas": [
+              {
+                "quem": "CARLA",
+                "texto": "[excited] Eu pedi a prévia do site do seu estúdio! Serviços, fotos... e o botão do WhatsApp!"
+              },
+              {
+                "quem": "JU",
+                "texto": "[gasps] O quê?! Para tudo! Esse é o meu estúdio?!",
+                "reacao": {
+                  "texto": "O QUÊ?!",
+                  "x": 60,
+                  "y": 250,
+                  "rot": -8
+                }
+              }
+            ]
+          },
+          {
+            "fundo": "estudio",
+            "natal": true,
+            "placa": "ESTÚDIO DA JU",
+            "arvore": false,
+            "coracoes": true,
+            "pessoas": [
+              {
+                "ref": "BIA",
+                "x": 190,
+                "y": 1250,
+                "esc": 0.8,
+                "humor": "brava",
+                "bracos": "segura",
+                "segura": "meia"
+              },
+              {
+                "ref": "JU",
+                "x": 540,
+                "y": 1250,
+                "esc": 0.9,
+                "humor": "chorando",
+                "bracos": "cima"
+              },
+              {
+                "ref": "CARLA",
+                "x": 880,
+                "y": 1250,
+                "esc": 0.8,
+                "humor": "feliz",
+                "bracos": "baixo"
+              }
+            ],
+            "linhas": [
+              {
+                "quem": "JU",
+                "texto": "[crying] Gente... eu tô chorando! É o melhor presente do ano!",
+                "reacao": {
+                  "texto": "😭💅",
+                  "x": 640,
+                  "y": 560,
+                  "rot": 0
+                }
+              },
+              {
+                "quem": "BIA",
+                "texto": "[sarcastic] Ah, que lindo. Ela ganha site... e eu ganho meia.",
+                "reacao": {
+                  "texto": "E EU?!",
+                  "x": 70,
+                  "y": 420,
+                  "rot": -6,
+                  "cor": "#C3B1FF"
+                }
+              }
+            ]
+          },
+          {
+            "fim": true,
+            "linhas": [
+              {
+                "quem": "NARRADOR",
+                "texto": "[warmly] E você? Que presente vai dar pro seu negócio em 2027? Feliz Natal!"
+              }
+            ]
+          }
+        ],
+        "fim": {
+          "ep": "Especial de Natal",
+          "titulo": "Que presente o <i>seu negócio</i> vai ganhar em 2027?",
+          "sub": "Feliz Natal! Eu monto a prévia da página inicial do seu negócio, sem custo e sem compromisso.",
+          "botao": "Peça a sua prévia",
+          "obs": "História ilustrativa, criada pela ELVANO."
+        }
       },
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "Então o Bruno arrumou a vitrine, as fotos e os anúncios."
-       },
-       {
-        "quem": "BRUNO",
-        "texto": "[excited] Agora sim! Foto clara, título certo... parece loja de verdade!"
-       }
-      ]
-     },
-     {
-      "dur": 4.2,
-      "fundo": "estoque",
-      "placa": "LOJA DO BRUNO",
-      "coracoes": true,
-      "pessoas": [
-       {
-        "ref": "BRUNO",
-        "x": 380,
-        "y": 1300,
-        "esc": 1.0,
-        "humor": "feliz",
-        "bracos": "cima"
-       },
-       {
-        "ref": "PAULA",
-        "x": 790,
-        "y": 1300,
-        "esc": 0.95,
-        "humor": "feliz",
-        "bracos": "segura",
-        "celular": true
-       }
-      ],
-      "linhas": [
-       {
-        "quem": "PAULA",
-        "texto": "[happy] Bruno! Caiu mais uma venda!"
-       },
-       {
-        "quem": "BRUNO",
-        "texto": "[laughs] Separa que eu embalo!"
-       }
-      ]
-     },
-     {
-      "dur": 4.6,
-      "fim": true,
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "E a sua loja... passa confiança pra quem compra?"
-       }
-      ]
-     }
-    ],
-    "fim": {
-     "titulo": "Vende no <i>Mercado Livre</i> ou na Shopee?",
-     "sub": "Vitrine, anúncios e gestão das campanhas dentro do marketplace.",
-     "botao": "Fale com a ELVANO",
-     "obs": "História ilustrativa, criada pela ELVANO."
-    },
-    "vozes": {
-     "NARRADOR": "Brian – Warm & Emotional Storyteller (vQCPlzZ469uqVHAX36TF)",
-     "BRUNO": "kleiton (ufKbp6DQTjFs6HQiL3T2)",
-     "PAULA": "Tatiana – Velvet Deep (l5wTjEH1vxiX3OmxRV3i)",
-     "modelo": "eleven_v4"
+      "obs_reserva": "Versão de 51 s (personagens desenhados) trocada em 24/12 pela versão curta com frutas, a pedido do Guilherme."
     }
-   },
-   "legenda": "Mesmo produto. Mesmo preço. Por que só o concorrente vendia? 🛍️\n\nHistórias ELVANO · Ep. 3\n\nNo marketplace, foto, título e vitrine fazem o cliente confiar. Na ELVANO o trabalho é completo: visual da loja, anúncios e gestão das campanhas patrocinadas. Me chame no WhatsApp.\n\n💬 Vende em marketplace? Comente LOJA que eu te chamo para conversar.\n\n(História ilustrativa.)",
-   "hashtags": "#mercadolivre #shopee #lojavirtual #historiasdenegocio #empreendedorismo #negociolocal",
-   "substitui": "reel-dica-marketplace",
-   "stories": [
-    {
-     "modelo": "novo",
-     "titulo": "Histórias ELVANO · <i>Ep. 3</i>"
-    },
-    {
-     "modelo": "pergunta",
-     "pergunta": "No marketplace, você escolhe pela <i>foto ou pelo preço?</i>",
-     "opcoes": [
-      "Pela foto",
-      "Pelo preço"
-     ]
-    }
-   ]
-  },
-  {
-   "data": "2027-01-02",
-   "tipo": "post",
-   "modelo": "carrossel",
-   "id": "carrossel-como-funciona",
-   "dados": {
-    "etiqueta": "Como funciona",
-    "capa": {
-     "eyebrow": "Do primeiro contato ao site no ar",
-     "titulo": "Como é fazer um site <i>com a ELVANO</i>",
-     "sub": "Tudo direto comigo, pelo WhatsApp."
-    },
-    "slides": [
-     {
-      "icone": "msg",
-      "titulo": "Conversa pelo WhatsApp",
-      "texto": "Você me conta o que faz, onde atende e o que quer destacar."
-     },
-     {
-      "icone": "eye",
-      "titulo": "Prévia da página inicial",
-      "texto": "Eu monto a prévia com as cores e o jeito do seu negócio. Sem custo e sem compromisso."
-     },
-     {
-      "icone": "calendar",
-      "titulo": "Proposta por escrito",
-      "texto": "Se gostar, combinamos escopo, prazo e revisões por escrito antes de começar."
-     },
-     {
-      "icone": "check",
-      "titulo": "Site no ar",
-      "texto": "Você aprova, o site vai ao ar e eu te explico como usar. Se quiser, sigo cuidando dele todo mês."
-     }
-    ],
-    "final": {
-     "titulo": "Começamos pela prévia?",
-     "sub": "Me mande o nome e o segmento do seu negócio."
-    }
-   },
-   "legenda": "Como é fazer um site com a ELVANO, do primeiro contato ao site no ar. 👉 Arraste.\n\nO primeiro passo é a prévia da página inicial, que não tem custo. Me chame no WhatsApp pelo link da bio.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
-   "hashtags": "#sitesprofissionais #empreendedorismo",
-   "stories": [
-    {
-     "modelo": "novo",
-     "titulo": "Como é fazer um site <i>com a ELVANO</i>"
-    },
-    {
-     "modelo": "dica",
-     "titulo": "Comece pela <i>página inicial</i>",
-     "texto": "Quem você é, o que faz, onde fica e o botão do WhatsApp. Com isso, o cliente já sabe se você resolve o problema dele.",
-     "icone": "layers"
-    }
-   ]
-  },
-  {
-   "data": "2027-01-03",
-   "tipo": "reel",
-   "modelo": "pov",
-   "id": "reel-pov-unhas",
-   "dados": {
-    "gancho": "sua cliente procura *manicure perto de mim…*",
-    "busca": "manicure perto de mim",
-    "resultados": [
-     {
-      "nome": "Studio Bella Unhas",
-      "info": "4,8 · Site · Agendar"
-     },
-     {
-      "nome": "Espaço Nail Design",
-      "info": "4,7 · Site · WhatsApp"
-     },
-     {
-      "nome": "Unhas & Cia",
-      "info": "4,6 · Site · Agendar"
-     }
-    ],
-    "aviso": "E o seu estúdio? <b>Não apareceu.</b>",
-    "frase_sem": "Ela agendou <i>com outra.</i>",
-    "frase_com": "Com site próprio, <i>você aparece.</i>",
-    "segmento": "unhas",
-    "nome_segmento": "Estúdio de unhas",
-    "cta_titulo": "Quer ver como ficaria o <i>site do seu estúdio?</i>",
-    "cta_sub": "Comente PRÉVIA ou me chame no WhatsApp.",
-    "narracao": [
-     {
-      "parte": "G",
-      "texto": "Imagina: a sua cliente procura manicure perto de mim..."
-     },
-     {
-      "parte": "B",
-      "texto": "E aparecem outros estúdios, com avaliações e botão para agendar."
-     },
-     {
-      "parte": "B",
-      "texto": "O seu não aparece. E ela agenda com outra.",
-      "em": 4.2
-     },
-     {
-      "parte": "S",
-      "texto": "Com site próprio, o seu estúdio tem mais chance de ser encontrado... e escolhido.",
-      "em": 0.5
-     },
-     {
-      "parte": "C",
-      "texto": "Quer ver como ficaria o seu? Comente prévia, ou chame a ELVANO no WhatsApp.",
-      "em": 0.4
-     }
-    ]
-   },
-   "legenda": "POV: sua cliente procura \"manicure perto de mim\"… e quem aparece é a concorrência. 💅\n\nQuando o seu estúdio tem site próprio, com serviços, fotos e botão para agendar, ele tem mais chance de ser encontrado e escolhido.\n\n(Os nomes da busca são ilustrativos. O site do vídeo é um modelo da ELVANO.)\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
-   "hashtags": "#nailsdesigner #manicure #pov",
-   "stories": [
-    {
-     "modelo": "novo",
-     "titulo": "POV: sua cliente procura <i>manicure perto de mim</i>"
-    },
-    {
-     "modelo": "cta",
-     "titulo": "Tem estúdio de unhas <i>ou salão?</i>",
-     "texto": "Eu monto a prévia do seu site e te mando no WhatsApp, sem custo.",
-     "palavra": "PRÉVIA"
-    }
-   ]
-  }
- ],
- "reserva": [
-  {
-   "data": "2027-01-03",
-   "tipo": "post",
-   "modelo": "unico",
-   "id": "post-design-instagram",
-   "dados": {
-    "etiqueta": "Design",
-    "eyebrow": "Design para Instagram e anúncios",
-    "titulo": "Seu Instagram também pode ter <i>cara de marca.</i>",
-    "sub": "Organizo o visual do feed, crio modelos de posts e stories e as artes para os seus anúncios no Meta e no Google.",
-    "cta": "Fale comigo",
-    "tam_titulo": 96
-   },
-   "legenda": "Um feed organizado, com cores e fontes da sua marca, passa mais confiança antes mesmo de a pessoa ler qualquer coisa.\n\nNo design para Instagram eu cuido da direção visual do perfil, crio modelos de posts e stories para você usar no dia a dia e as artes nos formatos certos para anúncios no Meta e no Google. Me chame no WhatsApp.",
-   "hashtags": "#designparainstagram #identidadevisual #socialmedia",
-   "motivo": "Trocado por Reels sem rosto em 21/12 (plano de crescimento)"
-  },
-  {
-   "tipo": "reel",
-   "modelo": "site",
-   "id": "reel-site-unhas",
-   "dados": {
-    "segmento": "unhas",
-    "nome_segmento": "Estúdio de unhas",
-    "eyebrow": "Estúdios de beleza",
-    "gancho": "Como seria o site do *seu estúdio?*"
-   },
-   "legenda": "Como seria o site do seu estúdio? 💅\n\nServiços com valores, galeria de trabalhos e botão para agendar direto pelo WhatsApp.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/unhas\n\nQuer ver o do seu negócio? A prévia não tem custo.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu estúdio.",
-   "hashtags": "#nailsdesigner #manicure #esteticacotia #granjaviana",
-   "stories": [
-    {
-     "modelo": "novo",
-     "titulo": "Como seria o site do <i>seu estúdio?</i>"
-    },
-    {
-     "modelo": "pergunta",
-     "pergunta": "Seu cliente <i>agenda</i> por onde?",
-     "opcoes": [
-      "WhatsApp",
-      "Instagram",
-      "Telefone"
-     ]
-    }
-   ],
-   "obs_reserva": "Saiu do dia 25/12 (Natal) em 23/12, a pedido do Guilherme. Usar numa data de janeiro."
-  },
-  {
-   "data": "2026-12-25",
-   "tipo": "reel",
-   "modelo": "historia",
-   "id": "historia-natal-amigo-secreto",
-   "tema": "Especial de Natal: o amigo secreto do estúdio de unhas",
-   "narracao": "Vozes da ElevenLabs (narrador: Brian; Ju: Celina; Bia: Alice; Carla: Sofia), já mixadas no vídeo.",
-   "legenda": "Amigo secreto no estúdio de unhas: uma ganhou meia… e a outra ganhou o presente que fez ela chorar. 🎁😭\n\nHistórias ELVANO · Especial de Natal\n\nMarca aquela amiga que merece um presente desses 👇\n\nFeliz Natal! Que 2027 chegue com a agenda cheia. Quer ver como ficaria o site do seu negócio? A prévia não tem custo.\n\n💬 Comente PRÉVIA que eu te mostro.\n\n(História ilustrativa.)",
-   "hashtags": "#amigosecreto #feliznatal #nails #nailsdesigner #manicure #historiasdenegocio",
-   "obs": "Pedido do Guilherme em 23/12: sem post em 24/12; em 25/12 um Reels de Natal sobre presentes, mundo feminino, com diálogos e reações bem marcados (estilo novelinha de IA). Substitui o Reels de unhas, que foi para a reserva.",
-   "stories": [
-    {
-     "modelo": "novo",
-     "titulo": "Histórias ELVANO · <i>Especial de Natal</i>"
-    },
-    {
-     "modelo": "cta",
-     "titulo": "Que presente o <i>seu negócio</i> vai ganhar em 2027?",
-     "texto": "Eu monto a prévia da página inicial do seu negócio, sem custo.",
-     "palavra": "PRÉVIA"
-    }
-   ],
-   "dados": {
-    "episodio": "Histórias ELVANO · Especial de Natal",
-    "personagens": {
-     "JU": {
-      "pele": "#e0ac69",
-      "camisa": "#f06292",
-      "calca": "#3a2a4a",
-      "cabelo": "#2b1d14",
-      "tipo": "longo",
-      "nome": "JU",
-      "cor": "#FF8FC7"
-     },
-     "BIA": {
-      "pele": "#f1c27d",
-      "camisa": "#7e57c2",
-      "calca": "#26324a",
-      "cabelo": "#c98b3a",
-      "tipo": "longo",
-      "nome": "BIA",
-      "cor": "#C3B1FF"
-     },
-     "CARLA": {
-      "pele": "#8d5524",
-      "camisa": "#26a69a",
-      "calca": "#1f3b2c",
-      "cabelo": "#111111",
-      "tipo": "coque",
-      "nome": "CARLA",
-      "cor": "#7CF0A0"
-     },
-     "NARRADOR": {
-      "nome": "",
-      "cor": "#FFFFFF"
-     }
-    },
-    "vozes": {
-     "NARRADOR": "vQCPlzZ469uqVHAX36TF",
-     "JU": "oOGHmureaquK8vYEBdgu",
-     "BIA": "xMGbstDe7gGBMg3DqxOc",
-     "CARLA": "n2a9VtkZLl8j1FSXHsL7",
-     "modelo": "eleven_v4"
-    },
-    "cenas": [
-     {
-      "fundo": "estudio",
-      "natal": true,
-      "placa": "ESTÚDIO DA JU",
-      "etiqueta": "AMIGO SECRETO",
-      "arvore": {
-       "x": 960,
-       "y": 1230,
-       "esc": 0.8
-      },
-      "pessoas": [
-       {
-        "ref": "BIA",
-        "x": 260,
-        "y": 1250,
-        "esc": 0.9,
-        "humor": "feliz",
-        "bracos": "segura",
-        "segura": "presente"
-       },
-       {
-        "ref": "JU",
-        "x": 600,
-        "y": 1250,
-        "esc": 0.9,
-        "humor": "feliz",
-        "bracos": "baixo"
-       }
-      ],
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "[suspenseful] Amigo secreto no estúdio da Ju... e a Bia já chegou avisando."
-       },
-       {
-        "quem": "BIA",
-        "texto": "[sassy] Gente, se eu ganhar meia de novo esse ano... eu vou embora!",
-        "reacao": {
-         "texto": "😂😂",
-         "x": 400,
-         "y": 560,
-         "rot": 8
-        }
-       }
-      ]
-     },
-     {
-      "fundo": "estudio",
-      "natal": true,
-      "placa": "ESTÚDIO DA JU",
-      "arvore": {
-       "x": 960,
-       "y": 1230,
-       "esc": 0.8
-      },
-      "pessoas": [
-       {
-        "ref": "BIA",
-        "x": 260,
-        "y": 1250,
-        "esc": 0.9,
-        "humor": "brava",
-        "bracos": "segura",
-        "segura": "meia"
-       },
-       {
-        "ref": "JU",
-        "x": 600,
-        "y": 1250,
-        "esc": 0.9,
-        "humor": "feliz",
-        "bracos": "cima"
-       }
-      ],
-      "linhas": [
-       {
-        "quem": "BIA",
-        "texto": "[shocked] Não. Acredito. Meia?! De novo?!",
-        "reacao": {
-         "texto": "MEIA?!",
-         "x": 80,
-         "y": 250,
-         "rot": -10,
-         "cor": "#FF5A5A"
-        }
-       },
-       {
-        "quem": "JU",
-        "texto": "[laughs] Amiga, pelo menos essa tem rena!",
-        "reacao": {
-         "texto": "KKKKK",
-         "x": 520,
-         "y": 430,
-         "rot": 8
-        }
-       }
-      ]
-     },
-     {
-      "fundo": "estudio",
-      "natal": true,
-      "placa": "ESTÚDIO DA JU",
-      "escuro": 0.45,
-      "titulo": "MAS O PRESENTE<br>DA JU...",
-      "pessoas": [
-       {
-        "ref": "JU",
-        "x": 540,
-        "y": 1250,
-        "esc": 1,
-        "humor": "neutro",
-        "bracos": "baixo"
-       }
-      ],
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "[whispering] Mas o presente da Ju... ninguém esperava."
-       }
-      ]
-     },
-     {
-      "fundo": "estudio",
-      "natal": true,
-      "placa": "ESTÚDIO DA JU",
-      "arvore": false,
-      "pessoas": [
-       {
-        "ref": "CARLA",
-        "x": 190,
-        "y": 1250,
-        "esc": 0.85,
-        "humor": "feliz",
-        "bracos": "baixo"
-       },
-       {
-        "ref": "JU",
-        "x": 440,
-        "y": 1250,
-        "esc": 0.9,
-        "humor": "surpreso",
-        "bracos": "cima"
-       }
-      ],
-      "fone": {
-       "x": 620,
-       "y": 330,
-       "w": 400,
-       "h": 800,
-       "tipo": "site",
-       "segmento": "unhas",
-       "atraso": 0.6
-      },
-      "linhas": [
-       {
-        "quem": "CARLA",
-        "texto": "[excited] Eu pedi a prévia do site do seu estúdio! Serviços, fotos... e o botão do WhatsApp!"
-       },
-       {
-        "quem": "JU",
-        "texto": "[gasps] O quê?! Para tudo! Esse é o meu estúdio?!",
-        "reacao": {
-         "texto": "O QUÊ?!",
-         "x": 60,
-         "y": 250,
-         "rot": -8
-        }
-       }
-      ]
-     },
-     {
-      "fundo": "estudio",
-      "natal": true,
-      "placa": "ESTÚDIO DA JU",
-      "arvore": false,
-      "coracoes": true,
-      "pessoas": [
-       {
-        "ref": "BIA",
-        "x": 190,
-        "y": 1250,
-        "esc": 0.8,
-        "humor": "brava",
-        "bracos": "segura",
-        "segura": "meia"
-       },
-       {
-        "ref": "JU",
-        "x": 540,
-        "y": 1250,
-        "esc": 0.9,
-        "humor": "chorando",
-        "bracos": "cima"
-       },
-       {
-        "ref": "CARLA",
-        "x": 880,
-        "y": 1250,
-        "esc": 0.8,
-        "humor": "feliz",
-        "bracos": "baixo"
-       }
-      ],
-      "linhas": [
-       {
-        "quem": "JU",
-        "texto": "[crying] Gente... eu tô chorando! É o melhor presente do ano!",
-        "reacao": {
-         "texto": "😭💅",
-         "x": 640,
-         "y": 560,
-         "rot": 0
-        }
-       },
-       {
-        "quem": "BIA",
-        "texto": "[sarcastic] Ah, que lindo. Ela ganha site... e eu ganho meia.",
-        "reacao": {
-         "texto": "E EU?!",
-         "x": 70,
-         "y": 420,
-         "rot": -6,
-         "cor": "#C3B1FF"
-        }
-       }
-      ]
-     },
-     {
-      "fim": true,
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "[warmly] E você? Que presente vai dar pro seu negócio em 2027? Feliz Natal!"
-       }
-      ]
-     }
-    ],
-    "fim": {
-     "ep": "Especial de Natal",
-     "titulo": "Que presente o <i>seu negócio</i> vai ganhar em 2027?",
-     "sub": "Feliz Natal! Eu monto a prévia da página inicial do seu negócio, sem custo e sem compromisso.",
-     "botao": "Peça a sua prévia",
-     "obs": "História ilustrativa, criada pela ELVANO."
-    }
-   },
-   "obs_reserva": "Versão de 51 s (personagens desenhados) trocada em 24/12 pela versão curta com frutas, a pedido do Guilherme."
-  }
- ]
+  ]
 }

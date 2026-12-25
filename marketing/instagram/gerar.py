@@ -104,6 +104,8 @@ def main():
                 for h in htmls:
                     os.replace(h.replace('.html', '.png'), os.path.join(pasta, os.path.basename(h).replace('.html', '.png')))
                 print('post ok', pasta_nome, len(htmls), 'imagem(ns)')
+            elif item['modelo'] == 'video_pronto':  # vídeo montado fora (ex.: animação com IA): não regravar
+                print('reels pronto, mantido', pasta_nome)
             else:
                 if servidor is None:
                     servidor = subir_servidor() or 'externo'

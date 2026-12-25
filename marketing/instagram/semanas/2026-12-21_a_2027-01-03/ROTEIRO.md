@@ -7,7 +7,7 @@ Reels na segunda, quarta e sexta (e também no domingo, 03/01). Posts nos outros
 | 21/12 | Segunda | Reels (site) | `2026-12-21-segunda-reel` |
 | 22/12 | Terça | Post (carrossel) | `2026-12-22-terca-post` |
 | 23/12 | Quarta | Reels (historia) | `2026-12-23-quarta-reel` |
-| 25/12 | Sexta | Reels (historia) | `2026-12-25-sexta-reel` |
+| 25/12 | Sexta | Reels (video_pronto) | `2026-12-25-sexta-reel` |
 | 26/12 | Sábado | Post (carrossel) | `2026-12-26-sabado-post` |
 | 27/12 | Domingo | Post (unico) | `2026-12-27-domingo-post` |
 | 28/12 | Segunda | Reels (historia) | `2026-12-28-segunda-reel` |
