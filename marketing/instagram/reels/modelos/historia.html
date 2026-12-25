@@ -198,7 +198,8 @@ D.cenas.forEach((c, i) => {
   (c.pessoas || []).forEach(pp => { desenho += pessoa(Object.assign({}, P[pp.ref], pp)); });
   if (c.coracoes) desenho += coracao(300, 560, 1.8, '#ff4f8b') + coracao(780, 520, 1.6, '#ff7aa8') + coracao(560, 430, 1.3, '#ff4f8b');
   if (c.escuro) desenho += `<rect width="${W}" height="${H}" fill="rgba(10,10,30,${c.escuro === true ? .5 : c.escuro})"/>`;
-  let html = `<div class="palco" style="${c.titulo ? 'filter:brightness(.45)' : ''}">${desenho ? svg(desenho) : ''}</div>`;
+  const imgFundo = c.img ? `<img src="${c.img}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">` : '';
+  let html = `<div class="palco" style="${c.titulo ? 'filter:brightness(.45)' : ''}">${imgFundo}${desenho ? svg(desenho) : ''}</div>`;
   if (c.etiqueta) html += `<div class="etiqueta">${c.etiqueta}</div>`;
   if (c.titulo) html += `<div class="titulo">${c.titulo}</div>`;
   if (c.cartao) html += `<div class="cartao" style="left:${c.cartao.x}px;top:${c.cartao.y}px;transform:rotate(-6deg)"><b>${c.cartao.nome}</b><span>${c.cartao.linha}</span><div style="position:absolute;right:26px;top:26px;width:150px;height:150px;background:repeating-conic-gradient(#222 0 25%,#fff 0 50%) 0 0/30px 30px;border:8px solid #fff;outline:3px solid #222"></div></div>`;
@@ -222,10 +223,11 @@ D.cenas.forEach((c, i) => {
     const falas = c.falas || []; const passo = (c.dur - .3) / Math.max(1, falas.length);
     leg = falas.map((txt, k) => [ini + .15 + k * passo, ini + .15 + (k + 1) * passo, txt]);
   }
-  CEN.push({ ini, fim, el, leg, linhas: c.linhas || [], reacoes: [...el.querySelectorAll('.reacao')].map(e => ({ e, ini: ((c.linhas || [])[+e.dataset.l] || {}).ini + +e.dataset.em })), bocas: [...el.querySelectorAll('[data-ref]')], fone: el.querySelector('[data-fone]'), bolha: el.querySelector('[data-bolha]'), tit: el.querySelector('.titulo'), palco: el.querySelector('.palco'), foneAtraso: (c.fone && c.fone.atraso) || 0 });
+  CEN.push({ ini, fim, el, leg, img: !!c.img, linhas: c.linhas || [], reacoes: [...el.querySelectorAll('.reacao')].map(e => ({ e, ini: ((c.linhas || [])[+e.dataset.l] || {}).ini + +e.dataset.em })), bocas: [...el.querySelectorAll('[data-ref]')], fone: el.querySelector('[data-fone]'), bolha: el.querySelector('[data-bolha]'), tit: el.querySelector('.titulo'), palco: el.querySelector('.palco'), foneAtraso: (c.fone && c.fone.atraso) || 0 });
 });
 window.END = t0;
 const LEG = CEN.flatMap(c => c.leg);
+if (D.legenda_y) { document.getElementById('leg').style.top = D.legenda_y + 'px'; document.getElementById('quem').style.top = (D.legenda_y - 78) + 'px'; }
 window.setT = function (t) {
   document.querySelectorAll('.pisca').forEach(e => { e.style.opacity = (Math.floor(t * 2) + +e.dataset.k) % 2 ? 1 : .35; });
   CEN.forEach((c, i) => {
@@ -235,7 +237,7 @@ window.setT = function (t) {
     const k = clamp((t - c.ini) / (c.fim - c.ini));
     let tremor = 0;
     (c.reacoes || []).forEach(r => { const d = t - r.ini; r.e.style.opacity = d >= 0 ? 1 : 0; if (d >= 0) { r.e.style.transform = `rotate(var(--rot)) scale(${pop(t, r.ini) * (1 + .04 * Math.sin(d * 6))})`; if (d < .45) tremor = Math.max(tremor, 1 - d / .45); } });
-    if (c.palco) c.palco.style.transform = `scale(${1 + .06 * k + .03 * tremor}) translate(${Math.sin(t * 90) * 22 * tremor}px, ${Math.cos(t * 70) * 14 * tremor}px)`;
+    if (c.palco) c.palco.style.transform = `scale(${1 + .06 * k + (c.img ? .07 : .03) * tremor}) translate(${Math.sin(t * 90) * 22 * tremor}px, ${Math.cos(t * 70) * 14 * tremor}px)`;
     if (c.tit) c.tit.style.transform = `scale(${pop(t, c.ini + .1)})`;
     if (c.fone) { const kf = ease(clamp((t - c.ini - c.foneAtraso) / .5)); c.fone.style.opacity = kf; c.fone.style.transform = `translateY(${(1 - kf) * 220}px) rotate(${(1 - kf) * -6}deg)`;
       const r = c.fone.querySelector('[data-rola]'); if (r) r.style.transform = `translateY(${-200 * ease(clamp((t - c.ini - 1.2) / 2.5))}px)`;

@@ -431,12 +431,12 @@
    "data": "2026-12-25",
    "tipo": "reel",
    "modelo": "historia",
-   "id": "historia-natal-amigo-secreto",
-   "tema": "Especial de Natal: o amigo secreto do estúdio de unhas",
-   "narracao": "Vozes da ElevenLabs (narrador: Brian; Ju: Celina; Bia: Alice; Carla: Sofia), já mixadas no vídeo.",
+   "id": "historia-natal-frutas",
+   "tema": "Especial de Natal: amigo secreto no estúdio de unhas (versão frutas, 3D com IA)",
+   "narracao": "Vozes da ElevenLabs (Bia: Alice; Ju: Celina), já mixadas no vídeo.",
    "legenda": "Amigo secreto no estúdio de unhas: uma ganhou meia… e a outra ganhou o presente que fez ela chorar. 🎁😭\n\nHistórias ELVANO · Especial de Natal\n\nMarca aquela amiga que merece um presente desses 👇\n\nFeliz Natal! Que 2027 chegue com a agenda cheia. Quer ver como ficaria o site do seu negócio? A prévia não tem custo.\n\n💬 Comente PRÉVIA que eu te mostro.\n\n(História ilustrativa.)",
    "hashtags": "#amigosecreto #feliznatal #nails #nailsdesigner #manicure #historiasdenegocio",
-   "obs": "Pedido do Guilherme em 23/12: sem post em 24/12; em 25/12 um Reels de Natal sobre presentes, mundo feminino, com diálogos e reações bem marcados (estilo novelinha de IA). Substitui o Reels de unhas, que foi para a reserva.",
+   "obs": "Versão curta (~30 s) no estilo das novelinhas de frutas, pedida pelo Guilherme em 24/12 (a de 51 s estava longa). Cenas geradas com IA (ElevenLabs, gemini-nano-banana-3); vozes reaproveitadas da versão anterior.",
    "stories": [
     {
      "modelo": "novo",
@@ -493,87 +493,31 @@
     },
     "cenas": [
      {
-      "fundo": "estudio",
-      "natal": true,
-      "placa": "ESTÚDIO DA JU",
+      "img": "/reels/imagens/historia-natal-frutas/c1.jpg",
       "etiqueta": "AMIGO SECRETO",
-      "arvore": {
-       "x": 960,
-       "y": 1230,
-       "esc": 0.8
-      },
-      "pessoas": [
-       {
-        "ref": "BIA",
-        "x": 260,
-        "y": 1250,
-        "esc": 0.9,
-        "humor": "feliz",
-        "bracos": "segura",
-        "segura": "presente"
-       },
-       {
-        "ref": "JU",
-        "x": 600,
-        "y": 1250,
-        "esc": 0.9,
-        "humor": "feliz",
-        "bracos": "baixo"
-       }
-      ],
       "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "[suspenseful] Amigo secreto no estúdio da Ju... e a Bia já chegou avisando."
-       },
        {
         "quem": "BIA",
         "texto": "[sassy] Gente, se eu ganhar meia de novo esse ano... eu vou embora!",
         "reacao": {
-         "texto": "😂😂",
-         "x": 400,
-         "y": 560,
-         "rot": 8
+         "texto": "👀",
+         "x": 470,
+         "y": 380,
+         "rot": 0
         }
        }
       ]
      },
      {
-      "fundo": "estudio",
-      "natal": true,
-      "placa": "ESTÚDIO DA JU",
-      "arvore": {
-       "x": 960,
-       "y": 1230,
-       "esc": 0.8
-      },
-      "pessoas": [
-       {
-        "ref": "BIA",
-        "x": 260,
-        "y": 1250,
-        "esc": 0.9,
-        "humor": "brava",
-        "bracos": "segura",
-        "segura": "meia"
-       },
-       {
-        "ref": "JU",
-        "x": 600,
-        "y": 1250,
-        "esc": 0.9,
-        "humor": "feliz",
-        "bracos": "cima"
-       }
-      ],
+      "img": "/reels/imagens/historia-natal-frutas/c2.jpg",
       "linhas": [
        {
         "quem": "BIA",
         "texto": "[shocked] Não. Acredito. Meia?! De novo?!",
         "reacao": {
          "texto": "MEIA?!",
-         "x": 80,
-         "y": 250,
+         "x": 60,
+         "y": 360,
          "rot": -10,
          "cor": "#FF5A5A"
         }
@@ -583,126 +527,48 @@
         "texto": "[laughs] Amiga, pelo menos essa tem rena!",
         "reacao": {
          "texto": "KKKKK",
-         "x": 520,
-         "y": 430,
+         "x": 560,
+         "y": 400,
          "rot": 8
         }
        }
       ]
      },
      {
-      "fundo": "estudio",
-      "natal": true,
-      "placa": "ESTÚDIO DA JU",
-      "escuro": 0.45,
-      "titulo": "MAS O PRESENTE<br>DA JU...",
-      "pessoas": [
-       {
-        "ref": "JU",
-        "x": 540,
-        "y": 1250,
-        "esc": 1,
-        "humor": "neutro",
-        "bracos": "baixo"
-       }
-      ],
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "[whispering] Mas o presente da Ju... ninguém esperava."
-       }
-      ]
-     },
-     {
-      "fundo": "estudio",
-      "natal": true,
-      "placa": "ESTÚDIO DA JU",
-      "arvore": false,
-      "pessoas": [
-       {
-        "ref": "CARLA",
-        "x": 190,
-        "y": 1250,
-        "esc": 0.85,
-        "humor": "feliz",
-        "bracos": "baixo"
-       },
-       {
-        "ref": "JU",
-        "x": 440,
-        "y": 1250,
-        "esc": 0.9,
-        "humor": "surpreso",
-        "bracos": "cima"
-       }
-      ],
+      "img": "/reels/imagens/historia-natal-frutas/c3.jpg",
+      "etiqueta": "O PRESENTE DA CARLA",
       "fone": {
-       "x": 620,
-       "y": 330,
-       "w": 400,
-       "h": 800,
+       "x": 730,
+       "y": 430,
+       "w": 320,
+       "h": 640,
        "tipo": "site",
        "segmento": "unhas",
-       "atraso": 0.6
+       "atraso": 0.2
       },
       "linhas": [
-       {
-        "quem": "CARLA",
-        "texto": "[excited] Eu pedi a prévia do site do seu estúdio! Serviços, fotos... e o botão do WhatsApp!"
-       },
        {
         "quem": "JU",
         "texto": "[gasps] O quê?! Para tudo! Esse é o meu estúdio?!",
         "reacao": {
          "texto": "O QUÊ?!",
-         "x": 60,
-         "y": 250,
+         "x": 50,
+         "y": 330,
          "rot": -8
         }
        }
       ]
      },
      {
-      "fundo": "estudio",
-      "natal": true,
-      "placa": "ESTÚDIO DA JU",
-      "arvore": false,
-      "coracoes": true,
-      "pessoas": [
-       {
-        "ref": "BIA",
-        "x": 190,
-        "y": 1250,
-        "esc": 0.8,
-        "humor": "brava",
-        "bracos": "segura",
-        "segura": "meia"
-       },
-       {
-        "ref": "JU",
-        "x": 540,
-        "y": 1250,
-        "esc": 0.9,
-        "humor": "chorando",
-        "bracos": "cima"
-       },
-       {
-        "ref": "CARLA",
-        "x": 880,
-        "y": 1250,
-        "esc": 0.8,
-        "humor": "feliz",
-        "bracos": "baixo"
-       }
-      ],
+      "img": "/reels/imagens/historia-natal-frutas/c4.jpg",
       "linhas": [
        {
         "quem": "JU",
         "texto": "[crying] Gente... eu tô chorando! É o melhor presente do ano!",
         "reacao": {
          "texto": "😭💅",
-         "x": 640,
-         "y": 560,
+         "x": 600,
+         "y": 330,
          "rot": 0
         }
        },
@@ -711,8 +577,8 @@
         "texto": "[sarcastic] Ah, que lindo. Ela ganha site... e eu ganho meia.",
         "reacao": {
          "texto": "E EU?!",
-         "x": 70,
-         "y": 420,
+         "x": 50,
+         "y": 430,
          "rot": -6,
          "cor": "#C3B1FF"
         }
@@ -721,12 +587,8 @@
      },
      {
       "fim": true,
-      "linhas": [
-       {
-        "quem": "NARRADOR",
-        "texto": "[warmly] E você? Que presente vai dar pro seu negócio em 2027? Feliz Natal!"
-       }
-      ]
+      "dur": 3.2,
+      "linhas": []
      }
     ],
     "fim": {
@@ -735,7 +597,8 @@
      "sub": "Feliz Natal! Eu monto a prévia da página inicial do seu negócio, sem custo e sem compromisso.",
      "botao": "Peça a sua prévia",
      "obs": "História ilustrativa, criada pela ELVANO."
-    }
+    },
+    "legenda_y": 1560
    }
   },
   {
@@ -1688,6 +1551,318 @@
     }
    ],
    "obs_reserva": "Saiu do dia 25/12 (Natal) em 23/12, a pedido do Guilherme. Usar numa data de janeiro."
+  },
+  {
+   "data": "2026-12-25",
+   "tipo": "reel",
+   "modelo": "historia",
+   "id": "historia-natal-amigo-secreto",
+   "tema": "Especial de Natal: o amigo secreto do estúdio de unhas",
+   "narracao": "Vozes da ElevenLabs (narrador: Brian; Ju: Celina; Bia: Alice; Carla: Sofia), já mixadas no vídeo.",
+   "legenda": "Amigo secreto no estúdio de unhas: uma ganhou meia… e a outra ganhou o presente que fez ela chorar. 🎁😭\n\nHistórias ELVANO · Especial de Natal\n\nMarca aquela amiga que merece um presente desses 👇\n\nFeliz Natal! Que 2027 chegue com a agenda cheia. Quer ver como ficaria o site do seu negócio? A prévia não tem custo.\n\n💬 Comente PRÉVIA que eu te mostro.\n\n(História ilustrativa.)",
+   "hashtags": "#amigosecreto #feliznatal #nails #nailsdesigner #manicure #historiasdenegocio",
+   "obs": "Pedido do Guilherme em 23/12: sem post em 24/12; em 25/12 um Reels de Natal sobre presentes, mundo feminino, com diálogos e reações bem marcados (estilo novelinha de IA). Substitui o Reels de unhas, que foi para a reserva.",
+   "stories": [
+    {
+     "modelo": "novo",
+     "titulo": "Histórias ELVANO · <i>Especial de Natal</i>"
+    },
+    {
+     "modelo": "cta",
+     "titulo": "Que presente o <i>seu negócio</i> vai ganhar em 2027?",
+     "texto": "Eu monto a prévia da página inicial do seu negócio, sem custo.",
+     "palavra": "PRÉVIA"
+    }
+   ],
+   "dados": {
+    "episodio": "Histórias ELVANO · Especial de Natal",
+    "personagens": {
+     "JU": {
+      "pele": "#e0ac69",
+      "camisa": "#f06292",
+      "calca": "#3a2a4a",
+      "cabelo": "#2b1d14",
+      "tipo": "longo",
+      "nome": "JU",
+      "cor": "#FF8FC7"
+     },
+     "BIA": {
+      "pele": "#f1c27d",
+      "camisa": "#7e57c2",
+      "calca": "#26324a",
+      "cabelo": "#c98b3a",
+      "tipo": "longo",
+      "nome": "BIA",
+      "cor": "#C3B1FF"
+     },
+     "CARLA": {
+      "pele": "#8d5524",
+      "camisa": "#26a69a",
+      "calca": "#1f3b2c",
+      "cabelo": "#111111",
+      "tipo": "coque",
+      "nome": "CARLA",
+      "cor": "#7CF0A0"
+     },
+     "NARRADOR": {
+      "nome": "",
+      "cor": "#FFFFFF"
+     }
+    },
+    "vozes": {
+     "NARRADOR": "vQCPlzZ469uqVHAX36TF",
+     "JU": "oOGHmureaquK8vYEBdgu",
+     "BIA": "xMGbstDe7gGBMg3DqxOc",
+     "CARLA": "n2a9VtkZLl8j1FSXHsL7",
+     "modelo": "eleven_v4"
+    },
+    "cenas": [
+     {
+      "fundo": "estudio",
+      "natal": true,
+      "placa": "ESTÚDIO DA JU",
+      "etiqueta": "AMIGO SECRETO",
+      "arvore": {
+       "x": 960,
+       "y": 1230,
+       "esc": 0.8
+      },
+      "pessoas": [
+       {
+        "ref": "BIA",
+        "x": 260,
+        "y": 1250,
+        "esc": 0.9,
+        "humor": "feliz",
+        "bracos": "segura",
+        "segura": "presente"
+       },
+       {
+        "ref": "JU",
+        "x": 600,
+        "y": 1250,
+        "esc": 0.9,
+        "humor": "feliz",
+        "bracos": "baixo"
+       }
+      ],
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "[suspenseful] Amigo secreto no estúdio da Ju... e a Bia já chegou avisando."
+       },
+       {
+        "quem": "BIA",
+        "texto": "[sassy] Gente, se eu ganhar meia de novo esse ano... eu vou embora!",
+        "reacao": {
+         "texto": "😂😂",
+         "x": 400,
+         "y": 560,
+         "rot": 8
+        }
+       }
+      ]
+     },
+     {
+      "fundo": "estudio",
+      "natal": true,
+      "placa": "ESTÚDIO DA JU",
+      "arvore": {
+       "x": 960,
+       "y": 1230,
+       "esc": 0.8
+      },
+      "pessoas": [
+       {
+        "ref": "BIA",
+        "x": 260,
+        "y": 1250,
+        "esc": 0.9,
+        "humor": "brava",
+        "bracos": "segura",
+        "segura": "meia"
+       },
+       {
+        "ref": "JU",
+        "x": 600,
+        "y": 1250,
+        "esc": 0.9,
+        "humor": "feliz",
+        "bracos": "cima"
+       }
+      ],
+      "linhas": [
+       {
+        "quem": "BIA",
+        "texto": "[shocked] Não. Acredito. Meia?! De novo?!",
+        "reacao": {
+         "texto": "MEIA?!",
+         "x": 80,
+         "y": 250,
+         "rot": -10,
+         "cor": "#FF5A5A"
+        }
+       },
+       {
+        "quem": "JU",
+        "texto": "[laughs] Amiga, pelo menos essa tem rena!",
+        "reacao": {
+         "texto": "KKKKK",
+         "x": 520,
+         "y": 430,
+         "rot": 8
+        }
+       }
+      ]
+     },
+     {
+      "fundo": "estudio",
+      "natal": true,
+      "placa": "ESTÚDIO DA JU",
+      "escuro": 0.45,
+      "titulo": "MAS O PRESENTE<br>DA JU...",
+      "pessoas": [
+       {
+        "ref": "JU",
+        "x": 540,
+        "y": 1250,
+        "esc": 1,
+        "humor": "neutro",
+        "bracos": "baixo"
+       }
+      ],
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "[whispering] Mas o presente da Ju... ninguém esperava."
+       }
+      ]
+     },
+     {
+      "fundo": "estudio",
+      "natal": true,
+      "placa": "ESTÚDIO DA JU",
+      "arvore": false,
+      "pessoas": [
+       {
+        "ref": "CARLA",
+        "x": 190,
+        "y": 1250,
+        "esc": 0.85,
+        "humor": "feliz",
+        "bracos": "baixo"
+       },
+       {
+        "ref": "JU",
+        "x": 440,
+        "y": 1250,
+        "esc": 0.9,
+        "humor": "surpreso",
+        "bracos": "cima"
+       }
+      ],
+      "fone": {
+       "x": 620,
+       "y": 330,
+       "w": 400,
+       "h": 800,
+       "tipo": "site",
+       "segmento": "unhas",
+       "atraso": 0.6
+      },
+      "linhas": [
+       {
+        "quem": "CARLA",
+        "texto": "[excited] Eu pedi a prévia do site do seu estúdio! Serviços, fotos... e o botão do WhatsApp!"
+       },
+       {
+        "quem": "JU",
+        "texto": "[gasps] O quê?! Para tudo! Esse é o meu estúdio?!",
+        "reacao": {
+         "texto": "O QUÊ?!",
+         "x": 60,
+         "y": 250,
+         "rot": -8
+        }
+       }
+      ]
+     },
+     {
+      "fundo": "estudio",
+      "natal": true,
+      "placa": "ESTÚDIO DA JU",
+      "arvore": false,
+      "coracoes": true,
+      "pessoas": [
+       {
+        "ref": "BIA",
+        "x": 190,
+        "y": 1250,
+        "esc": 0.8,
+        "humor": "brava",
+        "bracos": "segura",
+        "segura": "meia"
+       },
+       {
+        "ref": "JU",
+        "x": 540,
+        "y": 1250,
+        "esc": 0.9,
+        "humor": "chorando",
+        "bracos": "cima"
+       },
+       {
+        "ref": "CARLA",
+        "x": 880,
+        "y": 1250,
+        "esc": 0.8,
+        "humor": "feliz",
+        "bracos": "baixo"
+       }
+      ],
+      "linhas": [
+       {
+        "quem": "JU",
+        "texto": "[crying] Gente... eu tô chorando! É o melhor presente do ano!",
+        "reacao": {
+         "texto": "😭💅",
+         "x": 640,
+         "y": 560,
+         "rot": 0
+        }
+       },
+       {
+        "quem": "BIA",
+        "texto": "[sarcastic] Ah, que lindo. Ela ganha site... e eu ganho meia.",
+        "reacao": {
+         "texto": "E EU?!",
+         "x": 70,
+         "y": 420,
+         "rot": -6,
+         "cor": "#C3B1FF"
+        }
+       }
+      ]
+     },
+     {
+      "fim": true,
+      "linhas": [
+       {
+        "quem": "NARRADOR",
+        "texto": "[warmly] E você? Que presente vai dar pro seu negócio em 2027? Feliz Natal!"
+       }
+      ]
+     }
+    ],
+    "fim": {
+     "ep": "Especial de Natal",
+     "titulo": "Que presente o <i>seu negócio</i> vai ganhar em 2027?",
+     "sub": "Feliz Natal! Eu monto a prévia da página inicial do seu negócio, sem custo e sem compromisso.",
+     "botao": "Peça a sua prévia",
+     "obs": "História ilustrativa, criada pela ELVANO."
+    }
+   },
+   "obs_reserva": "Versão de 51 s (personagens desenhados) trocada em 24/12 pela versão curta com frutas, a pedido do Guilherme."
   }
  ]
 }
