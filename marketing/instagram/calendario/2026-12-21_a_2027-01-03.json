@@ -434,9 +434,9 @@
       "id": "historia-natal-frutas-animado",
       "tema": "Especial de Natal: amigo secreto das frutas no estúdio de unhas (animação 3D com IA, foco em engajamento)",
       "narracao": "Animação, vozes e boca gerados juntos no Veo 3.1 Lite (ElevenLabs). Sem legenda na tela.",
-      "legenda": "Todo amigo secreto tem aquela pessoa que dá meia. 🧦😂\nE toda agenda de papel tem aquela cliente marcada em março… e atendida em agosto. 📒😅\n\nMarca aqui a amiga que SEMPRE dá meia 👇\n\nE se a agenda do seu negócio também anda meio 2019… relaxa, a gente arruma! 🛠️ Site com agendamento a um toque, pra cliente marcar sem confusão (e sem ninguém ganhar meia de rena de consolação 🦌).\n\nFeliz Natal! 🎄 Que 2027 venha com a agenda cheia e organizada. Com carinho, ELVANO.\n\n(História ilustrativa.)",
+      "legenda": "Todo amigo secreto tem aquela pessoa que dá meia. 🧦😂\nE toda agenda de papel tem aquela cliente marcada em março… e atendida em agosto. 📒😅\n\nMarca aqui a amiga que SEMPRE dá meia 👇\n\nE se a agenda do seu negócio também anda meio 2019… relaxa, a gente arruma! 🛠️ Site com agendamento a um toque, pra cliente marcar sem confusão (e sem ninguém ganhar meia de rena de consolação 🦌).\n\nFeliz Natal! 🎄 Que 2027 venha com a agenda cheia e organizada. Com carinho, ELVANO.",
       "hashtags": "#amigosecreto #feliznatal #natal #humor #nails #manicure",
-      "obs": "Versão animada pedida pelo Guilherme em 24/12: desenho animado com boca sincronizada, sem legenda, sem cara de propaganda (foco em engajamento; ligação com a ELVANO só na piada da agenda de papel). 4 trechos de 8 s no Veo 3.1 Lite a partir das cenas de reels/imagens/historia-natal-frutas, montados com ffmpeg + assinatura ELVANO no fim. O vídeo final já está na pasta do dia: NÃO re-renderizar com gerar.py.",
+      "obs": "Versão animada pedida pelo Guilherme em 24/12: desenho animado com boca sincronizada, sem legenda, sem cara de propaganda (foco em engajamento; ligação com a ELVANO só na piada da agenda de papel). 4 trechos de 8 s no Veo 3.1 Lite a partir das cenas de reels/imagens/historia-natal-frutas, montados com ffmpeg + assinatura ELVANO no fim. O vídeo final já está na pasta do dia: NÃO re-renderizar com gerar.py. 24/12: Guilherme pediu para tirar o \"(História ilustrativa.)\" desta legenda.",
       "stories": [
         {
           "modelo": "novo",
