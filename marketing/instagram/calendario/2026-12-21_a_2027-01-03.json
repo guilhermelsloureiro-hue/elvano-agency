@@ -835,52 +835,62 @@
       "data": "2026-12-29",
       "tipo": "post",
       "modelo": "carrossel",
-      "id": "carrossel-checklist-2027",
+      "id": "carrossel-deixar-em-2026",
       "dados": {
-        "etiqueta": "Checklist",
+        "etiqueta": "Fim de ano",
         "capa": {
           "eyebrow": "Fim de ano",
-          "titulo": "Seu site está pronto <i>para 2027?</i>",
-          "sub": "Cinco pontos para conferir em 2 minutos."
+          "titulo": "7 coisas que o seu negócio deveria <i>deixar em 2026</i>",
+          "sub": "A nº 1 dói. 😅 Arraste."
         },
         "slides": [
           {
-            "icone": "smartphone",
-            "titulo": "Abre rápido no celular",
-            "texto": "A maioria das visitas vem do celular. Se demora, a pessoa volta para o Google."
+            "icone": "calendar",
+            "titulo": "A agenda de papel",
+            "texto": "Aquela que marca a cliente em março… e atende em agosto. 📒"
           },
           {
             "icone": "msg",
-            "titulo": "Tem botão de WhatsApp em todas as páginas",
-            "texto": "Quem quer falar com você não deveria precisar procurar o número."
+            "titulo": "O \"chama no direct\" sem resposta",
+            "texto": "Quem espera três dias pela resposta já fechou com outro."
           },
           {
-            "icone": "pin",
-            "titulo": "Mostra endereço, horário e mapa",
-            "texto": "Atualizados, incluindo os horários de feriado."
+            "icone": "smartphone",
+            "titulo": "O site que não abre no celular",
+            "texto": "Se demora, a pessoa volta para o Google e clica no próximo."
           },
           {
             "icone": "image",
-            "titulo": "Tem fotos reais e recentes",
-            "texto": "Do espaço, da equipe e do trabalho. Foto antiga passa a impressão de negócio parado."
+            "titulo": "A foto de 2019",
+            "texto": "Foto antiga passa a impressão de negócio parado."
           },
           {
-            "icone": "search",
-            "titulo": "Aparece quando buscam o seu nome",
-            "texto": "Pesquise o nome do seu negócio no Google e veja o que aparece primeiro."
+            "icone": "pin",
+            "titulo": "O endereço errado no Google",
+            "texto": "Nada pior que o cliente dar com a porta fechada."
+          },
+          {
+            "icone": "clock",
+            "titulo": "O horário desatualizado",
+            "texto": "Mudou o horário nas festas? Avise no Google, no Instagram e no site."
+          },
+          {
+            "icone": "phone",
+            "titulo": "O telefone que ninguém atende",
+            "texto": "Um botão de WhatsApp à vista resolve muita ligação perdida."
           }
         ],
         "final": {
-          "titulo": "Faltou algum item?",
-          "sub": "Eu te ajudo a resolver. Se ainda não tem site, peça a prévia da sua página inicial."
+          "titulo": "Qual você vai largar <i>primeiro?</i>",
+          "sub": "Se quiser ajuda com o site, peça a prévia da sua página inicial. Sem custo."
         }
       },
-      "legenda": "Checklist de fim de ano: o seu site está pronto para 2027? ✅\n\nSalve para conferir com calma. Se faltou algum item, ou se você ainda não tem site, me chame no WhatsApp.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
-      "hashtags": "#checklist #sitesprofissionais #planejamento2027",
+      "legenda": "7 coisas que o seu negócio deveria deixar em 2026 (a nº 1 dói 😅) 👉 Arraste.\n\nQual você vai largar primeiro? Conta aqui 👇\n\nManda pra aquele amigo empreendedor que ainda vive de agenda de papel 📒😂\n\nSe quiser ajuda com o site, me chame no WhatsApp: a prévia da página inicial não tem custo.",
+      "hashtags": "#fimdeano #empreendedorismo #sitesprofissionais",
       "stories": [
         {
           "modelo": "novo",
-          "titulo": "Seu site está pronto <i>para 2027?</i>"
+          "titulo": "7 coisas para <i>deixar em 2026</i>"
         },
         {
           "modelo": "dica",
@@ -888,7 +898,8 @@
           "texto": "Vai mudar o horário nas festas? Avise no perfil do Google, no Instagram e no site, para o cliente não dar com a porta fechada.",
           "icone": "clock"
         }
-      ]
+      ],
+      "tema": "7 coisas que o seu negócio deveria deixar em 2026"
     },
     {
       "data": "2026-12-30",
@@ -901,7 +912,7 @@
         "eyebrow": "Clínicas e consultórios",
         "gancho": "Como seria o site da *sua clínica?*"
       },
-      "legenda": "Como seria o site da sua clínica? 🦷\n\nTratamentos, equipe, convênios e agendamento de avaliação a um toque, com um visual claro que transmite cuidado.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/odontologia\n\nPeça a prévia do site da sua clínica, sem custo. Link na bio.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
+      "legenda": "Como seria o site da sua clínica? 🦷\n\nTratamentos, equipe, convênios e agendamento de avaliação a um toque, com um visual claro que transmite cuidado.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/odontologia\n\nPeça a prévia do site da sua clínica, sem custo. Link na bio.\n\nConhece alguém que tem clínica ou consultório? Manda esse post pra ela 👇\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
       "hashtags": "#odontologia #clinicaodontologica #dentista",
       "stories": [
         {
@@ -919,21 +930,53 @@
     {
       "data": "2026-12-31",
       "tipo": "post",
-      "modelo": "data",
-      "id": "post-ano-novo",
+      "modelo": "carrossel",
+      "id": "carrossel-metas-2026-realidade",
       "dados": {
-        "etiqueta": "Boas festas",
-        "icone": "sparkle",
-        "eyebrow": "31 de dezembro",
-        "titulo": "Feliz <i>2027</i>",
-        "sub": "Que o novo ano traga mais clientes, mais projetos e um site à altura do seu negócio."
+        "etiqueta": "Feliz 2027",
+        "capa": {
+          "eyebrow": "31 de dezembro",
+          "titulo": "Metas de 2026 <i>x realidade</i>",
+          "sub": "Versão dono de negócio. 😅 Arraste."
+        },
+        "slides": [
+          {
+            "icone": "sparkle",
+            "titulo": "Meta: postar todo dia",
+            "texto": "Realidade: o último post foi o \"Feliz 2025\"."
+          },
+          {
+            "icone": "smartphone",
+            "titulo": "Meta: site novo até março",
+            "texto": "Realidade: \"em construção\" desde março."
+          },
+          {
+            "icone": "msg",
+            "titulo": "Meta: responder todo mundo rápido",
+            "texto": "Realidade: 47 conversas não lidas no WhatsApp."
+          },
+          {
+            "icone": "calendar",
+            "titulo": "Meta: agenda organizada",
+            "texto": "Realidade: post-it na geladeira, no espelho e no painel do carro."
+          },
+          {
+            "icone": "star",
+            "titulo": "Meta: pedir avaliação no Google",
+            "texto": "Realidade: três avaliações. Duas são da família."
+          }
+        ],
+        "final": {
+          "titulo": "Feliz <i>2027!</i> ✨",
+          "sub": "Que neste ano as metas saiam do papel. Na parte do site, a gente ajuda."
+        }
       },
-      "legenda": "Feliz 2027! ✨\n\nQue o novo ano venha com mais clientes, mais projetos e muitas conquistas para o seu negócio. A ELVANO segue por aqui para ajudar.\n\nGuilherme, ELVANO",
-      "hashtags": "",
+      "legenda": "Metas de 2026 x realidade, versão dono de negócio 😅👉\n\nQual foi a sua? Conta aqui 👇 E manda pro amigo que se identificou com a nº 2 😂\n\nFeliz 2027! ✨ Que neste ano as metas saiam do papel. A ELVANO segue por aqui para ajudar.\n\nGuilherme, ELVANO",
+      "hashtags": "#feliz2027 #anonovo #empreendedorismo #humor",
       "stories": [
         {
           "modelo": "novo",
-          "titulo": "Feliz <i>2027</i>"
+          "titulo": "Metas de 2026 <i>x realidade</i>"
         },
         {
           "modelo": "passos",
@@ -945,7 +988,8 @@
           ],
           "etiqueta": "Para 2027"
         }
-      ]
+      ],
+      "tema": "Metas de 2026 x realidade (versão dono de negócio) + Feliz 2027"
     },
     {
       "data": "2027-01-01",
@@ -1270,7 +1314,7 @@
           "sub": "Me mande o nome e o segmento do seu negócio."
         }
       },
-      "legenda": "Como é fazer um site com a ELVANO, do primeiro contato ao site no ar. 👉 Arraste.\n\nO primeiro passo é a prévia da página inicial, que não tem custo. Me chame no WhatsApp pelo link da bio.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
+      "legenda": "Como é fazer um site com a ELVANO, do primeiro contato ao site no ar. 👉 Arraste.\n\nO primeiro passo é a prévia da página inicial, que não tem custo. Me chame no WhatsApp pelo link da bio.\n\nConhece alguém que quer ter site em 2027? Manda pra essa pessoa 👇\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
       "hashtags": "#sitesprofissionais #empreendedorismo",
       "stories": [
         {
