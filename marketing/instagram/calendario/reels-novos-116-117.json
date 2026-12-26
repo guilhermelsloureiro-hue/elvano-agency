@@ -112,16 +112,16 @@
         "cta_botao": "Chame no WhatsApp",
         "paginas": [
           {
-            "tipo": "foto",
-            "foto": "/reels/imagens/guilherme/foto.jpg",
-            "eyebrow": "Quem está por trás da ELVANO",
-            "titulo": "Prazer, *Guilherme.*"
+            "tipo": "texto",
+            "eyebrow": "Conheça a ELVANO",
+            "titulo": "Quem está por trás da *ELVANO?*",
+            "sub": "Sites para negócios de Cotia, Granja Viana, Embu das Artes e região."
           },
           {
             "tipo": "texto",
             "eyebrow": "O que ele faz",
             "titulo": "Design e desenvolvimento de *sites*",
-            "sub": "Para negócios de Cotia, Granja Viana, Embu das Artes e região."
+            "sub": "Do layout ao site no ar, pensado para o celular."
           },
           {
             "tipo": "texto",
@@ -151,12 +151,18 @@
             "eyebrow": "Como funciona",
             "titulo": "Você fala direto *com ele.*",
             "sub": "Sem intermediários, da primeira conversa à entrega."
+          },
+          {
+            "tipo": "foto",
+            "foto": "/reels/imagens/guilherme/foto.jpg",
+            "eyebrow": "Quem está por trás da ELVANO",
+            "titulo": "Prazer, *Guilherme.*"
           }
         ],
         "narracao": [
           {
             "parte": "P0",
-            "texto": "Quem está por trás da ELVANO? Prazer, este é o Guilherme."
+            "texto": "Quem está por trás da ELVANO?"
           },
           {
             "parte": "P1",
@@ -179,17 +185,21 @@
             "texto": "E a conversa é sempre direto com ele, sem intermediários."
           },
           {
+            "parte": "P6",
+            "texto": "Prazer, este é o Guilherme."
+          },
+          {
             "parte": "C",
             "texto": "Quer conversar? Chama no WhatsApp pelo link da bio. A prévia da página inicial não tem custo."
           }
         ]
       },
-      "legenda": "Prazer, Guilherme, da ELVANO. 👋\n\nTrabalho com design e desenvolvimento de sites para negócios de Cotia, Granja Viana, Embu das Artes e região. Antes da ELVANO, integrei uma equipe multidisciplinar em operações do nicho automotivo no Mercado Livre: vitrines, padronização de anúncios, catálogo de produtos e Product Ads (trabalho em equipe; os registros estão em elvano-agency.com.br/resultados).\n\nAqui a conversa é direto comigo, da primeira mensagem à entrega.\n\nO que você gostaria de saber antes de fazer um site? Pergunta aqui 👇\n\nA prévia da página inicial não tem custo. Me chame no WhatsApp pelo link da bio.",
+      "legenda": "Quem está por trás da ELVANO? Prazer, Guilherme. 👋\n\nTrabalho com design e desenvolvimento de sites para negócios de Cotia, Granja Viana, Embu das Artes e região. Antes da ELVANO, integrei uma equipe multidisciplinar em operações do nicho automotivo no Mercado Livre: vitrines, padronização de anúncios, catálogo de produtos e Product Ads (trabalho em equipe; os registros estão em elvano-agency.com.br/resultados).\n\nAqui a conversa é direto comigo, da primeira mensagem à entrega.\n\nO que você gostaria de saber antes de fazer um site? Pergunta aqui 👇\n\nA prévia da página inicial não tem custo. Me chame no WhatsApp pelo link da bio.",
       "hashtags": "#sitesprofissionais #empreendedorismo #mercadolivre",
       "stories": [
         {
           "modelo": "novo",
-          "titulo": "Prazer, <i>Guilherme</i>"
+          "titulo": "Quem está por trás da <i>ELVANO?</i>"
         },
         {
           "modelo": "pergunta",
