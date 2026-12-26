@@ -1,0 +1,92 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Reels "slides": páginas que passam de uma para a outra (como um carrossel), com voz de fundo.
+     DADOS: paginas[{tipo:"texto"|"site"|"foto", eyebrow?, titulo?, sub?, itens?[], segmento?, nome?, foto?}],
+            cta_eyebrow?, cta_titulo?, cta_sub?, cta_botao?
+     Com narração, dados.tempos.PS traz a duração de cada página e dados.tempos.C a da tela final. -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+.pg{position:absolute;inset:0;will-change:transform}
+.txt{position:absolute;left:84px;right:84px;top:520px}
+.txt h1{font-size:104px;margin-top:40px}
+.txt p{font-size:40px;color:#DDD4CB;line-height:1.4;margin-top:44px}
+.itens{margin-top:56px;display:flex;flex-direction:column;gap:26px}
+.item{display:flex;align-items:center;gap:30px;font-size:44px;font-weight:600;padding:30px 38px}
+.item b{font-family:"Cormorant Garamond",serif;font-size:58px;color:#E3C8B2;font-weight:600;width:60px}
+.lab{position:absolute;left:0;right:0;top:250px;text-align:center}
+.lab .n{font-family:"Cormorant Garamond",serif;font-size:76px;margin-top:14px}
+.phone{position:absolute;left:50%;top:470px;width:632px;height:1290px;margin-left:-316px;border-radius:84px;background:#0D0C0B;padding:20px;box-shadow:0 60px 140px rgba(0,0,0,.7),0 0 0 2px rgba(227,200,178,.25)}
+.screen{width:592px;height:1250px;border-radius:66px;overflow:hidden;position:relative;background:#0D0C0B}
+.screen iframe{position:absolute;left:0;top:64px;width:390px;height:781px;border:0;transform:scale(1.518);transform-origin:0 0}
+.notch{position:absolute;top:16px;left:50%;width:160px;height:36px;margin-left:-80px;border-radius:24px;background:#000;z-index:5}
+.foto{position:absolute;left:50%;top:330px;width:620px;height:780px;margin-left:-310px;border-radius:44px;overflow:hidden;box-shadow:0 50px 120px rgba(0,0,0,.6),0 0 0 2px rgba(227,200,178,.3)}
+.foto img{width:100%;height:100%;object-fit:cover}
+.fototxt{position:absolute;left:84px;right:84px;top:1180px;text-align:center}
+.fototxt .eyebrow{justify-content:center}
+.fototxt h1{font-size:110px;margin-top:30px}
+.dots{position:absolute;top:196px;left:84px;right:84px;display:flex;gap:12px;z-index:10}
+.dots span{flex:1;height:5px;border-radius:9px;background:rgba(227,200,178,.2);overflow:hidden}
+.dots span i{display:block;height:100%;width:0;background:#E3C8B2}
+.cnt{position:absolute;right:84px;top:226px;font-size:24px;letter-spacing:.2em;color:#C7BEB5;z-index:10}
+</style></head><body>
+<div class="top"><div class="logo">ELVANO<span>AGENCY</span></div><div class="reg">Região Oeste de SP</div></div>
+<div class="dots" id="dots"></div><div class="cnt" id="cnt"></div>
+<div id="pgs"></div>
+<div class="foot"><span>elvano-agency.com.br</span><span>WhatsApp (11) 91202-2007</span></div>
+<script src="comum.js"></script>
+<script>
+const D = window.DADOS, P = D.paginas, T = D.tempos || {};
+const PADRAO = { texto: 3.2, site: 5.2, foto: 3.2 };
+const durs = (T.PS || P.map(p => PADRAO[p.tipo] || 3.2)).concat([T.C ?? 3.8]);
+const ini = []; let acc = 0; durs.forEach(d => { ini.push(acc); acc += d; });
+const END = acc; window.END = END;
+const box = document.getElementById('pgs');
+const els = [];
+function titulo(el, txt) { U.palavras(el, txt); }
+P.forEach((p, i) => {
+  const d = document.createElement('div'); d.className = 'pg';
+  if (p.tipo === 'site') {
+    d.innerHTML = `<div class="lab"><div class="eyebrow" style="justify-content:center">${p.eyebrow || 'Modelo de site'}</div><div class="n">${p.nome}</div></div>
+      <div class="phone"><div class="screen"><div class="notch"></div><iframe src="/exemplos/${p.segmento}/index.html"></iframe></div></div>`;
+  } else if (p.tipo === 'foto') {
+    d.innerHTML = `<div class="foto"><img src="${p.foto}"></div><div class="fototxt"><div class="eyebrow">${p.eyebrow || ''}</div><h1></h1></div>`;
+    titulo(d.querySelector('h1'), p.titulo);
+  } else {
+    d.innerHTML = `<div class="txt"><div class="eyebrow">${p.eyebrow || ''}</div><h1></h1>${p.sub ? `<p>${p.sub}</p>` : ''}
+      ${p.itens ? `<div class="itens">${p.itens.map((x, k) => `<div class="item card"><b>${k + 1}</b><span>${x}</span></div>`).join('')}</div>` : ''}</div>`;
+    titulo(d.querySelector('h1'), p.titulo);
+  }
+  box.appendChild(d); els.push(d);
+});
+const cta = document.createElement('div'); cta.className = 'pg';
+cta.innerHTML = `<div class="cta" id="cta">${CTA_HTML(D)}</div>`;
+box.appendChild(cta); els.push(cta);
+document.getElementById('dots').innerHTML = els.map(() => '<span><i></i></span>').join('');
+const barras = [...document.querySelectorAll('.dots i')];
+const TR = .55;  // duração da passagem de página
+window.setT = function (t) {
+  let cur = 0; for (let i = 0; i < ini.length; i++) if (t >= ini[i]) cur = i;
+  document.getElementById('cnt').textContent = String(cur + 1).padStart(2, '0') + ' / ' + String(els.length).padStart(2, '0');
+  barras.forEach((b, i) => { b.style.width = (U.clamp((t - ini[i]) / durs[i]) * 100) + '%'; });
+  els.forEach((el, i) => {
+    // entra da direita no início da página i e sai para a esquerda quando a próxima começa
+    const kIn = i === 0 ? 1 : U.ease(U.clamp((t - ini[i] + TR) / TR));
+    const kOut = i === els.length - 1 ? 0 : U.ease(U.clamp((t - ini[i + 1] + TR) / TR));
+    const x = (1 - kIn) * 1080 - kOut * 1080;
+    el.style.transform = `translateX(${x}px)`;
+    el.style.opacity = (kIn > 0 && kOut < 1) ? 1 : 0;
+    const h = el.querySelector('h1');
+    if (h && h.querySelector('.w')) U.animaPalavras(h, t, ini[i] + .1, .12);
+    el.querySelectorAll('.item').forEach((it, k) => {
+      const a = U.clamp((t - ini[i] - .5 - k * .35) / .35);
+      it.style.opacity = a; it.style.transform = `translateX(${(1 - U.ease(a)) * 60}px)`;
+    });
+    const f = el.querySelector('iframe');
+    if (f && f.contentDocument && f.contentDocument.scrollingElement) {
+      const max = Math.min(f.contentDocument.scrollingElement.scrollHeight - 781, 3200);
+      const k = U.clamp((t - ini[i] - .6) / (durs[i] - 1.1));
+      f.contentWindow.scrollTo({ top: U.ease(k) * max, behavior: 'instant' });
+    }
+  });
+};
+</script></body></html>

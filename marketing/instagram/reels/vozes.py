@@ -61,7 +61,8 @@ def montar(dados, pasta):
     return d, clipes
 
 
-def mixar(video, clipes, saida):
+def mixar(video, clipes, saida, musica=None, volume=0.16):
+    """Põe as falas no vídeo; com `musica`, ela toca baixinho por baixo (em loop) e some no final."""
     filtros, rot = [], []
     for k, (mp3, a, b, quando, *vel) in enumerate(clipes):
         ms = int(quando * 1000)
@@ -70,11 +71,18 @@ def mixar(video, clipes, saida):
                        f'afade=t=in:d=0.02,afade=t=out:st={max(0, (b - a) / (vel[0] if vel else 1) - 0.04):.3f}:d=0.04,'
                        f'aresample=44100,adelay={ms}|{ms}[f{k}]')
         rot.append(f'[f{k}]')
-    filtros.append(''.join(rot) + f'amix=inputs={len(rot)}:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,'
-                   'aresample=44100,apad[a]')
     entradas = ['-i', video]
     for mp3, *_ in clipes:
         entradas += ['-i', mp3]
+    if musica:
+        dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0',
+                                    video], capture_output=True, text=True, check=True).stdout)
+        entradas += ['-stream_loop', '-1', '-i', musica]
+        filtros.append(f'[{len(clipes) + 1}:a]aresample=44100,atrim=0:{dur:.3f},volume={volume},'
+                       f'afade=t=in:d=0.6,afade=t=out:st={max(0, dur - 1.8):.3f}:d=1.8[mus]')
+        rot.append('[mus]')
+    filtros.append(''.join(rot) + f'amix=inputs={len(rot)}:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,'
+                   'aresample=44100,apad[a]')
     subprocess.run(['ffmpeg', '-y', '-v', 'error', *entradas, '-filter_complex', ';'.join(filtros),
                     '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-ac', '2',
                     '-shortest', '-movflags', '+faststart', saida], check=True)
@@ -102,7 +110,12 @@ SEGURA_CTA = 1.5  # tela final depois da última fala
 
 def narrar(modelo, dados, pasta):
     d = copy.deepcopy(dados)
-    partes = PARTES[modelo]
+    if modelo == 'slides':  # uma parte por página (P0, P1...) + tela final C
+        padrao = {'texto': 3.2, 'site': 5.2, 'foto': 3.2}
+        partes = [(f'P{i}', padrao.get(p['tipo'], 3.2)) for i, p in enumerate(d['paginas'])] + [('C', 3.8)]
+        LISTAS['slides'] = {'PS': [n for n, _ in partes[:-1]]}
+    else:
+        partes = PARTES[modelo]
     falas = {nome: [] for nome, _ in partes}
     for n, ln in enumerate(d['narracao'], 1):
         mp3 = os.path.join(pasta, f'{n:02d}.mp3')

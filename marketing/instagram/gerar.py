@@ -122,7 +122,8 @@ def main():
                 subprocess.run(['node', os.path.join(RAIZ, 'reels', 'gravar.cjs'), item['modelo'], dados, mudo],
                                check=True)
                 if clipes:
-                    vozes.mixar(mudo, clipes, saida)
+                    mus = item['dados'].get('musica')
+                    vozes.mixar(mudo, clipes, saida, os.path.join(RAIZ, mus) if mus else None)
                     if os.path.exists(mudo.replace('.mp4', '-capa.jpg')):
                         os.replace(mudo.replace('.mp4', '-capa.jpg'), saida.replace('.mp4', '-capa.jpg'))
                     print('vozes ok', pasta_nome, len(clipes), 'falas')

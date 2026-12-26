@@ -1,0 +1,208 @@
+{
+  "periodo": "Reels novos #116 e #117 (datas propostas, aguardam aprovação)",
+  "regra": "Slides passando de página em página, com voz de fundo e música. Orgânico primeiro; em janeiro entram no Meta Ads (#102).",
+  "hashtags_base": "#cotia #granjaviana #embudasartes #negociolocal",
+  "itens": [
+    {
+      "data": "2027-01-04",
+      "tipo": "reel",
+      "modelo": "slides",
+      "id": "reel-sites-prontos",
+      "dados": {
+        "musica": "reels/musicas/acustica-leve.mp3",
+        "paginas": [
+          {
+            "tipo": "texto",
+            "eyebrow": "Sites prontos",
+            "titulo": "Como fica o site de um *negócio local?*",
+            "sub": "4 modelos de site criados pela ELVANO."
+          },
+          {
+            "tipo": "site",
+            "segmento": "pizzaria",
+            "nome": "Pizzaria"
+          },
+          {
+            "tipo": "site",
+            "segmento": "unhas",
+            "nome": "Salão de unhas"
+          },
+          {
+            "tipo": "site",
+            "segmento": "odontologia",
+            "nome": "Clínica odontológica"
+          },
+          {
+            "tipo": "site",
+            "segmento": "empresa",
+            "nome": "Consultoria"
+          },
+          {
+            "tipo": "texto",
+            "eyebrow": "Em todos eles",
+            "titulo": "Feito para o *celular*",
+            "itens": [
+              "Abre rápido",
+              "WhatsApp sempre à vista",
+              "Endereço, horário e mapa"
+            ]
+          }
+        ],
+        "narracao": [
+          {
+            "parte": "P0",
+            "texto": "Como fica o site de um negócio local? Olha só alguns modelos que a gente criou."
+          },
+          {
+            "parte": "P1",
+            "texto": "Pizzaria: cardápio, os mais pedidos da casa e o pedido em três passos."
+          },
+          {
+            "parte": "P2",
+            "texto": "Salão de unhas: serviços, fotos dos trabalhos e o horário marcado em três passos."
+          },
+          {
+            "parte": "P3",
+            "texto": "Clínica odontológica: tratamentos, equipe, estrutura e como funciona a primeira consulta."
+          },
+          {
+            "parte": "P4",
+            "texto": "Consultoria: o que a empresa faz, quem são os consultores e como é trabalhar com eles."
+          },
+          {
+            "parte": "P5",
+            "texto": "Em todos: abre rápido no celular, com o WhatsApp sempre à vista, endereço e horário."
+          },
+          {
+            "parte": "C",
+            "texto": "Quer ver como ficaria o seu? Peça a prévia da página inicial, sem custo, pelo link da bio."
+          }
+        ]
+      },
+      "legenda": "Sites prontos: como fica o site de um negócio local? 📱✨\n\nPizzaria, salão de unhas, clínica odontológica e consultoria: 4 modelos de site criados pela ELVANO (projetos conceito, para você ver como pode ficar). Todos abrem rápido no celular, com o WhatsApp sempre à vista.\n\nQual desses é o mais parecido com o seu negócio? Conta aqui 👇\n\nNavegue pelos modelos: elvano-agency.com.br/exemplos\n\nQuer ver como ficaria o seu? Eu monto a prévia da página inicial e te mando no WhatsApp, sem custo. Link na bio.",
+      "hashtags": "#sitesprofissionais #criacaodesites #sitesparanegocios",
+      "stories": [
+        {
+          "modelo": "novo",
+          "titulo": "4 <i>sites prontos</i> para negócios locais"
+        },
+        {
+          "modelo": "pergunta",
+          "pergunta": "Qual site combina com o <i>seu negócio?</i>",
+          "opcoes": [
+            "Pizzaria",
+            "Salão",
+            "Clínica",
+            "Empresa"
+          ],
+          "rodape": "Responda este story que eu te mostro como ficaria o seu."
+        }
+      ]
+    },
+    {
+      "data": "2027-01-08",
+      "tipo": "reel",
+      "modelo": "slides",
+      "id": "reel-experiencia-guilherme",
+      "dados": {
+        "musica": "reels/musicas/piano-cinematico.mp3",
+        "cta_eyebrow": "Conversa direta",
+        "cta_titulo": "Fale direto com o <i>Guilherme.</i>",
+        "cta_sub": "A prévia da página inicial não tem custo.",
+        "cta_botao": "Chame no WhatsApp",
+        "paginas": [
+          {
+            "tipo": "foto",
+            "foto": "/reels/imagens/guilherme/foto.jpg",
+            "eyebrow": "Quem está por trás da ELVANO",
+            "titulo": "Prazer, *Guilherme.*"
+          },
+          {
+            "tipo": "texto",
+            "eyebrow": "O que ele faz",
+            "titulo": "Design e desenvolvimento de *sites*",
+            "sub": "Para negócios de Cotia, Granja Viana, Embu das Artes e região."
+          },
+          {
+            "tipo": "texto",
+            "eyebrow": "Trajetória",
+            "titulo": "Mercado Livre, *nicho automotivo*",
+            "sub": "Integrou uma equipe multidisciplinar em operações de alto volume. Registros em elvano-agency.com.br/resultados"
+          },
+          {
+            "tipo": "texto",
+            "eyebrow": "Na prática",
+            "titulo": "Trabalhou com:",
+            "itens": [
+              "Vitrines digitais",
+              "Padronização de anúncios",
+              "Catálogo de produtos",
+              "Campanhas de Product Ads"
+            ]
+          },
+          {
+            "tipo": "site",
+            "segmento": "unhas",
+            "nome": "Hoje, na ELVANO",
+            "eyebrow": "Modelo de site"
+          },
+          {
+            "tipo": "texto",
+            "eyebrow": "Como funciona",
+            "titulo": "Você fala direto *com ele.*",
+            "sub": "Sem intermediários, da primeira conversa à entrega."
+          }
+        ],
+        "narracao": [
+          {
+            "parte": "P0",
+            "texto": "Quem está por trás da ELVANO? Prazer, este é o Guilherme."
+          },
+          {
+            "parte": "P1",
+            "texto": "Ele faz design e desenvolvimento de sites para negócios de Cotia, Granja Viana e região."
+          },
+          {
+            "parte": "P2",
+            "texto": "Antes da ELVANO, ele integrou uma equipe multidisciplinar em operações do nicho automotivo no Mercado Livre."
+          },
+          {
+            "parte": "P3",
+            "texto": "Na prática: vitrines digitais, padronização de anúncios, catálogo de produtos e campanhas de Product Ads."
+          },
+          {
+            "parte": "P4",
+            "texto": "Hoje, ele leva essa experiência para os sites da ELVANO: claros, rápidos e fáceis de usar no celular."
+          },
+          {
+            "parte": "P5",
+            "texto": "E a conversa é sempre direto com ele, sem intermediários."
+          },
+          {
+            "parte": "C",
+            "texto": "Quer conversar? Chama no WhatsApp pelo link da bio. A prévia da página inicial não tem custo."
+          }
+        ]
+      },
+      "legenda": "Prazer, Guilherme, da ELVANO. 👋\n\nTrabalho com design e desenvolvimento de sites para negócios de Cotia, Granja Viana, Embu das Artes e região. Antes da ELVANO, integrei uma equipe multidisciplinar em operações do nicho automotivo no Mercado Livre: vitrines, padronização de anúncios, catálogo de produtos e Product Ads (trabalho em equipe; os registros estão em elvano-agency.com.br/resultados).\n\nAqui a conversa é direto comigo, da primeira mensagem à entrega.\n\nO que você gostaria de saber antes de fazer um site? Pergunta aqui 👇\n\nA prévia da página inicial não tem custo. Me chame no WhatsApp pelo link da bio.",
+      "hashtags": "#sitesprofissionais #empreendedorismo #mercadolivre",
+      "stories": [
+        {
+          "modelo": "novo",
+          "titulo": "Prazer, <i>Guilherme</i>"
+        },
+        {
+          "modelo": "pergunta",
+          "pergunta": "O que você quer saber antes de fazer um <i>site?</i>",
+          "opcoes": [
+            "Prazo",
+            "Como funciona",
+            "Domínio",
+            "Outra dúvida"
+          ],
+          "rodape": "Responda este story que eu te explico."
+        }
+      ]
+    }
+  ]
+}
