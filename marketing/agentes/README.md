@@ -123,6 +123,9 @@ Pendente ──► Em execução ──► Concluído
    inventadas; marcas de demonstração são "modelo de site"/"projeto conceito", nunca
    clientes; negócios de saúde: falar só do site; anúncios Meta/Google: a ELVANO só faz a
    arte (anúncio + gestão só em marketplace).
+   Região (decisão de 27/12): em posts, legendas, hashtags, site e anúncios falar do
+   **estado de São Paulo** (#saopaulo #sp), nunca listar cidades. A prospecção do Bruno
+   continua buscando negócios por região; só a comunicação da ELVANO fala do estado.
 7. Nunca pedir chaves ou senhas no chat (credenciais só pelo formulário seguro).
 8. Se uma ação pedir aprovação e for interrompida, parar e avisar.
 9. Nunca usar Netlify Agent Runners; o site é publicado por ele (upload do .zip).
