@@ -180,7 +180,7 @@ export const ContactFormSection: React.FC<ContactFormProps> = ({ initialServiceI
                   rows={3}
                   value={notes}
                   onChange={(e) => setNotes(e.target.value)}
-                  placeholder="Ex: Tenho um salão em Barueri e quero um site para os clientes me acharem no Google e agendarem pelo WhatsApp."
+                  placeholder="Ex: Tenho um salão e quero um site para os clientes me acharem no Google e agendarem pelo WhatsApp."
                   className="w-full px-4 py-3 rounded-xl bg-[#141210] border border-[#E3C8B2]/25 text-sm text-[#F7F5F2] placeholder-[#BDB3A7]/50 focus:outline-none focus:ring-2 focus:ring-[#E3C8B2] transition-colors resize-none"
                 />
               </div>

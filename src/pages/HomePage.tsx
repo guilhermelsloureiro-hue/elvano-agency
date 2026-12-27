@@ -50,7 +50,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenDetails })
               <span className="w-8 h-px bg-gradient-to-r from-transparent to-[#E3C8B2]" />
               <span>Sites para negócios locais</span>
               <span className="text-[11px] text-[#A88769] font-sans normal-case tracking-normal">
-                · Região Oeste de SP
+                · Estado de São Paulo
               </span>
             </div>
 
@@ -59,7 +59,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenDetails })
             </h1>
 
             <p className="text-base sm:text-lg text-[#DDD4CB] max-w-2xl leading-relaxed">
-              Sou Guilherme Lousada, da ELVANO. Faço sites rápidos e bonitos para negócios de Jandira, Barueri, Itapevi, Carapicuíba, Cotia e região. Me conte qual é o seu negócio e eu monto uma prévia da sua página inicial, sem custo.
+              Sou Guilherme Lousada, da ELVANO. Faço sites rápidos e bonitos para negócios de todo o estado de São Paulo. Me conte qual é o seu negócio e eu monto uma prévia da sua página inicial, sem custo.
             </p>
 
             {/* CTAs Principais de Conversão */}
@@ -279,7 +279,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenDetails })
                     Guilherme Lousada
                   </h3>
                   <p className="text-xs text-[#DDD4CB]/80 font-mono mt-1">
-                    ELVANO Agency · Região Oeste de SP
+                    ELVANO Agency · Estado de São Paulo
                   </p>
                 </div>
 

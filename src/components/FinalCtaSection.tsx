@@ -46,7 +46,7 @@ export const FinalCtaSection: React.FC = () => {
           </div>
 
           <div className="relative z-10 mt-8 pt-6 border-t border-[#E3C8B2]/15 text-xs text-[#C7BEB5]/75 max-w-xl mx-auto">
-            Prévia sem custo e sem compromisso de contratação. Atendo Jandira, Barueri, Itapevi, Carapicuíba, Cotia, Osasco e região.
+            Prévia sem custo e sem compromisso de contratação. Atendo negócios de todo o estado de São Paulo.
           </div>
         </div>
       </div>
