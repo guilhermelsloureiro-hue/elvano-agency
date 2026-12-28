@@ -39,6 +39,18 @@ document.getElementById('eb').textContent = D.eyebrow || 'Bastidores';
 U.palavras(document.getElementById('gancho'), D.gancho);
 document.getElementById('nome').textContent = D.nome_segmento;
 document.getElementById('f').src = '/exemplos/' + D.segmento + '/index.html';
+// Regra do Guilherme: no Instagram não aparecem nomes de cidades. Troca os textos do site modelo só no vídeo.
+const TROCAS = D.trocar || [['Granja Viana, Cotia', 'Estado de São Paulo'], ['Granja Viana', 'Estado de SP'],
+  ['Alphaville, Barueri', 'Estado de São Paulo'], ['Alphaville', 'Estado de SP'], ['Itapevi', 'Estado de SP'],
+  ['Jandira', 'Estado de SP'], ['Barueri', 'Estado de SP'], ['Cotia', 'Estado de SP'], ['Carapicuíba', 'Estado de SP'],
+  ['Osasco', 'Estado de SP']];
+document.getElementById('f').addEventListener('load', () => {
+  const doc = document.getElementById('f').contentDocument;
+  if (!doc || !doc.body) return;
+  const w = doc.createTreeWalker(doc.body, NodeFilter.SHOW_TEXT);
+  for (let n = w.nextNode(); n; n = w.nextNode())
+    for (const [de, para] of TROCAS) if (n.nodeValue.includes(de)) n.nodeValue = n.nodeValue.split(de).join(para);
+});
 document.getElementById('cta').innerHTML = CTA_HTML(D);
 const ETAPAS = D.etapas || ['Estrutura da página', 'Cores e fontes da marca', 'Textos, fotos e serviços', 'Botão do WhatsApp'];
 document.getElementById('passos').innerHTML = ETAPAS.map((e, i) => `<div class="passo" id="p${i}"><b>${i + 1}</b><span>${e}</span></div>`).join('');
