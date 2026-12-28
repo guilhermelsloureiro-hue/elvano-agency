@@ -126,6 +126,9 @@ Pendente ──► Em execução ──► Concluído
    Região (decisão de 27/12): em posts, legendas, hashtags, site e anúncios falar do
    **estado de São Paulo** (#saopaulo #sp), nunca listar cidades. A prospecção do Bruno
    continua buscando negócios por região; só a comunicação da ELVANO fala do estado.
+   Créditos da ElevenLabs (decisão de 28/12): plano Creator dividido com outro projeto do
+   Guilherme. A ELVANO usa **no máximo 50.000 créditos por ciclo** (até a renovação de ~28/01).
+   Conferir o saldo antes de gerar, anotar o gasto na tarefa e nunca gerar vídeo sem o OK do custo.
 7. Nunca pedir chaves ou senhas no chat (credenciais só pelo formulário seguro).
 8. Se uma ação pedir aprovação e for interrompida, parar e avisar.
 9. Nunca usar Netlify Agent Runners; o site é publicado por ele (upload do .zip).
