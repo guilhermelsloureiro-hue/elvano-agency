@@ -1,0 +1,3 @@
+Stories do dia (publicar depois do post, na ordem):
+1. Aviso do post do dia: "Seu site abre rápido no celular?" (com a capa)
+2. Pergunta: "Já testou o seu site no 4G?" (Sim, abre rápido / Nunca testei / Ainda não tenho site), resposta no direct
