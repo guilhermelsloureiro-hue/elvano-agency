@@ -1,0 +1,68 @@
+{
+  "periodo": "18/01/2027 a 31/01/2027",
+  "regra": "Tarefa #131: um post por dia nos dias vazios. Apresentadora (IA) em 19, 23 e 27/01 (pasta semanas/realistas-127). Frutas no máximo 1 por semana (Ep. 6 em 21/01, roteiro antes).",
+  "hashtags_base": "#saopaulo #sp #negociolocal",
+  "itens": [
+    {"data": "2027-01-18", "tipo": "post", "modelo": "carrossel", "id": "carrossel-com-e-sem-site",
+     "dados": {"etiqueta": "Comparação",
+       "capa": {"eyebrow": "O mesmo negócio", "titulo": "Com site <i>e sem site</i>", "sub": "Veja o que muda para quem procura o seu serviço."},
+       "slides": [
+         {"icone": "search", "titulo": "Quando procuram no Google", "texto": "Sem site: aparece só quem tem. Com site: o seu negócio entra na busca com o que você faz e onde atende."},
+         {"icone": "clock", "titulo": "Quando querem saber o horário", "texto": "Sem site: o cliente precisa perguntar e esperar. Com site: a resposta está na primeira tela."},
+         {"icone": "msg", "titulo": "Quando querem falar com você", "texto": "Sem site: procuram o número em vários lugares. Com site: um toque no botão do WhatsApp."},
+         {"icone": "star", "titulo": "Quando comparam com a concorrência", "texto": "Sem site: fica difícil mostrar o seu trabalho. Com site: fotos, serviços e diferenciais num lugar só."}
+       ],
+       "final": {"titulo": "Quer ver o seu <i>com site?</i>", "sub": "Eu monto a prévia da página inicial e te mando no WhatsApp, sem custo.", "cta": "Peça a sua prévia"}},
+     "legenda": "O mesmo negócio, com site e sem site. 🔍\n\nNa busca do Google, na hora de ver o horário, de chamar no WhatsApp e de comparar com a concorrência: arraste e veja o que muda.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
+     "hashtags": "#sitesprofissionais #pequenosnegocios #empreendedorismo",
+     "stories": [{"modelo": "novo", "titulo": "Com site <i>e sem site</i>"}, {"modelo": "pergunta", "pergunta": "O seu negócio <i>já tem site?</i>", "opcoes": ["Já tenho", "Ainda não"]}]},
+    {"data": "2027-01-20", "tipo": "reel", "modelo": "dica", "id": "reel-dica-whatsapp",
+     "dados": {"eyebrow": "WhatsApp", "gancho": "3 motivos para o cliente *não te chamar*",
+       "dicas": [
+         {"titulo": "O número está escondido", "texto": "Se ele precisa procurar o contato, desiste. Deixe o WhatsApp à vista em todas as telas."},
+         {"titulo": "Falta informação básica", "texto": "Sem o que você faz e onde atende, ele não sabe se vale a pena chamar."},
+         {"titulo": "O site não abre no celular", "texto": "Se a página trava ou demora, ele volta para a busca e chama outro."}
+       ],
+       "cta_titulo": "Quer um site que <i>faz o cliente chamar?</i>"},
+     "legenda": "3 motivos para o cliente não te chamar no WhatsApp. 📲\n\n1. O número está escondido\n2. Falta informação básica (o que você faz e onde atende)\n3. O site não abre direito no celular\n\nO seu negócio tem algum desses? Me chama que eu te mostro como resolver.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
+     "hashtags": "#whatsappbusiness #sitesprofissionais #pequenosnegocios",
+     "stories": [{"modelo": "novo", "titulo": "3 motivos para o cliente <i>não te chamar</i>"}, {"modelo": "dica", "titulo": "WhatsApp <i>à vista</i>", "texto": "No site, na bio e no perfil do Google: o cliente precisa achar o seu contato em um toque.", "icone": "msg"}]},
+    {"data": "2027-01-22", "tipo": "post", "modelo": "carrossel", "id": "carrossel-perguntas-cliente",
+     "dados": {"etiqueta": "Dúvidas",
+       "capa": {"eyebrow": "Antes de fazer um site", "titulo": "O que todo cliente <i>me pergunta</i>", "sub": "As dúvidas mais comuns, respondidas sem enrolação."},
+       "slides": [
+         {"icone": "calendar", "titulo": "Quanto tempo demora?", "texto": "Depende do tamanho do site. O prazo é combinado por escrito antes de começar."},
+         {"icone": "layers", "titulo": "O domínio fica no meu nome?", "texto": "Sim. O endereço (seunegocio.com.br) é do seu negócio."},
+         {"icone": "sparkle", "titulo": "Dá para mudar depois?", "texto": "Dá. As revisões são combinadas no começo, e depois existe a manutenção mensal, se você quiser."},
+         {"icone": "image", "titulo": "O que eu preciso enviar?", "texto": "O nome, os serviços, fotos (se tiver) e o seu WhatsApp. O resto eu organizo."}
+       ],
+       "final": {"titulo": "Ficou alguma <i>dúvida?</i>", "sub": "Me chame no WhatsApp. Começamos pela prévia da página inicial, sem custo.", "cta": "Fale com a ELVANO"}},
+     "legenda": "As perguntas que todo cliente me faz antes de fazer um site. 🤔\n\nPrazo, domínio, alterações depois de pronto e o que você precisa enviar: arraste e veja as respostas.\n\nTem outra dúvida? Deixa nos comentários que eu respondo.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
+     "hashtags": "#sitesprofissionais #pequenosnegocios #empreendedorismo",
+     "stories": [{"modelo": "novo", "titulo": "O que todo cliente <i>me pergunta</i>"}, {"modelo": "pergunta", "pergunta": "Qual é a sua maior dúvida sobre <i>ter um site?</i>", "opcoes": ["Prazo", "Domínio", "Alterações"]}]},
+    {"data": "2027-01-24", "tipo": "post", "modelo": "unico", "id": "post-google-maps",
+     "dados": {"etiqueta": "Pergunta da semana", "eyebrow": "Google Maps", "titulo": "Seu negócio aparece <i>no Google Maps?</i>", "sub": "Procure o seu serviço no Maps, do celular, como um cliente faria. Você aparece? Conta nos comentários.", "tam_titulo": 100},
+     "legenda": "Faz o teste agora: abra o Google Maps no celular e procure o seu serviço, como um cliente faria. 📍\n\nO seu negócio aparece? Com horário, fotos e o link do site?\n\nConta nos comentários o que você encontrou.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
+     "hashtags": "#googlemaps #googlemeunegocio #pequenosnegocios",
+     "stories": [{"modelo": "novo", "titulo": "Seu negócio aparece <i>no Google Maps?</i>"}, {"modelo": "passos", "titulo": "Confira no seu perfil <i>do Google</i>", "passos": ["Horário e telefone certos.", "Fotos reais e recentes.", "O link do seu site funcionando."], "etiqueta": "Checklist"}]},
+    {"data": "2027-01-25", "tipo": "reel", "modelo": "site", "id": "reel-site-unhas",
+     "dados": {"segmento": "unhas", "nome_segmento": "Estúdio de unhas", "eyebrow": "Beleza", "gancho": "Como seria o site do seu *estúdio de beleza?*"},
+     "legenda": "Como seria o site do seu estúdio de beleza? 💅\n\nServiços, fotos dos trabalhos, horários e o botão para agendar pelo WhatsApp. É o que a cliente confere antes de marcar.\n\n(Projeto conceito: o site do vídeo é um modelo da ELVANO.)\n\nQuer ver o do seu? Eu monto a prévia da página inicial e te mando no WhatsApp, sem custo.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
+     "hashtags": "#salaodebeleza #esteticaebeleza #sitesprofissionais",
+     "stories": [{"modelo": "novo", "titulo": "Como seria o site do seu <i>estúdio de beleza?</i>"}, {"modelo": "cta", "titulo": "Quer ver o <i>seu?</i>", "texto": "Eu monto a prévia da página inicial do seu site, sem custo.", "palavra": "PRÉVIA"}]},
+    {"data": "2027-01-26", "tipo": "post", "modelo": "carrossel", "id": "carrossel-checklist-site",
+     "dados": {"etiqueta": "Checklist",
+       "capa": {"eyebrow": "Checklist", "titulo": "Seu site está pronto para <i>receber clientes?</i>", "sub": "Confira os 5 pontos. Quantos o seu tem?"},
+       "slides": [
+         {"icone": "eye", "titulo": "Diz o que você faz na primeira tela", "texto": "O cliente entende em poucos segundos se está no lugar certo."},
+         {"icone": "msg", "titulo": "WhatsApp à vista", "texto": "Um botão fácil de achar, que abre a conversa direto."},
+         {"icone": "smartphone", "titulo": "Abre rápido no celular", "texto": "A maioria dos clientes chega pelo celular. Teste o seu no 4G."},
+         {"icone": "pin", "titulo": "Onde e quando você atende", "texto": "Região de atendimento e horário claros, sem o cliente precisar perguntar."},
+         {"icone": "check", "titulo": "Endereço próprio funcionando", "texto": "seunegocio.com.br no cartão, na bio e no Google, sem link quebrado."}
+       ],
+       "final": {"titulo": "Faltou <i>algum ponto?</i>", "sub": "Me chame no WhatsApp. Eu monto a prévia da página inicial, sem custo.", "cta": "Peça a sua prévia"}},
+     "legenda": "Checklist: o seu site está pronto para receber clientes? ✅\n\nArraste e confira os 5 pontos. Quantos o seu tem? Conta nos comentários.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
+     "hashtags": "#sitesprofissionais #pequenosnegocios #empreendedorismo",
+     "stories": [{"modelo": "novo", "titulo": "Seu site está pronto para <i>receber clientes?</i>"}, {"modelo": "pergunta", "pergunta": "Quantos dos 5 pontos <i>o seu site tem?</i>", "opcoes": ["Todos", "Alguns", "Ainda não tenho site"]}]}
+  ]
+}
