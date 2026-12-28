@@ -129,6 +129,9 @@ Pendente ──► Em execução ──► Concluído
    Créditos da ElevenLabs (decisão de 28/12): plano Creator dividido com outro projeto do
    Guilherme. A ELVANO usa **no máximo 50.000 créditos por ciclo** (até a renovação de ~28/01).
    Conferir o saldo antes de gerar, anotar o gasto na tarefa e nunca gerar vídeo sem o OK do custo.
+   Frutas (decisão de 28/12, #126): **no máximo 1 episódio por semana**, com humor de dono de
+   negócio (nada infantil). O resto da grade é profissional: modelos de site, bastidores, antes
+   e depois, slides, vídeos realistas. O perfil não pode parecer de desenho animado.
 7. Nunca pedir chaves ou senhas no chat (credenciais só pelo formulário seguro).
 8. Se uma ação pedir aprovação e for interrompida, parar e avisar.
 9. Nunca usar Netlify Agent Runners; o site é publicado por ele (upload do .zip).
