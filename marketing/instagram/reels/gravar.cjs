@@ -9,7 +9,7 @@ const path = require('path');
 
 const [modelo, dadosArq, saida] = process.argv.slice(2);
 const dados = JSON.parse(fs.readFileSync(dadosArq, 'utf8'));
-const FPS = 30;
+const FPS = +(process.env.FPS || 30);
 const frames = path.resolve(__dirname, '../build/frames-' + path.basename(saida, '.mp4'));
 fs.rmSync(frames, { recursive: true, force: true });
 fs.mkdirSync(frames, { recursive: true });
@@ -40,7 +40,7 @@ fs.mkdirSync(frames, { recursive: true });
     await p.screenshot({ path: `${frames}/f${String(i).padStart(4, '0')}.jpg`, type: 'jpeg', quality: 90 });
   }
   // capa do Reels: o gancho já escrito
-  fs.copyFileSync(`${frames}/f${String(Math.min(N - 1, 75)).padStart(4, '0')}.jpg`, saida.replace(/\.mp4$/, '-capa.jpg'));
+  fs.copyFileSync(`${frames}/f${String(Math.min(N - 1, Math.round(2.5 * FPS))).padStart(4, '0')}.jpg`, saida.replace(/\.mp4$/, '-capa.jpg'));
   await b.close();
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', `${frames}/f%04d.jpg`,
     '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'slow', '-crf', '20', '-movflags', '+faststart', saida]);

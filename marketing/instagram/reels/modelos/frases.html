@@ -1,0 +1,75 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Reels "frases": tela cheia e limpa (sem caixas nem bordas). Cada frase entra arrastando para o lado,
+     com um leve efeito de profundidade (número, título e texto andam em velocidades diferentes).
+     DADOS: frases[{num?, eyebrow?, titulo, texto?}], final{eyebrow?, titulo, sub?, cta?}
+            tempo_frase? (s, padrão 3.2), tempo_capa? (padrão 3.0), tempo_final? (padrão 3.8) -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+body{background:#141311}
+#bg{position:absolute;left:-400px;top:0;width:1880px;height:1920px;will-change:transform;
+background:radial-gradient(1100px 900px at 72% 8%,rgba(227,200,178,.16),transparent 62%),radial-gradient(900px 800px at 18% 96%,rgba(168,135,105,.14),transparent 60%)}
+.marca{position:absolute;top:120px;left:0;right:0;text-align:center;z-index:10}
+.marca .logo{display:inline-block}
+.rodape{position:absolute;bottom:120px;left:0;right:0;text-align:center;font-size:28px;letter-spacing:.12em;color:#C7BEB5;z-index:10}
+.pg{position:absolute;inset:0;will-change:transform}
+.blk{position:absolute;left:96px;right:96px;top:50%;transform:translateY(-50%)}
+.blk>*{will-change:transform}
+.num{font-family:"Cormorant Garamond",serif;font-size:150px;line-height:1;color:#E3C8B2;font-weight:500;opacity:.9}
+.blk .eyebrow{margin-bottom:34px}
+.blk h1{font-size:112px;margin-top:26px}
+.blk p{font-size:44px;line-height:1.42;color:#DDD4CB;margin-top:46px;max-width:860px}
+.capa h1{font-size:126px}
+.fim h1{font-size:112px}
+.fim .pill{margin-top:64px}
+</style></head><body>
+<div id="bg"></div>
+<div class="marca"><div class="logo">ELVANO<span>AGENCY</span></div></div>
+<div id="pgs"></div>
+<div class="rodape">@elvano.agency</div>
+<script src="comum.js"></script>
+<script>
+const D = window.DADOS, F = D.frases, FIM = D.final;
+const TC = D.tempo_capa ?? 3.0, TF = D.tempo_frase ?? 3.2, TFIM = D.tempo_final ?? 3.8;
+const TR = .75;                       // duração do arraste
+const durs = F.map((f, i) => (i === 0 && f.capa ? TC : TF)).concat([TFIM]);
+const ini = []; let acc = 0; durs.forEach(d => { ini.push(acc); acc += d; });
+window.END = acc;
+const box = document.getElementById('pgs'), els = [];
+const ouro = s => s.replace(/\*(.+?)\*/g, '<i>$1</i>');
+F.forEach((f, i) => {
+  const d = document.createElement('div'); d.className = 'pg' + (f.capa ? ' capa' : '');
+  d.innerHTML = `<div class="blk">${f.num ? `<div class="num">${f.num}</div>` : ''}${f.eyebrow ? `<div class="eyebrow">${f.eyebrow}</div>` : ''}
+    <h1>${ouro(f.titulo)}</h1>${f.texto ? `<p>${f.texto}</p>` : ''}</div>`;
+  box.appendChild(d); els.push(d);
+});
+const fim = document.createElement('div'); fim.className = 'pg fim';
+fim.innerHTML = `<div class="blk">${FIM.eyebrow ? `<div class="eyebrow">${FIM.eyebrow}</div>` : ''}<h1>${ouro(FIM.titulo)}</h1>
+  ${FIM.sub ? `<p>${FIM.sub}</p>` : ''}<div class="pill"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#141311" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>${FIM.cta || 'Fale com a ELVANO'}</div></div>`;
+box.appendChild(fim); els.push(fim);
+// arraste suave (acelera e freia como um dedo na tela)
+const arr = x => (x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+const FATOR = { num: 1.3, eyebrow: 1.2, h1: 1.1, p: 1.0, pill: 1.0 };  // todos >= 1: nada aparece antes da hora
+window.setT = function (t) {
+  // posição contínua da "fita" de páginas: n = índice + progresso do arraste
+  let n = 0;
+  for (let i = 1; i < ini.length; i++) n += arr(U.clamp((t - ini[i] + TR) / TR));
+  document.getElementById('bg').style.transform = `translateX(${-n * 60}px)`;
+  els.forEach((el, i) => {
+    const off = i - n;                          // 0 = na tela, 1 = à direita, -1 = à esquerda
+    if (Math.abs(off) >= 1) { el.style.visibility = 'hidden'; return; }
+    el.style.visibility = 'visible';
+    const x = off * 1080;
+    el.style.transform = 'none';
+    const blk = el.querySelector('.blk');
+    for (const c of blk.children) {
+      const k = FATOR[c.classList.contains('num') ? 'num' : c.classList.contains('eyebrow') ? 'eyebrow' : c.classList.contains('pill') ? 'pill' : c.tagName.toLowerCase()] ?? 1;
+      c.style.transform = `translateX(${x * k}px)`;
+    }
+    el.style.opacity = 1 - Math.abs(off) * .35;
+  });
+  // a primeira página chega devagar no começo do vídeo
+  const k0 = U.ease(U.clamp(t / .9));
+  els[0].querySelector('.blk').style.opacity = k0;
+};
+</script></body></html>
