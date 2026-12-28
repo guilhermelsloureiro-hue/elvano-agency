@@ -27,6 +27,14 @@
      "legenda": "3 motivos para o cliente não te chamar no WhatsApp. 📲\n\n1. O número está escondido\n2. Falta informação básica (o que você faz e onde atende)\n3. O site não abre direito no celular\n\nO seu negócio tem algum desses? Me chama que eu te mostro como resolver.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
      "hashtags": "#whatsappbusiness #sitesprofissionais #pequenosnegocios",
      "stories": [{"modelo": "novo", "titulo": "3 motivos para o cliente <i>não te chamar</i>"}, {"modelo": "dica", "titulo": "WhatsApp <i>à vista</i>", "texto": "No site, na bio e no perfil do Google: o cliente precisa achar o seu contato em um toque.", "icone": "msg"}]},
+    {"data": "2027-01-21", "tipo": "reel", "modelo": "video_pronto", "id": "frutas-ep6-lanchonete",
+     "tema": "Bia, Carla e a lanchonete \"fechada\" no Google (animação das frutas, Ep. 6, 19 s, #133)",
+     "legenda": "Sábado, meio-dia, lanchonete vazia… e o Google jurando que ela está fechada. 🍔😅\n\nMarca aqui quem já foi até um lugar que o Google dizia estar aberto (ou o contrário) 👇\n\nHorário certo no Google, site no ar e WhatsApp à vista: o cliente só vai onde sabe que está aberto. Quer ver como ficaria o site do seu negócio? Eu monto a prévia da página inicial sem custo. Me chame no WhatsApp.",
+     "hashtags": "#humor #lanchonete #googlemeunegocio #empreendedorismo",
+     "stories": [
+       {"modelo": "novo", "titulo": "Bia, Carla e a lanchonete <i>“fechada” no Google</i>"},
+       {"modelo": "pergunta", "pergunta": "O horário do seu negócio <i>está certo no Google?</i>", "opcoes": ["Está certo", "Vou conferir"]}
+     ]},
     {"data": "2027-01-22", "tipo": "post", "modelo": "carrossel", "id": "carrossel-perguntas-cliente",
      "dados": {"etiqueta": "Dúvidas",
        "capa": {"eyebrow": "Antes de fazer um site", "titulo": "O que todo cliente <i>me pergunta</i>", "sub": "As dúvidas mais comuns, respondidas sem enrolação."},
