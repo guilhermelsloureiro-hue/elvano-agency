@@ -11,6 +11,7 @@ Tarefa #131: um post por dia nos dias vazios. Apresentadora (IA) em 19, 23 e 27/
 | 24/01 | Domingo | Post (unico) | `2027-01-24-domingo-post` |
 | 25/01 | Segunda | Reels (site) | `2027-01-25-segunda-reel` |
 | 26/01 | Terça | Post (carrossel) | `2027-01-26-terca-post` |
+| 28/01 | Quinta | Reels (video_pronto) | `2027-01-28-quinta-reel` |
 
 Em cada pasta: as imagens (carrossel na ordem 01, 02, 03...) ou o vídeo `reels.mp4` com a capa,
 e o arquivo `LEGENDA.txt` com o texto para copiar.

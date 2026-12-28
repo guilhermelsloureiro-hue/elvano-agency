@@ -71,6 +71,14 @@
        "final": {"titulo": "Faltou <i>algum ponto?</i>", "sub": "Me chame no WhatsApp. Eu monto a prévia da página inicial, sem custo.", "cta": "Peça a sua prévia"}},
      "legenda": "Checklist: o seu site está pronto para receber clientes? ✅\n\nArraste e confira os 5 pontos. Quantos o seu tem? Conta nos comentários.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
      "hashtags": "#sitesprofissionais #pequenosnegocios #empreendedorismo",
-     "stories": [{"modelo": "novo", "titulo": "Seu site está pronto para <i>receber clientes?</i>"}, {"modelo": "pergunta", "pergunta": "Quantos dos 5 pontos <i>o seu site tem?</i>", "opcoes": ["Todos", "Alguns", "Ainda não tenho site"]}]}
+     "stories": [{"modelo": "novo", "titulo": "Seu site está pronto para <i>receber clientes?</i>"}, {"modelo": "pergunta", "pergunta": "Quantos dos 5 pontos <i>o seu site tem?</i>", "opcoes": ["Todos", "Alguns", "Ainda não tenho site"]}]},
+    {"data": "2027-01-28", "tipo": "reel", "modelo": "video_pronto", "id": "frases-antes-de-contratar",
+     "tema": "Antes de contratar um site, pergunte isso (frases arrastando para o lado, 20 s, #139)",
+     "legenda": "Vai fazer um site para o seu negócio? Faça estas 4 perguntas antes de fechar. 👉 Veja no vídeo.\n\n1. O domínio fica no seu nome?\n2. Quem atualiza depois de pronto?\n3. Abre bem no celular?\n4. O cliente consegue te chamar rápido?\n\nSalve para consultar na hora de contratar e mande para quem está pensando em ter site.\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
+     "hashtags": "#sitesprofissionais #dicasparanegocios #pequenosnegocios #empreendedorismo",
+     "stories": [
+       {"modelo": "novo", "titulo": "Antes de contratar um site, <i>pergunte isso</i>"},
+       {"modelo": "pergunta", "pergunta": "Você sabe em nome de quem está <i>o domínio do seu site?</i>", "opcoes": ["Sei, está comigo", "Não sei"]}
+     ]}
   ]
 }
