@@ -637,7 +637,29 @@
         "segmento": "odontologia",
         "nome_segmento": "Clínica odontológica",
         "eyebrow": "Clínicas e consultórios",
-        "gancho": "Como seria o site da *sua clínica?*"
+        "gancho": "Como seria o site da *sua clínica?*",
+        "narracao": [
+          {
+            "parte": "G",
+            "texto": "Como seria o site da sua clínica?"
+          },
+          {
+            "parte": "S",
+            "texto": "Tratamentos, equipe, convênios e agendamento de avaliação a um toque.",
+            "em": 0.4
+          },
+          {
+            "parte": "S",
+            "texto": "Tudo com um visual claro, que transmite cuidado.",
+            "em": 0.4
+          },
+          {
+            "parte": "C",
+            "texto": "Eu monto a prévia do seu site e te mando no WhatsApp. Você só decide depois de ver.",
+            "em": 0.4
+          }
+        ],
+        "musica": "reels/musicas/acustica-leve.mp3"
       },
       "legenda": "Como seria o site da sua clínica? 🦷\n\nTratamentos, equipe, convênios e agendamento de avaliação a um toque, com um visual claro que transmite cuidado.\n\nNavegue pelo modelo completo: elvano-agency.com.br/exemplos/odontologia\n\nPeça a prévia do site da sua clínica, sem custo. Link na bio.\n\nConhece alguém que tem clínica ou consultório? Manda esse post pra ela 👇\n\n💬 Comente PRÉVIA que eu te mostro como ficaria o site do seu negócio.",
       "hashtags": "#odontologia #clinicaodontologica #dentista",
